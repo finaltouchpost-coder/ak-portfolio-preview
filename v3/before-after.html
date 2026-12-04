@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aryan Khan — Before &amp; After DI Grading</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-full-before-after="true" oncontextmenu="return false;">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/finaltouchpost_logo_cropped.png" alt="Final Touch Post Logo" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">ARYAN KHAN</span>
+          <span class="brand-role">SENIOR DI COLORIST &amp; AI ARTIST • BEFORE &amp; AFTER</span>
+        </div>
+      </a>
+
+      <div class="category-tabs" id="categoryTabs">
+        <button class="tab-btn active" data-category="all">All Work</button>
+        <button class="tab-btn" data-category="tvc">TVC / Ads</button>
+        <button class="tab-btn" data-category="songs">Songs / Music Videos</button>
+        <button class="tab-btn" data-category="films">Web Series &amp; Films</button>
+      </div>
+
+      <div class="header-actions">
+        <a href="index.html" class="btn btn-primary btn-sm">← Home Page</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="comparison-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">BEFORE &amp; AFTER DI SHOWCASE</span>
+            <h2>Multiple Interactive Comparisons</h2>
+          </div>
+          <span class="sync-badge">Drag Left / Right on any card or switch grading stages</span>
+        </div>
+
+        <!-- Bunch of Individual Interactive Before/After Sliders -->
+        <div id="multiBaGrid" class="multi-ba-grid"></div>
+      </div>
+    </section>
+
+    <!-- Advanced Grading: Interactive Node Tree & Layer Breakdown (inside Before/After page) -->
+    <section id="advanced-grading" class="advanced-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">DAVINCI RESOLVE NODE BREAKDOWN</span>
+            <h2>Advanced Grading &amp; Layer Detailing</h2>
+          </div>
+          <div class="node-controls-top">
+            <button class="btn btn-secondary btn-sm" id="toggleMaskBtn" onclick="toggleMaskOverlay()">Show Power Window Mask</button>
+            <button class="btn btn-primary btn-sm" onclick="setAllNodes(true)">Enable All Nodes</button>
+            <button class="btn btn-ghost btn-sm" onclick="setAllNodes(false)">Bypass All (Raw)</button>
+          </div>
+        </div>
+
+        <div class="node-stage-card">
+          <div class="node-preview-frame" oncontextmenu="return false;">
+            <img id="nodePreviewImg" src="assets/film_after.png" alt="Node Breakdown Frame" class="node-img" draggable="false" />
+            <div id="maskOverlay" class="mask-overlay">
+              <div class="mask-ellipse">
+                <span>POWER WINDOW + SKIN QUALIFIER MASK</span>
+              </div>
+            </div>
+            <span class="ba-watermark">ARYAN KHAN • NODE TREE PREVIEW</span>
+            <div class="node-hud" id="nodeHud">Active: 5 / 5 Nodes (Final Look)</div>
+          </div>
+
+          <div class="node-tree-wrap">
+            <div class="node-tree-label">
+              <span>CLICK ANY NODE TO TOGGLE ON / OFF (LAYER-BY-LAYER):</span>
+              <span id="activeNodeExplain" class="node-explain">All 5 grading layers active — click a node below to inspect individual layers.</span>
+            </div>
+            <div class="node-chain" id="nodeChain"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Aryan Khan • Senior DI Colorist &amp; AI Artist. All Rights Reserved.</span>
+      <span class="footer-right">Before &amp; After Showcase • Protected Client View</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
