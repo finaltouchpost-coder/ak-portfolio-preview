@@ -330,8 +330,8 @@ img { -webkit-user-drag: none; user-select: none; }
   padding: 5px 10px; border-radius: 8px; font-size: 0.74rem; font-weight: 600;
   background: var(--bg-elevated); border: 1px solid var(--border); color: var(--text-primary);
 }
-.skill-icon { width: 15px; height: 15px; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; }
-.skills-box-other .skill-icon { width: 13px; height: 13px; }
+.skill-icon { width: 18px; height: 18px; object-fit: contain; flex-shrink: 0; display: inline-block; vertical-align: middle; }
+.skills-box-other .skill-icon { width: 16px; height: 16px; }
 .edit-mode-bar {
   background: linear-gradient(90deg, rgba(245, 158, 11, 0.16), rgba(34, 211, 238, 0.12));
   border-bottom: 1px solid var(--border-accent); color: #fde68a;

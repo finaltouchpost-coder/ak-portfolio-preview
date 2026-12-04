@@ -472,25 +472,16 @@ function renderImdbCredits() {
 function getSoftwareIconSvg(label) {
   const t = String(label || '').toLowerCase();
   if (t.includes('davinci') && t.includes('resolve')) {
-    // DaVinci Resolve RGB Color Wheel Icon
-    return `<svg class="skill-icon" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2" fill="#ef4444"/><circle cx="7.6" cy="15" r="4.2" fill="#22c55e"/><circle cx="16.4" cy="15" r="4.2" fill="#3b82f6"/></svg>`;
-  }
-  if (t.includes('aces')) {
-    return `<svg class="skill-icon" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" fill="#f59e0b"/><text x="12" y="15.5" text-anchor="middle" font-size="8.5" font-weight="800" fill="#000">AC</text></svg>`;
-  }
-  if (t.includes('wide gamut') || t.includes('dwg')) {
-    return `<svg class="skill-icon" viewBox="0 0 24 24"><polygon points="12,3 22,20 2,20" fill="none" stroke="#22d3ee" stroke-width="2.2"/><circle cx="12" cy="14" r="2.5" fill="#f59e0b"/></svg>`;
-  }
-  if (t.includes('ai')) {
-    return `<svg class="skill-icon" viewBox="0 0 24 24"><path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8z" fill="#22d3ee"/></svg>`;
+    return `<img class="skill-icon" src="assets/icons/davinci_resolve.png" alt="DaVinci Resolve Studio" loading="lazy" />`;
   }
   if (t.includes('premiere')) {
-    return `<svg class="skill-icon" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="4" fill="#1e1b4b" stroke="#a78bfa" stroke-width="1.5"/><text x="12" y="16" text-anchor="middle" font-size="10.5" font-weight="800" fill="#c4b5fd">Pr</text></svg>`;
+    return `<img class="skill-icon" src="assets/icons/premiere_pro.png" alt="Adobe Premiere Pro" loading="lazy" />`;
   }
   if (t.includes('final cut') || t.includes('fcp')) {
-    return `<svg class="skill-icon" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3" fill="#1f2937" stroke="#f59e0b" stroke-width="1.5"/><path d="M3 8h18M7 4l3 4M14 4l3 4" stroke="#f59e0b" stroke-width="1.5"/></svg>`;
+    return `<img class="skill-icon" src="assets/icons/final_cut_pro.png" alt="Final Cut Pro" loading="lazy" />`;
   }
-  return `<svg class="skill-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" fill="#9ca3af"/></svg>`;
+  // No official standalone icon for ACES, DWG, Print Film Emulation, or AI workflows -> clean text only
+  return '';
 }
 
 function enableInlineEditing() {
