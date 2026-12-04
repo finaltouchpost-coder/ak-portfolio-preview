@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Aryan Khan — Senior DI Colorist &amp; AI Artist</title>
+  <title>Aryan Khan — Senior DI Colorist</title>
+  <meta name="description" content="Aryan Khan — Senior DI Colorist. Feature Films, OTT Series, Commercials, Music Videos &amp; Theatrical DI Colour Grading." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
@@ -17,21 +18,22 @@
         <img src="assets/finaltouchpost_logo_cropped.png" alt="Final Touch Post Logo" class="brand-logo" />
         <div class="brand-text">
           <span class="brand-name">ARYAN KHAN</span>
-          <span class="brand-role">SENIOR DI COLORIST &amp; AI ARTIST</span>
+          <span class="brand-role">SENIOR DI COLORIST</span>
         </div>
       </a>
 
-      <nav class="nav-links">
+      <nav class="nav-links" id="navLinks">
         <a href="#showreel">Showreel</a>
         <a href="before-after.html">Before / After</a>
+        <a href="#imdb-credits">Filmography</a>
         <a href="upcoming.html">Upcoming</a>
-        <a href="#ai-work">AI &amp; DI</a>
-        <a href="#imdb-credits">IMDb Credits</a>
-        <a href="#about">Resume &amp; Bio</a>
+        <a href="#ai-work">Secondary: AI &amp; NLE</a>
+        <a href="#contact">Contact</a>
       </nav>
 
-      <div class="header-actions">
-        <a href="https://www.imdb.com/name/nm14584826/" target="_blank" rel="noopener" class="demo-pill" style="text-decoration:none;">IMDb VERIFIED</a>
+      <div class="header-actions" style="display:flex; align-items:center; gap:8px;">
+        <a href="https://www.imdb.com/name/nm14584826/" target="_blank" rel="noopener" class="demo-pill" style="text-decoration:none;">IMDb Profile ↗</a>
+        <button id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">☰</button>
       </div>
     </div>
   </header>
@@ -45,12 +47,12 @@
           <div class="top-resume-left">
             <div class="eyebrow" style="margin-bottom:4px;">
               <span class="dot-amber"></span>
-              <span>ARYAN KHAN • SENIOR DI COLORIST &amp; AI ARTIST</span>
+              <span>ARYAN KHAN • SENIOR DI COLORIST</span>
             </div>
-            <h1 class="compact-h1">Shaping <span class="gradient-text">Cinematic Palettes</span> &amp; <span class="gradient-text">AI Visuals</span>.</h1>
+            <h1 class="compact-h1" id="heroHeadline">Shaping <span class="gradient-text">Stories Through Colour.</span></h1>
             <p id="bioText" class="compact-bio">
-              Collaborating with directors and cinematographers across feature films, OTT series, music videos, and commercials —
-              bridging <strong>ACES / DaVinci Wide Gamut</strong> color science with Print Film Emulation and AI visual finishing.
+              Collaborating with directors and cinematographers across feature films, OTT series, commercials, and music videos —
+              specializing in <strong>ACES / DaVinci Wide Gamut</strong> colour science, look development, and theatrical DI finishing.
             </p>
             <div class="top-exp-row">
               <div class="top-exp-pill">
@@ -79,44 +81,27 @@
                 <div class="skills-chips" id="skillsChips"></div>
               </div>
               <div class="skills-box skills-box-other">
-                <span class="skills-title" style="margin-bottom:6px; color:var(--text-muted);">OTHER SOFTWARE EXPERTISE</span>
+                <span class="skills-title" style="margin-bottom:6px; color:var(--text-muted);">SECONDARY SKILLS (NLE &amp; AI)</span>
                 <div class="skills-chips" id="otherSkillsChips"></div>
               </div>
             </div>
             <div class="hero-cta" style="margin-bottom:0; margin-top:10px;">
-              <a href="before-after.html" class="btn btn-primary btn-sm">Explore Before / After →</a>
+              <a href="before-after.html" class="btn btn-primary btn-sm" id="heroBaBtn">Explore Before / After →</a>
               <a href="https://www.imdb.com/name/nm14584826/" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">IMDb • nm14584826 ↗</a>
               <a href="https://www.instagram.com/finaltouchpost/" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Instagram • @finaltouchpost ↗</a>
-              <button class="btn btn-ghost btn-sm" onclick="showDemoToast('Resume PDF will be linked from 00_SHOWREEL_/02_RESUME_AND_BIO')">Resume PDF (Soon)</button>
+              <a href="#" target="_blank" rel="noopener" class="btn btn-ghost btn-sm" id="resumePdfBtn" style="display:none;">Download CV (PDF) ↓</a>
             </div>
           </div>
         </div>
 
-        <!-- Clean Showreel Video Player -->
-        <div class="showreel-center-wrap">
-          <div class="showreel-frame" id="showreelPlayer">
-            <div class="showreel-overlay-guard" oncontextmenu="return false;"></div>
-            <div class="watermark-tag">ARYAN KHAN • PREVIEW ONLY</div>
-            <div class="showreel-placeholder">
-              <div class="play-ring" onclick="showDemoToast('Final Master Showreel video will play here (00_SHOWREEL_/01_MASTER_SHOWREEL)')">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M8 5v14l11-7z" />
-                </svg>
-              </div>
-              <p class="placeholder-title">2026 DI Colorist &amp; AI Showreel</p>
-              <p class="placeholder-sub">Protected Stream • No-Download Enabled</p>
-            </div>
-            <div class="player-bar">
-              <span>00:00 / 01:45</span>
-              <div class="progress-track"><div class="progress-fill"></div></div>
-              <span>4K DCI</span>
-            </div>
-          </div>
+        <!-- Clean Showreel Video Player (Auto-hidden in public view until reel uploaded) -->
+        <div class="showreel-center-wrap" id="showreelPlayerWrap">
+          <div class="showreel-frame" id="showreelPlayer"></div>
         </div>
       </div>
     </section>
 
-    <!-- Featured 4-Up Before / After DI Comparison -->
+    <!-- Featured 4-Up Before / After DI Comparison (Auto-hidden if no PUBLIC/PUBLISHED items) -->
     <section id="before-after" class="comparison-section">
       <div class="container">
         <div class="section-head">
@@ -135,22 +120,7 @@
           </div>
         </div>
 
-        <!-- 4 Simultaneous Compact Interactive Before/After Sliders -->
         <div id="mainMultiBaGrid" class="multi-ba-grid"></div>
-      </div>
-    </section>
-
-    <!-- AI Shots & Films Section -->
-    <section id="ai-work" class="ai-section">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="section-tag">AI SHOTS IN FILMS &amp; MUSIC VIDEOS • ARYAN KHAN</span>
-            <h2>AI Shots &amp; Film Showcase</h2>
-          </div>
-          <span class="sync-badge">Click any film to jump directly to the exact YouTube scene</span>
-        </div>
-        <div class="ai-grid" id="aiGrid"></div>
       </div>
     </section>
 
@@ -159,7 +129,7 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="section-tag">VERIFIED IMDb FILMOGRAPHY • NM14584826</span>
+            <span class="section-tag">IMDb FILMOGRAPHY • NM14584826</span>
             <h2>Selected Filmography &amp; Credits</h2>
           </div>
           <div class="imdb-actions">
@@ -170,7 +140,7 @@
         </div>
 
         <div class="imdb-known-bar">
-          <span class="imdb-badge-gold">IMDb VERIFIED</span>
+          <span class="imdb-badge-gold">IMDb CREDITS</span>
           <span><strong>Known For:</strong> Good Morning Sunshine (2023) &bull; Better Half Chi Love Story (2025) &bull; Bhagubai (2026)</span>
         </div>
 
@@ -188,12 +158,48 @@
       </div>
     </section>
 
+    <!-- Secondary Capabilities: AI Visuals, VFX & Finishing (Placed below core DI sections) -->
+    <section id="ai-work" class="ai-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">SECONDARY CAPABILITIES • AI VISUALS, VFX &amp; FINISHING</span>
+            <h2>Supporting AI &amp; Editorial Finishing</h2>
+          </div>
+          <span class="sync-badge">Secondary workflows supporting DI grading</span>
+        </div>
+        <div class="ai-grid" id="aiGrid"></div>
+      </div>
+    </section>
+
+    <!-- Inquiries & Contact Strip -->
+    <section id="contact" class="ai-section" style="border-top: 1px solid var(--border);">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">REPRESENTATION &amp; DI BOOKINGS</span>
+            <h2>Inquiries &amp; Contact</h2>
+          </div>
+        </div>
+        <div id="contactCard" class="top-resume-strip" style="grid-template-columns: 1fr auto; align-items: center;">
+          <div>
+            <div style="font-size:1rem; font-weight:700; margin-bottom:6px;">Aryan Khan — Senior DI Colorist</div>
+            <div id="contactDetails" style="color:var(--text-secondary); font-size:0.9rem;">Mumbai, India • Feature Films, OTT Series, Commercials &amp; Music Videos</div>
+          </div>
+          <div class="hero-cta" style="margin:0;">
+            <a href="https://www.imdb.com/name/nm14584826/" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">IMDb Profile ↗</a>
+            <a href="https://www.instagram.com/finaltouchpost/" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Instagram ↗</a>
+            <a href="https://www.ultraindia.com/" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Ultra Media ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>&copy; 2026 Aryan Khan • Senior DI Colorist &amp; AI Designer. All Rights Reserved.</span>
-      <span class="footer-right">Final Touch Post • Protected Client Portfolio</span>
+      <span>&copy; 2026 Aryan Khan • Senior DI Colorist. All Rights Reserved.</span>
+      <span class="footer-right">Feature Films &bull; OTT Series &bull; Commercials &bull; Music Videos</span>
     </div>
   </footer>
 

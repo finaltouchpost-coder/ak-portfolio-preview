@@ -1,7 +1,7 @@
 {
   "profile": {
     "name": "Aryan Khan",
-    "role": "Senior DI Colorist & AI Artist",
+    "role": "Senior DI Colorist",
     "studio": "Ultra Media & Entertainment",
     "current_company": "Ultra Media & Entertainment",
     "company_url": "https://www.ultraindia.com/",
@@ -16,207 +16,72 @@
       "Bhagubai (2026)"
     ],
     "skills": [
-      "DaVinci Resolve Studio (Mastering & Masking)",
+      "DaVinci Resolve Studio",
       "ACES / ACEScct Pipeline",
       "DaVinci Wide Gamut (DWG)",
-      "AI Visuals & Neural DI"
+      "Print Film Emulation"
     ],
     "other_skills": [
-      "Final Cut Pro X (FCP 10)",
-      "Final Cut Pro 7 (FCP 7)",
-      "Adobe Premiere Pro"
+      "Final Cut Pro",
+      "Adobe Premiere Pro",
+      "AI Visuals & Neural DI"
     ],
-    "tagline": "Shaping Stories Through Colour."
+    "tagline": "Shaping Stories Through Colour.",
+    "bio": "Collaborating with directors and cinematographers across feature films, OTT series, commercials, and music videos — specializing in ACES / DaVinci Wide Gamut colour science, look development, and theatrical DI finishing."
   },
-  "before_after": [
-    {
-      "id": "demo-3-full-4-stage",
-      "category": "tvc",
-      "categoryLabel": "TVC / ADS",
-      "title": "Demo 3 — Full 4-Stage",
-      "desc": "Demo 3: All 4 grading stages uploaded through AK Studio Manager.",
-      "camera": "Sony VENICE 2 • S-Gamut3.Cine / S-Log3",
-      "pipeline": "ACEScct • P3-D65 Theatrical",
-      "deliverable": "Rec.709 • 4K Master",
-      "mainPage": true,
-      "beforeImg": "assets/demo-3-full-4-stage_before.png",
-      "rec709Img": "assets/demo-3-full-4-stage_rec709.png",
-      "baseImg": "assets/demo-3-full-4-stage_base.png",
-      "afterImg": "assets/demo-3-full-4-stage_after.png",
-      "videoUrl": "",
-      "visibility": "PUBLIC"
-    },
-    {
-      "id": "demo-2-backend-only",
-      "category": "songs",
-      "categoryLabel": "SONGS / MUSIC VIDEOS",
-      "title": "Demo 2 — Backend Only",
-      "desc": "Demo 2: Backend Only (shows on Before/After page only, not Main Page).",
-      "camera": "RED V-Raptor 8K • IPP2",
-      "pipeline": "DaVinci Wide Gamut (DWG)",
-      "deliverable": "Rec.709 • 4K Master",
-      "mainPage": false,
-      "beforeImg": "assets/demo-2-backend-only_before.png",
-      "rec709Img": "",
-      "baseImg": "",
-      "afterImg": "assets/demo-2-backend-only_after.png",
-      "videoUrl": "",
-      "visibility": "PUBLIC"
-    },
-    {
-      "id": "demo-1-log-rec709",
-      "category": "films",
-      "categoryLabel": "WEB SERIES & FILMS",
-      "title": "Demo 1 — Log + Rec709",
-      "desc": "Demo 1: Uploaded Log + Rec.709 only (no Advanced Grade) — Main Page + Before/After.",
-      "camera": "ARRI Alexa Mini LF • LogC4",
-      "pipeline": "ACEScct • DaVinci Resolve",
-      "deliverable": "Rec.709 • 4K Master",
-      "mainPage": true,
-      "beforeImg": "assets/demo-1-log-rec709_before.png",
-      "rec709Img": "assets/demo-1-log-rec709_rec709.png",
-      "baseImg": "",
-      "afterImg": "assets/demo-1-log-rec709_rec709.png",
-      "videoUrl": "",
-      "visibility": "PUBLIC"
-    },
-    {
-      "id": "test-i",
-      "category": "tvc",
-      "categoryLabel": "TVC / ADS",
-      "title": "test i",
-      "desc": "Color graded in DaVinci Resolve Studio.",
-      "camera": "ARRI Alexa Mini LF • LogC4",
-      "pipeline": "DaVinci WG/Intermediate • Rec.709 Gamma 2.4",
-      "deliverable": "Rec.709 • 4K Master",
-      "mainPage": true,
-      "beforeImg": "assets/test-i_before.png",
-      "rec709Img": "assets/test-i_rec709.png",
-      "baseImg": "",
-      "afterImg": "assets/test-i_rec709.png",
-      "videoUrl": "",
-      "visibility": "PUBLIC"
-    },
-    {
-      "id": "bajaj-tvc",
-      "category": "tvc",
-      "categoryLabel": "TVC / ADS",
-      "title": "Mumbai Dusk — Commercial TVC (Demo)",
-      "desc": "Teal & amber commercial grade on a rain-slicked Indian boulevard with controlled speculars and crisp subject separation.",
-      "camera": "ARRI Alexa Mini LF • LogC4",
-      "pipeline": "ACEScct • DaVinci Resolve",
-      "deliverable": "Rec.709 • 4K Master",
-      "beforeImg": "assets/tvc_before.png",
-      "afterImg": "assets/tvc_after.png",
-      "visibility": "PUBLIC"
-    },
-    {
-      "id": "neon-song",
-      "category": "songs",
-      "categoryLabel": "SONGS / MUSIC VIDEOS",
-      "title": "Indie Stage — Music Video (Demo)",
-      "desc": "Vibrant magenta and cyan volumetric stage lighting with rich shadow roll-off and natural Indian skin tones.",
-      "camera": "RED V-Raptor 8K • IPP2",
-      "pipeline": "DaVinci Wide Gamut",
-      "deliverable": "Rec.709 / P3 • 4K",
-      "beforeImg": "assets/song_before.png",
-      "afterImg": "assets/song_after.png",
-      "visibility": "PUBLIC"
-    },
-    {
-      "id": "shadow-film",
-      "category": "films",
-      "categoryLabel": "WEB SERIES & FILMS",
-      "title": "Mumbai Noir — Thriller Series (Demo)",
-      "desc": "Moody rain-soaked night look balancing warm tungsten practicals against deep teal shadows and 35mm grain.",
-      "camera": "Sony VENICE 2 • S-Gamut3.Cine / S-Log3",
-      "pipeline": "ACEScct • 35mm Print Emulation",
-      "deliverable": "HDR10 & Rec.709 • OTT",
-      "mainPage": true,
-      "beforeImg": "assets/film_before.png",
-      "afterImg": "assets/film_after.png",
-      "visibility": "PUBLIC"
-    },
-    {
-      "id": "featured-tvc-4",
-      "category": "tvc",
-      "categoryLabel": "TVC / ADS",
-      "title": "Monsoon Drive — Commercial (Demo)",
-      "desc": "Color-managed DaVinci Wide Gamut commercial grade preserving highlight roll-off and rich street reflections.",
-      "camera": "RED V-Raptor • IPP2 / Log3G10",
-      "pipeline": "DaVinci WG/Intermediate • Rec.709 Gamma 2.4",
-      "deliverable": "Rec.709 • 4K Master",
-      "mainPage": true,
-      "beforeImg": "assets/tvc_before.png",
-      "afterImg": "assets/tvc_after.png",
-      "visibility": "PUBLIC"
-    }
-  ],
+  "before_after": [],
   "advanced_nodes": [
     {
       "id": "node-1",
-      "num": "01",
-      "name": "CST / ACEScct Input",
-      "layer": "Layer 1 • Color Space",
-      "desc": "Transforms camera LogC4 / S-Gamut3.Cine into DaVinci Wide Gamut / ACEScct working space."
+      "title": "CST / ACEScct Input",
+      "technique": "DI PIPELINE",
+      "desc": "Transforms camera LogC4 / S-Gamut3.Cine into DaVinci Wide Gamut / ACEScct working space.",
+      "visibility": "PUBLIC"
     },
     {
       "id": "node-2",
-      "num": "02",
-      "name": "Primary Exposure & Contrast",
-      "layer": "Layer 2 • Balance",
-      "desc": "Sets theatrical toe/shoulder roll-off, neutralizes black levels, and balances highlight headroom."
+      "title": "Primary Exposure & Contrast",
+      "technique": "DI PIPELINE",
+      "desc": "Sets theatrical toe/shoulder roll-off, neutralizes black levels, and balances highlight headroom.",
+      "visibility": "PUBLIC"
     },
     {
       "id": "node-3",
-      "num": "03",
-      "name": "Skin Qualifier + Mask",
-      "layer": "Layer 3 • Isolation",
-      "desc": "3D Keyer + soft tracked Power Window isolating Indian skin tones for natural warmth."
+      "title": "Skin Qualifier + Mask",
+      "technique": "DI PIPELINE",
+      "desc": "3D Keyer + soft tracked Power Window isolating Indian skin tones for natural warmth.",
+      "visibility": "PUBLIC"
     },
     {
       "id": "node-4",
-      "num": "04",
-      "name": "Power Window Relight",
-      "layer": "Layer 4 • Depth",
-      "desc": "Directional gradient vignette & teal-cyan shadow separation to guide viewer attention."
+      "title": "Power Window Relight",
+      "technique": "DI PIPELINE",
+      "desc": "Directional gradient vignette & teal-cyan shadow separation to guide viewer attention.",
+      "visibility": "PUBLIC"
     },
     {
       "id": "node-5",
-      "num": "05",
-      "name": "Halation & 35mm Grain",
-      "layer": "Layer 5 • Finishing",
-      "desc": "Subtle filmic halation on practical highlights + 2383 print curve & fine 35mm grain."
+      "title": "Halation & 35mm Grain",
+      "technique": "DI PIPELINE",
+      "desc": "Subtle filmic halation on practical highlights + 2383 print curve & fine 35mm grain.",
+      "visibility": "PUBLIC"
     }
   ],
   "ai_work": [
     {
-      "tag": "AI VISUAL DESIGN",
       "title": "AI Concept Art & Look-Dev",
-      "desc": "Designing cinematic mood-boards, key art, and generative visual sequences integrated seamlessly into live-action films and commercials."
+      "desc": "Pre-visualization moodboards and look references supporting DI grading."
     },
     {
-      "tag": "AI-ASSISTED DI",
-      "title": "Neural Masking, Relight & Cleanup",
-      "desc": "Using AI Magic Mask, Depth Map relighting, SuperScale 4K/8K upscaling, and temporal noise reduction inside DaVinci Resolve Studio."
+      "title": "Neural Masking & Cleanup",
+      "desc": "Secondary isolation, sky replacement, and beauty/cleanup finishing."
     },
     {
-      "tag": "CUSTOM AI DI PIPELINE",
-      "title": "Automated DI & Finishing Tools",
-      "desc": "Building custom AI-powered workflows for RAW/Video conversion, restoration, and rapid look-matching across cinema cameras."
+      "title": "NLE Editorial Finishing",
+      "desc": "Online conform and finishing in Final Cut Pro and Adobe Premiere Pro."
     }
   ],
-  "ai_shots": [
-    {
-      "id": "tu-aaja-sangi-demo",
-      "film": "Tu Aaja Sangi (Demo Slot)",
-      "shots": "AI Shots & DI Color Grade",
-      "desc": "Custom AI-generated visual shots seamlessly integrated and DI graded to match live-action footage.",
-      "poster": "assets/song_after.png",
-      "youtube_url": "https://www.youtube.com/",
-      "start_seconds": 65
-    }
-  ],
+  "ai_shots": [],
   "upcoming": [
     {
       "title": "Kevin Knife - A Killer Mystery",

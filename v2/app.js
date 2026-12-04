@@ -1,91 +1,35 @@
+const IS_DEMO_MODE = new URLSearchParams(window.location.search).get('demo') === '1';
+const IS_EDIT_MODE = new URLSearchParams(window.location.search).get('edit') === '1';
+const GAS_BRIDGE = typeof google !== 'undefined' && google.script && google.script.run;
+
 const FALLBACK_DATA = {
   profile: {
+    name: 'Aryan Khan',
+    role: 'Senior DI Colorist',
+    tagline: 'Shaping Stories Through Colour.',
     skills: [
       'DaVinci Resolve Studio',
-      'Final Cut Pro X (FCP 10)',
-      'Final Cut Pro 7 (FCP 7)',
-      'Adobe Premiere Pro',
-      'ACES / ACEScct',
+      'ACES / ACEScct Pipeline',
       'DaVinci Wide Gamut (DWG)',
-      'AI Visual Design & DI'
+      'Print Film Emulation'
+    ],
+    other_skills: [
+      'Final Cut Pro',
+      'Adobe Premiere Pro',
+      'AI Visuals & Neural DI'
     ]
   },
-  before_after: [
-    {
-      id: 'bajaj-tvc',
-      category: 'tvc',
-      categoryLabel: 'TVC / ADS',
-      title: 'Mumbai Dusk — Commercial TVC (Demo)',
-      desc: 'Teal & amber commercial grade on a rain-slicked Indian boulevard with controlled speculars and crisp subject separation.',
-      camera: 'ARRI Alexa Mini LF • LogC4',
-      pipeline: 'ACEScct • DaVinci Resolve',
-      deliverable: 'Rec.709 • 4K Master',
-      beforeImg: 'assets/tvc_before.png',
-      afterImg: 'assets/tvc_after.png'
-    },
-    {
-      id: 'neon-song',
-      category: 'songs',
-      categoryLabel: 'SONGS / MUSIC VIDEOS',
-      title: 'Indie Stage — Music Video (Demo)',
-      desc: 'Vibrant magenta and cyan volumetric stage lighting with rich shadow roll-off and natural Indian skin tones.',
-      camera: 'RED V-Raptor 8K • IPP2',
-      pipeline: 'DaVinci Wide Gamut',
-      deliverable: 'Rec.709 / P3 • 4K',
-      beforeImg: 'assets/song_before.png',
-      afterImg: 'assets/song_after.png'
-    },
-    {
-      id: 'shadow-film',
-      category: 'films',
-      categoryLabel: 'WEB SERIES & FILMS',
-      title: 'Mumbai Noir — Thriller Series (Demo)',
-      desc: 'Moody rain-soaked night look balancing warm tungsten practicals against deep teal shadows and 35mm grain.',
-      camera: 'Sony VENICE 2 • S-Gamut3.Cine',
-      pipeline: 'ACEScct • 35mm Print Emulation',
-      deliverable: 'HDR10 & Rec.709 • OTT',
-      beforeImg: 'assets/film_before.png',
-      afterImg: 'assets/film_after.png'
-    }
-  ],
-  advanced_nodes: [
-    { id: 'node-1', num: '01', name: 'CST / ACEScct Input', layer: 'Layer 1 • Color Space', desc: 'Transforms camera LogC4 / S-Gamut3.Cine into DaVinci Wide Gamut / ACEScct working space.' },
-    { id: 'node-2', num: '02', name: 'Primary Exposure & Contrast', layer: 'Layer 2 • Balance', desc: 'Sets theatrical toe/shoulder roll-off, neutralizes black levels, and balances highlight headroom.' },
-    { id: 'node-3', num: '03', name: 'Skin Qualifier + Mask', layer: 'Layer 3 • Isolation', desc: '3D Keyer + soft tracked Power Window isolating Indian skin tones for natural warmth.' },
-    { id: 'node-4', num: '04', name: 'Power Window Relight', layer: 'Layer 4 • Depth', desc: 'Directional gradient vignette & teal-cyan shadow separation to guide viewer attention.' },
-    { id: 'node-5', num: '05', name: 'Halation & 35mm Grain', layer: 'Layer 5 • Finishing', desc: 'Subtle filmic halation on practical highlights + 2383 print curve & fine 35mm grain.' }
-  ],
-  ai_work: [
-    { tag: 'AI VISUAL DESIGN', title: 'AI Concept Art & Look-Dev', desc: 'Designing cinematic mood-boards, key art, and generative visual sequences integrated seamlessly into live-action films and commercials.' },
-    { tag: 'AI-ASSISTED DI', title: 'Neural Masking, Relight & Cleanup', desc: 'Using AI Magic Mask, Depth Map relighting, SuperScale 4K/8K upscaling, and temporal noise reduction inside DaVinci Resolve Studio.' },
-    { tag: 'AK STUDIO AI PIPELINE', title: 'Automated DI & Finishing Tools', desc: 'Building custom AI-powered studio workflows for RAW/Video conversion, watermark cleanup, and rapid look-matching across cameras.' }
-  ],
-  upcoming: [
-    {
-      title: 'Upcoming Feature / Web Series (Slot 1)',
-      format: 'Feature Film • DI & AI in Progress',
-      status: 'Director Approved Teaser',
-      note: 'Poster & approved BTS grabs will auto-sync from Drive folder: 03_UPCOMING_PROJECTS',
-      poster: 'assets/film_after.png'
-    },
-    {
-      title: 'Upcoming Brand TVC Campaign (Slot 2)',
-      format: 'Commercial TVC • Finishing',
-      status: 'In DI Suite',
-      note: 'Ready to publish after client/agency sign-off via Mac or OnePlus 12 Manager.',
-      poster: 'assets/tvc_after.png'
-    }
-  ],
-  imdb_credits: [
-    { id: 'gangubai', title: 'Gangubai Kathiawadi', year: 'Feature Film', type: 'Theatrical Feature', role: 'DI Team / Color Pipeline', poster: 'assets/film_after.png', visible: true },
-    { id: 'night-manager', title: 'The Night Manager', year: 'Web Series', type: 'OTT Series', role: 'DI Colorist / Finishing', poster: 'assets/tvc_after.png', visible: true },
-    { id: 'khotachiwadi', title: 'Khotachiwadi', year: 'Film Project', type: 'Cinema / Feature', role: 'DI Colorist', poster: 'assets/song_after.png', visible: true },
-    { id: 'montage', title: 'Montage', year: 'Film Project', type: 'Feature / Short', role: 'DI Colorist & AI Design', poster: 'assets/film_after.png', visible: true }
-  ]
+  before_after: [],
+  reels: {},
+  advanced_nodes: [],
+  ai_work: [],
+  ai_shots: [],
+  upcoming: [],
+  imdb_credits: []
 };
 
 let APP_DATA = FALLBACK_DATA;
-let activeProjectId = FALLBACK_DATA.before_after[0].id;
+let activeProjectId = '';
 let activeFilter = 'all';
 let nodeStates = { 'node-1': true, 'node-2': true, 'node-3': true, 'node-4': true, 'node-5': true };
 let maskVisible = false;
@@ -549,8 +493,6 @@ function getSoftwareIconSvg(label) {
   return `<svg class="skill-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" fill="#9ca3af"/></svg>`;
 }
 
-const IS_EDIT_MODE = new URLSearchParams(window.location.search).get('edit') === '1';
-
 function enableInlineEditing() {
   if (!IS_EDIT_MODE) return;
   if (!document.getElementById('editModeBanner')) {
@@ -811,14 +753,101 @@ function renderMultiBeforeAfter() {
   }
 }
 
+function renderShowreelSection() {
+  const wrap = document.getElementById('showreelPlayerWrap');
+  const box = document.getElementById('showreelPlayer');
+  if (!wrap || !box) return;
+  const reels = APP_DATA.reels || {};
+  const primary = reels.main_showreel || Object.values(reels).find((r) => r && r.url) || null;
+  const url = primary && primary.url ? String(primary.url).trim() : '';
+  if (!url) {
+    if (!IS_EDIT_MODE && !IS_DEMO_MODE) {
+      wrap.style.display = 'none';
+      return;
+    }
+    wrap.style.display = '';
+    box.innerHTML = `<div class="showreel-placeholder"><p class="placeholder-title">2026 DI Colorist Showreel</p><p class="placeholder-sub">Upload a master MP4 or Vimeo/YouTube link in Manager V18 / Web Admin.</p></div>`;
+    return;
+  }
+  wrap.style.display = '';
+  if (url.endsWith('.mp4') || url.endsWith('.mov') || url.startsWith('assets/') || url.startsWith('demo_assets/')) {
+    box.innerHTML = `<video src="${url}" controls playsinline controlsList="nodownload" preload="metadata" style="width:100%; height:100%; display:block;"></video>`;
+  } else {
+    box.innerHTML = `<iframe src="${url}" allowfullscreen title="${primary.title || '2026 DI Colorist Showreel'}" style="width:100%; height:100%; border:0; display:block;"></iframe>`;
+  }
+}
+
+function renderContactAndCv() {
+  const p = APP_DATA.profile || {};
+  const resumeBtn = document.getElementById('resumePdfBtn');
+  if (resumeBtn) {
+    if (p.resume_pdf) {
+      resumeBtn.href = p.resume_pdf;
+      resumeBtn.style.display = '';
+    } else {
+      resumeBtn.style.display = 'none';
+    }
+  }
+  const c = APP_DATA.contact || {};
+  const detailsEl = document.getElementById('contactDetails');
+  if (detailsEl) {
+    const parts = [
+      c.location || 'Mumbai, India',
+      c.email ? `Email: ${c.email}` : '',
+      c.phone ? `Phone: ${c.phone}` : '',
+    ].filter(Boolean);
+    detailsEl.textContent = parts.join(' • ');
+  }
+}
+
+function applyPublicSectionVisibility() {
+  const sv = APP_DATA.section_visibility || {};
+  const hasBa = (APP_DATA.before_after || []).length > 0;
+  const hasAi = (APP_DATA.ai_shots || []).length > 0;
+  const baSec = document.getElementById('before-after');
+  if (baSec) {
+    if (sv.before_after === false || (!hasBa && !IS_EDIT_MODE && !IS_DEMO_MODE)) {
+      baSec.style.display = 'none';
+    }
+  }
+  const aiSec = document.getElementById('ai-work');
+  if (aiSec) {
+    if (sv.ai_vfx === false || (!hasAi && !IS_EDIT_MODE && !IS_DEMO_MODE)) {
+      aiSec.style.display = 'none';
+    }
+  }
+  const heroBaBtn = document.getElementById('heroBaBtn');
+  if (heroBaBtn && !hasBa && !IS_EDIT_MODE && !IS_DEMO_MODE) {
+    heroBaBtn.style.display = 'none';
+  }
+}
+
 async function initApp() {
+  const menuBtn = document.getElementById('mobileMenuBtn');
+  const nav = document.getElementById('navLinks');
+  if (menuBtn && nav) {
+    menuBtn.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', String(open));
+    });
+  }
+
   try {
-    const res = await fetch('portfolio_data.json');
-    if (res.ok) {
-      APP_DATA = await res.json();
-      activeProjectId = APP_DATA.before_after[0].id;
+    if (GAS_BRIDGE) {
+      APP_DATA = await new Promise((resolve, reject) => {
+        google.script.run.withSuccessHandler(resolve).withFailureHandler(reject).getPortfolioForPreview('');
+      });
+    } else {
+      const dataFile = IS_DEMO_MODE ? 'demo_portfolio_data.json' : 'portfolio_data.json';
+      const res = await fetch(`${dataFile}?t=${Date.now()}`);
+      if (res.ok) {
+        APP_DATA = await res.json();
+      }
     }
   } catch (_) {}
+
+  activeProjectId = (APP_DATA.before_after && APP_DATA.before_after[0]) ? APP_DATA.before_after[0].id : '';
+  renderShowreelSection();
   renderProjects();
   renderMultiBeforeAfter();
   renderNodes();
@@ -827,6 +856,8 @@ async function initApp() {
   renderUpcoming();
   renderImdbCredits();
   renderSkills();
+  renderContactAndCv();
+  applyPublicSectionVisibility();
 }
 
 initApp();

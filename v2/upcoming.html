@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Aryan Khan — Upcoming Projects</title>
+  <title>Upcoming Releases — Aryan Khan | Senior DI Colorist</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
@@ -16,32 +16,35 @@
         <img src="assets/finaltouchpost_logo_cropped.png" alt="Final Touch Post Logo" class="brand-logo" />
         <div class="brand-text">
           <span class="brand-name">ARYAN KHAN</span>
-          <span class="brand-role">SENIOR DI COLORIST &amp; AI ARTIST • UPCOMING</span>
+          <span class="brand-role">SENIOR DI COLORIST</span>
         </div>
       </a>
 
-      <nav class="nav-links">
-        <a href="index.html">Showreel</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html#showreel">Showreel</a>
         <a href="before-after.html">Before / After</a>
-        <a href="upcoming.html">Upcoming</a>
-        <a href="index.html#imdb-credits">IMDb Credits</a>
+        <a href="index.html#imdb-credits">Filmography</a>
+        <a href="upcoming.html" class="nav-active">Upcoming</a>
+        <a href="index.html#ai-work">Secondary: AI &amp; NLE</a>
+        <a href="index.html#contact">Contact</a>
       </nav>
 
-      <div class="header-actions">
-        <a href="index.html" class="btn btn-primary btn-sm">← Home Page</a>
+      <div class="header-actions" style="display:flex; align-items:center; gap:8px;">
+        <a href="https://www.imdb.com/name/nm14584826/" target="_blank" rel="noopener" class="demo-pill" style="text-decoration:none;">IMDb Profile ↗</a>
+        <button id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">☰</button>
       </div>
     </div>
   </header>
 
   <main>
-    <section id="upcoming" class="upcoming-section">
+    <section class="upcoming-section" style="padding-top:36px;">
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="section-tag">IN THE DI SUITE • COMING SOON</span>
-            <h2>Upcoming Projects</h2>
+            <span class="section-tag">IN POST-PRODUCTION &amp; UPCOMING RELEASES • IMDb NM14584826</span>
+            <h2>Upcoming Feature Films &amp; OTT</h2>
           </div>
-          <span class="sync-badge">Published after Director / Producer confirmation</span>
+          <a href="index.html" class="btn btn-secondary btn-sm">← Back to Home</a>
         </div>
         <div class="upcoming-grid" id="upcomingGrid"></div>
       </div>
@@ -50,11 +53,12 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>&copy; 2026 Aryan Khan • Senior DI Colorist &amp; AI Artist. All Rights Reserved.</span>
-      <span class="footer-right">Upcoming Projects • Protected Client View</span>
+      <span>&copy; 2026 Aryan Khan • Senior DI Colorist. All Rights Reserved.</span>
+      <span class="footer-right">Feature Films &bull; OTT Series &bull; Commercials &bull; Music Videos</span>
     </div>
   </footer>
 
+  <div id="demoToast" class="demo-toast"></div>
   <script src="app.js"></script>
 </body>
 </html>
