@@ -323,20 +323,146 @@ function renderAiWork() {
   grid.innerHTML = shotCards + capCards;
 }
 
-function renderUpcoming() {
-  const grid = document.getElementById('upcomingGrid');
-  if (!grid) return;
-  grid.innerHTML = APP_DATA.upcoming.map((u) => `
-    <div class="upcoming-card ${u.poster ? '' : 'no-poster'}">
+function isUpcomingPublic(u) {
+  if (!u || u.hidden) return false;
+  if (IS_EDIT_MODE || IS_DEMO_MODE) return true;
+  if (u.visibility === 'PRIVATE DRAFT' || u.visibility === 'ARCHIVED') return false;
+  if (u.visibility && !['PUBLISHED', 'PUBLIC', 'PREVIEW'].includes(u.visibility)) return false;
+  if (u.approved === false) return false;
+  return true;
+}
+
+function getProjectDetailUrl(id, src) {
+  const safeId = encodeURIComponent(id || '');
+  const safeSrc = encodeURIComponent(src || 'upcoming');
+  if (GAS_BRIDGE) return `?view=project&id=${safeId}&src=${safeSrc}`;
+  return `project.html?id=${safeId}&src=${safeSrc}`;
+}
+
+function renderUpcomingCardHtml(u, isImdb) {
+  const badgeTxt = isImdb ? 'IMDb Listed' : (u.imdb_status || 'Independent Project');
+  const detailUrl = getProjectDetailUrl(u.id || u.title, 'upcoming');
+  const release = u.expected_release || u.year || '';
+  const typeTxt = [u.project_type || u.format, u.language, release].filter(Boolean).join(' • ');
+  return `
+    <a href="${detailUrl}" class="upcoming-card ${u.poster ? '' : 'no-poster'}" style="text-decoration:none; color:inherit;">
       ${u.poster ? `<img src="${u.poster}" alt="${u.title}" draggable="false" />` : ''}
       <div class="upcoming-body">
-        <span class="status-pill">${u.status}</span>
+        <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+          <span class="status-pill">${u.status || 'In Post-Production'}</span>
+          <span class="status-pill" style="border-color:rgba(212,163,89,0.4); color:var(--amber);">${badgeTxt}</span>
+        </div>
         <h4>${u.title}</h4>
-        <span class="meta">${u.format}</span>
-        <p>${u.note}</p>
+        ${typeTxt ? `<span class="meta">${typeTxt}</span>` : ''}
+        ${u.role ? `<div style="font-size:0.8rem; color:var(--amber); margin-top:4px;">Role: ${u.role}</div>` : ''}
+        ${u.description ? `<p>${u.description}</p>` : (u.note ? `<p>${u.note}</p>` : '')}
+      </div>
+    </a>
+  `;
+}
+
+function renderUpcoming() {
+  const imdbGrid = document.getElementById('upcomingImdbGrid');
+  const indGrid = document.getElementById('upcomingIndependentGrid');
+  const legacyGrid = document.getElementById('upcomingGrid');
+  const items = (APP_DATA.upcoming || []).filter(isUpcomingPublic);
+
+  if (imdbGrid && indGrid) {
+    const imdbList = items.filter((u) => u.imdb_status === 'IMDb Listed' && Boolean(u.imdb_url));
+    const indList = items.filter((u) => !(u.imdb_status === 'IMDb Listed' && Boolean(u.imdb_url)));
+    const imdbWrap = document.getElementById('upcomingImdbWrap');
+    const indWrap = document.getElementById('upcomingIndWrap');
+    if (imdbWrap) imdbWrap.style.display = imdbList.length ? 'block' : 'none';
+    if (indWrap) indWrap.style.display = indList.length ? 'block' : 'none';
+    imdbGrid.innerHTML = imdbList.map((u) => renderUpcomingCardHtml(u, true)).join('');
+    indGrid.innerHTML = indList.map((u) => renderUpcomingCardHtml(u, false)).join('');
+    return;
+  }
+  if (legacyGrid) {
+    legacyGrid.innerHTML = items.map((u) => renderUpcomingCardHtml(u, u.imdb_status === 'IMDb Listed' && Boolean(u.imdb_url))).join('');
+  }
+}
+
+function renderProjectDetailPage() {
+  const root = document.getElementById('projectDetailRoot');
+  if (!root) return;
+  const params = new URLSearchParams(window.location.search);
+  const pid = (params.get('id') || '').trim().toLowerCase();
+  const src = (params.get('src') || 'upcoming').trim().toLowerCase();
+
+  let proj = null;
+  if (src === 'imdb') {
+    proj = (APP_DATA.imdb_credits || []).find((x) => String(x.id || x.title).toLowerCase() === pid);
+  }
+  if (!proj) {
+    proj = (APP_DATA.upcoming || []).find((x) => String(x.id || x.title).toLowerCase() === pid)
+      || (APP_DATA.imdb_credits || []).find((x) => String(x.id || x.title).toLowerCase() === pid);
+  }
+  if (!proj) {
+    root.innerHTML = `<div class="top-resume-strip" style="grid-template-columns:1fr;"><h2>Project Not Found</h2><p style="color:var(--text-secondary);">This project is either private, archived, or not yet published.</p></div>`;
+    return;
+  }
+
+  document.title = `${proj.title} — Aryan Khan | Senior DI Colorist`;
+  const isImdbListed = Boolean(proj.imdb_url) && (proj.imdb_status === 'IMDb Listed' || src === 'imdb');
+  const listingBadge = isImdbListed ? 'IMDb Listed Project' : (proj.imdb_status || 'Independently Added Project');
+  const metaFields = [
+    ['My Professional Role', proj.role || 'Senior DI Colorist'],
+    ['Project Status', proj.status],
+    ['Project Type', proj.project_type || proj.format || proj.type],
+    ['Expected Release / Year', proj.expected_release || proj.year],
+    ['Language', proj.language],
+    ['Genre', proj.genre],
+    ['Director', proj.director],
+    ['Cinematographer / DOP', proj.dop],
+    ['Producer', proj.producer],
+    ['Production House', proj.production_house],
+    ['Cast', proj.cast],
+  ].filter(([, v]) => Boolean(String(v || '').trim()));
+
+  const linkedBa = (APP_DATA.before_after || []).filter((b) =>
+    Array.isArray(proj.before_after_ids) && proj.before_after_ids.includes(b.id)
+  );
+
+  root.innerHTML = `
+    ${proj.banner ? `<img src="${proj.banner}" alt="${proj.title} Banner" class="proj-banner" />` : ''}
+    <div class="proj-layout">
+      <div>
+        ${proj.poster ? `<img src="${proj.poster}" alt="${proj.title}" class="proj-poster" />` : ''}
+      </div>
+      <div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px;">
+          ${proj.status ? `<span class="status-pill">${proj.status}</span>` : ''}
+          <span class="status-pill" style="border-color:rgba(212,163,89,0.45); color:var(--amber);">${listingBadge}</span>
+        </div>
+        <h1 class="compact-h1" style="margin-bottom:10px;">${proj.title}</h1>
+        ${proj.description ? `<p class="compact-bio" style="margin-bottom:16px;">${proj.description}</p>` : ''}
+        <div class="proj-meta-grid">
+          ${metaFields.map(([k, v]) => `<div class="proj-meta-box"><span class="proj-meta-k">${k}</span><div class="proj-meta-v">${v}</div></div>`).join('')}
+        </div>
+        <div class="hero-cta" style="margin-top:16px;">
+          ${proj.trailer_url ? `<a href="${proj.trailer_url}" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Watch Trailer / Teaser ↗</a>` : ''}
+          ${proj.official_url ? `<a href="${proj.official_url}" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Official Project Link ↗</a>` : ''}
+          ${proj.imdb_url ? `<a href="${proj.imdb_url}" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">View on IMDb ↗</a>` : ''}
+        </div>
       </div>
     </div>
-  `).join('');
+    ${linkedBa.length ? `
+      <div style="margin-top:32px;">
+        <h3 style="margin-bottom:14px;">Approved Before / After DI Stills</h3>
+        <div class="multi-ba-grid">
+          ${linkedBa.map((b) => `
+            <div class="ba-card" style="padding:14px;">
+              <h4 style="margin:0 0 8px;">${b.title}</h4>
+              <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+                ${b.beforeImg ? `<img src="${b.beforeImg}" alt="Before" style="width:100%; border-radius:6px;" />` : ''}
+                ${b.afterImg ? `<img src="${b.afterImg}" alt="After" style="width:100%; border-radius:6px;" />` : ''}
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      </div>` : ''}
+  `;
 }
 
 let activeImdbFilter = 'all';
@@ -441,9 +567,9 @@ function renderImdbCredits() {
   const monthNames = ['', 'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   grid.innerHTML = activeImdbFilter === 'upcoming' ? '' : list.map((c) => {
     const mStr = c.month && monthNames[c.month] ? `${monthNames[c.month]} ` : '';
-    const href = c.imdb_url || 'https://www.imdb.com/name/nm14584826/';
+    const href = getProjectDetailUrl(c.id || c.title, 'imdb');
     return `
-      <a href="${href}" target="_blank" rel="noopener noreferrer" class="imdb-card ${c.knownFor ? 'known-for' : ''}" title="View ${c.title} on IMDb">
+      <a href="${href}" class="imdb-card ${c.knownFor ? 'known-for' : ''}" title="View ${c.title} details">
         ${c.poster ? `
           <div class="imdb-poster">
             <img src="${c.poster}" alt="${c.title}" draggable="false" />
@@ -846,6 +972,7 @@ async function initApp() {
   renderAiWork();
   renderUpcoming();
   renderImdbCredits();
+  renderProjectDetailPage();
   renderSkills();
   renderContactAndCv();
   applyPublicSectionVisibility();

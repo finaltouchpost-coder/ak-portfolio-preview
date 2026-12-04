@@ -41,12 +41,23 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="section-tag">IN POST-PRODUCTION &amp; UPCOMING RELEASES • IMDb NM14584826</span>
-            <h2>Upcoming Feature Films &amp; OTT</h2>
+            <span class="section-tag">IN PRODUCTION, DI &amp; UPCOMING RELEASES</span>
+            <h2>Upcoming Feature Films, OTT &amp; Commercials</h2>
           </div>
           <a href="index.html" class="btn btn-secondary btn-sm">← Back to Home</a>
         </div>
-        <div class="upcoming-grid" id="upcomingGrid"></div>
+
+        <div id="upcomingImdbWrap" style="margin-bottom:32px;">
+          <h3 style="font-size:1.1rem; margin-bottom:14px; color:var(--amber);">IMDb Listed Projects</h3>
+          <div class="upcoming-grid" id="upcomingImdbGrid"></div>
+        </div>
+
+        <div id="upcomingIndWrap">
+          <h3 style="font-size:1.1rem; margin-bottom:14px; color:var(--amber);">Independently Added Projects (Pre-IMDb / In Progress)</h3>
+          <div class="upcoming-grid" id="upcomingIndependentGrid"></div>
+        </div>
+
+        <div class="upcoming-grid" id="upcomingGrid" style="display:none;"></div>
       </div>
     </section>
   </main>
