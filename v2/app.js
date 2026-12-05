@@ -759,6 +759,7 @@ function _renderMultiGridInto(containerEl, list, prefix) {
           </div>
           <button type="button" class="ba-badge ba-badge-left" id="${prefix}RawBadge_${idx}" onclick="snapNamedSlider('${prefix}', ${idx}, 100)">RAW</button>
           <button type="button" class="ba-badge ba-badge-right" id="${prefix}Badge_${idx}" onclick="snapNamedSlider('${prefix}', ${idx}, 0)">GRADED</button>
+          <img src="${p.logoUrl || 'assets/finaltouchpost_logo_cropped.png'}" alt="Final Touch Post" class="ba-corner-watermark-logo" draggable="false" />
           <div class="ba-divider" id="${prefix}Div_${idx}">
             <div class="ba-handle">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
@@ -988,6 +989,24 @@ function applyPublicSectionVisibility() {
   }
 }
 
+function renderBrandPartners() {
+  const wrap = document.getElementById('brandPartnersWrap');
+  const grid = document.getElementById('brandPartnersGrid');
+  if (!wrap || !grid) return;
+  const list = APP_DATA.brand_partners || [];
+  if (!list.length) {
+    wrap.style.display = 'none';
+    return;
+  }
+  wrap.style.display = '';
+  grid.innerHTML = list.map((b) => `
+    <div class="brand-partner-pill" title="${b.name}">
+      <img src="${b.logo}" alt="${b.name}" class="brand-partner-logo" loading="lazy" />
+      <span class="brand-partner-name">${b.name}</span>
+    </div>
+  `).join('');
+}
+
 async function initApp() {
   const menuBtn = document.getElementById('mobileMenuBtn');
   const nav = document.getElementById('navLinks');
@@ -1014,6 +1033,7 @@ async function initApp() {
 
   activeProjectId = (APP_DATA.before_after && APP_DATA.before_after[0]) ? APP_DATA.before_after[0].id : '';
   renderShowreelSection();
+  renderBrandPartners();
   renderProjects();
   renderMultiBeforeAfter();
   renderNodes();

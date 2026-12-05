@@ -118,7 +118,7 @@
       "id": "levex-tissue-closeup",
       "category": "tvc",
       "categoryLabel": "TVC / ADS",
-      "title": "Levex Tissue — Ad (Close-Up)",
+      "title": "Lavex Tissue — Ad (Close-Up)",
       "desc": "Log → Base Grade → Final skin-tone & practical warmth.",
       "camera": "Digital Cinema",
       "pipeline": "DaVinci Resolve Studio",
@@ -135,7 +135,7 @@
       "id": "levex-tissue-twoshot",
       "category": "tvc",
       "categoryLabel": "TVC / ADS",
-      "title": "Levex Tissue — Ad (Two-Shot)",
+      "title": "Lavex Tissue — Ad (Two-Shot)",
       "desc": "Log → Base Grade → Final dual skin-tone & teal depth.",
       "camera": "Digital Cinema",
       "pipeline": "DaVinci Resolve Studio",
@@ -152,7 +152,7 @@
       "id": "levex-tissue-wide",
       "category": "tvc",
       "categoryLabel": "TVC / ADS",
-      "title": "Levex Tissue — Ad (Wide)",
+      "title": "Lavex Tissue — Ad (Wide)",
       "desc": "Log → Base Grade → Final room contrast & practical glow.",
       "camera": "Digital Cinema",
       "pipeline": "DaVinci Resolve Studio",
@@ -614,5 +614,51 @@
     "main_limit": 4,
     "media_height": 0,
     "card_width_pct": 100
-  }
+  },
+  "brand_partners": [
+    {
+      "name": "TVS Credit",
+      "logo": "assets/brands/tvs_credit.svg"
+    },
+    {
+      "name": "LIC Housing Finance",
+      "logo": "assets/brands/lic_housing.png"
+    },
+    {
+      "name": "LIC",
+      "logo": "assets/brands/lic.png"
+    },
+    {
+      "name": "Bajaj",
+      "logo": "assets/brands/bajaj.png"
+    },
+    {
+      "name": "Balaji Wafers",
+      "logo": "assets/brands/balaji_wafers.svg"
+    },
+    {
+      "name": "Aqualens",
+      "logo": "assets/brands/aqualens.png"
+    },
+    {
+      "name": "DreamStreet",
+      "logo": "assets/brands/dreamstreet.png"
+    },
+    {
+      "name": "Lavex",
+      "logo": "assets/brands/lavex.png"
+    },
+    {
+      "name": "Chogan",
+      "logo": "assets/brands/chogan.png"
+    },
+    {
+      "name": "Hexa Trendz",
+      "logo": "assets/brands/hexa_trendz.png"
+    },
+    {
+      "name": "Dear Lottery",
+      "logo": "assets/brands/dear_lottery.svg"
+    }
+  ]
 }
