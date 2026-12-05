@@ -665,6 +665,181 @@
     {
       "name": "Kraus Jeans",
       "logo": "assets/brands/kraus_jeans.webp"
+    },
+    {
+      "name": "99acres",
+      "logo": "assets/brands/99acres.png"
+    },
+    {
+      "name": "Cashfree Payments",
+      "logo": "assets/brands/cashfree.svg"
+    },
+    {
+      "name": "PVR INOX",
+      "logo": "assets/brands/pvr_inox.png"
+    },
+    {
+      "name": "Signature Global",
+      "logo": "assets/brands/signature_global.svg"
+    },
+    {
+      "name": "Summercool",
+      "logo": "assets/brands/summercool.svg"
+    },
+    {
+      "name": "Springfit Mattress",
+      "logo": "assets/brands/springfit.png"
+    },
+    {
+      "name": "Esdee Paints",
+      "logo": "assets/brands/esdee_paints.svg"
+    },
+    {
+      "name": "GKB",
+      "logo": "assets/brands/gkb.png"
+    },
+    {
+      "name": "Champs Shoes",
+      "logo": "assets/brands/champs.svg"
+    },
+    {
+      "name": "Pringle Appliances",
+      "logo": "assets/brands/pringle.svg"
+    },
+    {
+      "name": "Agrawal's 420 Papad",
+      "logo": "assets/brands/agrawal_420.png"
+    },
+    {
+      "name": "Black Diamond",
+      "logo": "assets/brands/black_diamond.svg"
+    },
+    {
+      "name": "Gippi Noodles",
+      "logo": "assets/brands/gippi.svg"
+    },
+    {
+      "name": "Multani Ayurveda",
+      "logo": "assets/brands/multani.png"
+    },
+    {
+      "name": "Sunder Biscuit",
+      "logo": "assets/brands/sunder_biscuit.svg"
+    },
+    {
+      "name": "Trend Laminates",
+      "logo": "assets/brands/trend_laminates.svg"
+    },
+    {
+      "name": "Vinayak Ply",
+      "logo": "assets/brands/vinayak_ply.svg"
+    }
+  ],
+  "instagram_posts": [
+    {
+      "id": "ig-01",
+      "url": "https://www.instagram.com/p/DKe1g14NNF1/",
+      "thumb": "assets/instagram/ig_01.jpg",
+      "title": "Lavex for Every Emotion (Part 1)",
+      "is_reel": false
+    },
+    {
+      "id": "ig-02",
+      "url": "https://www.instagram.com/reel/DKe1AQ2T5f8/",
+      "thumb": "assets/instagram/ig_02.jpg",
+      "title": "Lavex for Every Emotion — Ad Reel",
+      "is_reel": true
+    },
+    {
+      "id": "ig-03",
+      "url": "https://www.instagram.com/p/DKe0zyXttu_/",
+      "thumb": "assets/instagram/ig_03.jpg",
+      "title": "Lavex for Every Emotion (Part 3)",
+      "is_reel": false
+    },
+    {
+      "id": "ig-04",
+      "url": "https://www.instagram.com/p/DKemf1dxKDR/",
+      "thumb": "assets/instagram/ig_04.jpg",
+      "title": "Feel Good Originals — DI Colorist (1/3)",
+      "is_reel": false
+    },
+    {
+      "id": "ig-05",
+      "url": "https://www.instagram.com/p/DKeYYsSMu90/",
+      "thumb": "assets/instagram/ig_05.jpg",
+      "title": "Feel Good Originals — DI Colorist (2/3)",
+      "is_reel": false
+    },
+    {
+      "id": "ig-06",
+      "url": "https://www.instagram.com/p/DKeX0p_sTBu/",
+      "thumb": "assets/instagram/ig_06.jpg",
+      "title": "Feel Good Originals — DI Colorist (3/3)",
+      "is_reel": false
+    },
+    {
+      "id": "ig-07",
+      "url": "https://www.instagram.com/p/DJjRKoIppKx/",
+      "thumb": "assets/instagram/ig_07.jpg",
+      "title": "25 Years of Trust — Campaign (1/3)",
+      "is_reel": false
+    },
+    {
+      "id": "ig-08",
+      "url": "https://www.instagram.com/reel/DJjQl_ETtop/",
+      "thumb": "assets/instagram/ig_08.jpg",
+      "title": "25 Years of Trust — Ad Reel",
+      "is_reel": true
+    },
+    {
+      "id": "ig-09",
+      "url": "https://www.instagram.com/p/DJjQETsJ2i1/",
+      "thumb": "assets/instagram/ig_09.jpg",
+      "title": "25 Years of Trust — Campaign (3/3)",
+      "is_reel": false
+    },
+    {
+      "id": "ig-10",
+      "url": "https://www.instagram.com/p/DA2tztSAxTE/",
+      "thumb": "assets/instagram/ig_10.jpg",
+      "title": "Pan Brand Besan (1/3)",
+      "is_reel": false
+    },
+    {
+      "id": "ig-11",
+      "url": "https://www.instagram.com/reel/DA2tq7chK-N/",
+      "thumb": "assets/instagram/ig_11.jpg",
+      "title": "Pan Brand Besan — Ad Reel",
+      "is_reel": true
+    },
+    {
+      "id": "ig-12",
+      "url": "https://www.instagram.com/p/DA2tYV4g8Tx/",
+      "thumb": "assets/instagram/ig_12.jpg",
+      "title": "Pan Brand Besan (3/3)",
+      "is_reel": false
+    },
+    {
+      "id": "ig-13",
+      "url": "https://www.instagram.com/p/DA2s1e8puTR/",
+      "thumb": "assets/instagram/ig_13.jpg",
+      "title": "Pan Brand Poha — Neetu Kapoor (1/3)",
+      "is_reel": false
+    },
+    {
+      "id": "ig-14",
+      "url": "https://www.instagram.com/reel/DA2sqBkh0MV/",
+      "thumb": "assets/instagram/ig_14.jpg",
+      "title": "Pan Brand Poha — Ad Reel",
+      "is_reel": true
+    },
+    {
+      "id": "ig-15",
+      "url": "https://www.instagram.com/p/DA2sh46AI6-/",
+      "thumb": "assets/instagram/ig_15.jpg",
+      "title": "Pan Brand Poha — Neetu Kapoor (3/3)",
+      "is_reel": false
     }
   ]
 }

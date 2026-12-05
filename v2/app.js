@@ -989,6 +989,29 @@ function applyPublicSectionVisibility() {
   }
 }
 
+function scrollBrands(dir) {
+  const grid = document.getElementById('brandPartnersGrid');
+  if (!grid) return;
+  grid.scrollBy({ left: dir * 320, behavior: 'smooth' });
+}
+
+function renderInstagramFeed() {
+  const grid = document.getElementById('igTriptychGrid');
+  if (!grid) return;
+  const list = APP_DATA.instagram_posts || [];
+  if (!list.length) {
+    grid.innerHTML = '<div style="grid-column:1/-1; text-align:center; padding:32px; color:var(--text-secondary);">No Instagram posts added yet. Add 3-part triptych tiles in AK Studio Manager or Web Admin.</div>';
+    return;
+  }
+  grid.innerHTML = list.map((item) => `
+    <a href="${item.url || 'https://www.instagram.com/finaltouchpost/'}" target="_blank" rel="noopener noreferrer" class="ig-tile" title="${item.title || 'Watch on Instagram'}">
+      <img src="${item.thumb}" alt="${item.title || 'Instagram Reel'}" loading="lazy" />
+      <span class="ig-tile-badge">${item.is_reel !== false ? '▶ Reel' : '⊞ Post'}</span>
+      ${item.title ? `<div class="ig-tile-overlay">${item.title}</div>` : ''}
+    </a>
+  `).join('');
+}
+
 function renderBrandPartners() {
   const wrap = document.getElementById('brandPartnersWrap');
   const grid = document.getElementById('brandPartnersGrid');
@@ -1034,6 +1057,7 @@ async function initApp() {
   activeProjectId = (APP_DATA.before_after && APP_DATA.before_after[0]) ? APP_DATA.before_after[0].id : '';
   renderShowreelSection();
   renderBrandPartners();
+  renderInstagramFeed();
   renderProjects();
   renderMultiBeforeAfter();
   renderNodes();

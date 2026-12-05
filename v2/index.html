@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261205l" />
+  <link rel="stylesheet" href="styles.css?v=20261205m" />
 </head>
 <body oncontextmenu="return false;">
   <!-- Top Navigation -->
@@ -27,6 +27,7 @@
         <a href="before-after.html">Before / After</a>
         <a href="#imdb-credits">Filmography</a>
         <a href="upcoming.html">Upcoming</a>
+        <a href="instagram.html">Instagram</a>
         <a href="#ai-work">AI &amp; VFX</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -99,9 +100,15 @@
           <div class="showreel-frame" id="showreelPlayer"></div>
         </div>
 
-        <!-- Our Clients Strip -->
+        <!-- Our Clients Strip (2-Row Horizontal Scrollable Carousel) -->
         <div class="brand-partners-strip" id="brandPartnersWrap">
-          <div class="brand-partners-label">OUR CLIENTS</div>
+          <div class="brand-partners-header">
+            <div class="brand-partners-label">OUR CLIENTS</div>
+            <div class="brand-nav-btns">
+              <button type="button" class="brand-nav-btn" onclick="scrollBrands(-1)" aria-label="Scroll Clients Left">‹</button>
+              <button type="button" class="brand-nav-btn" onclick="scrollBrands(1)" aria-label="Scroll Clients Right">›</button>
+            </div>
+          </div>
           <div class="brand-partners-grid" id="brandPartnersGrid"></div>
         </div>
       </div>
@@ -210,6 +217,6 @@
   </footer>
 
   <div id="demoToast" class="demo-toast"></div>
-  <script src="app.js?v=20261205i"></script>
+  <script src="app.js?v=20261205m"></script>
 </body>
 </html>
