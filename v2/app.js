@@ -785,9 +785,9 @@ function _renderMultiGridInto(containerEl, list, prefix) {
       <div class="stage-selector-bar">
         <div class="stage-btns">
           <button class="stage-btn" onclick="setNamedStage('${prefix}', ${idx}, '${p.id}', 'log', this)">1. Log</button>
-          <button class="stage-btn" onclick="setNamedStage('${prefix}', ${idx}, '${p.id}', 'rec709', this)">2. Rec.709</button>
-          <button class="stage-btn" onclick="setNamedStage('${prefix}', ${idx}, '${p.id}', 'base', this)">3. Base</button>
-          <button class="stage-btn active" onclick="setNamedStage('${prefix}', ${idx}, '${p.id}', 'advanced', this)">4. Advanced</button>
+          ${p.rec709Img ? `<button class="stage-btn" onclick="setNamedStage('${prefix}', ${idx}, '${p.id}', 'rec709', this)">Rec.709</button>` : ''}
+          ${p.baseImg ? `<button class="stage-btn" onclick="setNamedStage('${prefix}', ${idx}, '${p.id}', 'base', this)">Base Grade</button>` : ''}
+          <button class="stage-btn active" onclick="setNamedStage('${prefix}', ${idx}, '${p.id}', 'advanced', this)">${(p.rec709Img || p.baseImg) ? 'Advanced' : 'Graded'}</button>
         </div>
       </div>
 
