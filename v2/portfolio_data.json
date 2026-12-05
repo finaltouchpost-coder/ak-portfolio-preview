@@ -651,6 +651,22 @@
     {
       "name": "Dear Lottery",
       "logo": "assets/brands/dear_lottery.svg"
+    },
+    {
+      "name": "Maybelline New York",
+      "logo": "assets/brands/maybelline.svg"
+    },
+    {
+      "name": "Masumi Mewawalla",
+      "logo": "assets/brands/masumi_mewawalla.png"
+    },
+    {
+      "name": "Motilal Oswal Mutual Fund",
+      "logo": "assets/brands/motilal_oswal.png"
+    },
+    {
+      "name": "Kraus Jeans",
+      "logo": "assets/brands/kraus_jeans.webp"
     }
   ]
 }
