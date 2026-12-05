@@ -9,7 +9,7 @@
     "total_experience": "6+ Years in DI & Post-Production",
     "imdb_url": "https://www.imdb.com/name/nm14584826/",
     "instagram_url": "https://www.instagram.com/finaltouchpost/",
-    "drive_folder_url": "https://drive.google.com/drive/folders/1kCJRohXaDiUe5FY-IiV0Jyl7hyQfn1lX?usp=drive_link",
+    "drive_folder_url": "https://drive.google.com/drive/folders/1kCJRohXaDiUe5FY-IiV0Jyl7hyQfn1lX?usp=sharing",
     "known_for": [
       "Good Morning Sunshine (2023)",
       "Better Half Chi Love Story (2025)",
@@ -29,7 +29,62 @@
     "tagline": "Shaping Stories Through Colour.",
     "bio": "Collaborating with directors and cinematographers across feature films, OTT series, commercials, and music videos — specializing in ACES / DaVinci Wide Gamut colour science, look development, and theatrical DI finishing."
   },
-  "before_after": [],
+  "before_after": [
+    {
+      "id": "demo-3-full-4-stage",
+      "category": "films",
+      "categoryLabel": "WEB SERIES & FILMS",
+      "title": "Feature Film — 4-Stage DI Grade",
+      "desc": "Log -> Rec.709 -> Base Grade -> Final Theatrical Look in DaVinci Wide Gamut.",
+      "camera": "ARRI Alexa Mini LF • LogC4",
+      "pipeline": "ACEScct • DaVinci Resolve Studio",
+      "deliverable": "4-Stage Grading Preview",
+      "beforeImg": "assets/demo-3-full-4-stage_before.png",
+      "rec709Img": "assets/demo-3-full-4-stage_rec709.png",
+      "baseImg": "assets/demo-3-full-4-stage_base.png",
+      "afterImg": "assets/demo-3-full-4-stage_after.png",
+      "visibility": "PREVIEW"
+    },
+    {
+      "id": "bajaj-tvc",
+      "category": "tvc",
+      "categoryLabel": "TVC / ADS",
+      "title": "Mumbai Dusk — Commercial TVC",
+      "desc": "Teal & amber commercial grade with controlled speculars and crisp subject separation.",
+      "camera": "ARRI Alexa Mini LF • LogC4",
+      "pipeline": "ACEScct • DaVinci Resolve Studio",
+      "deliverable": "Rec.709 • Commercial",
+      "beforeImg": "assets/tvc_before.png",
+      "afterImg": "assets/tvc_after.png",
+      "visibility": "PREVIEW"
+    },
+    {
+      "id": "neon-song",
+      "category": "songs",
+      "categoryLabel": "SONGS / MUSIC VIDEOS",
+      "title": "Indie Stage — Music Video",
+      "desc": "Vibrant stage lighting with rich shadow roll-off and natural skin tones.",
+      "camera": "RED V-Raptor • IPP2",
+      "pipeline": "DaVinci Wide Gamut",
+      "deliverable": "Rec.709 / P3",
+      "beforeImg": "assets/song_before.png",
+      "afterImg": "assets/song_after.png",
+      "visibility": "PREVIEW"
+    },
+    {
+      "id": "shadow-film",
+      "category": "films",
+      "categoryLabel": "WEB SERIES & FILMS",
+      "title": "Mumbai Noir — Thriller Series",
+      "desc": "Moody night look balancing warm practicals against deep shadows and 35mm grain.",
+      "camera": "Sony VENICE 2 • S-Gamut3.Cine",
+      "pipeline": "ACEScct • Print Film Emulation",
+      "deliverable": "HDR10 & Rec.709 • OTT",
+      "beforeImg": "assets/film_before.png",
+      "afterImg": "assets/film_after.png",
+      "visibility": "PREVIEW"
+    }
+  ],
   "advanced_nodes": [
     {
       "id": "node-1",
