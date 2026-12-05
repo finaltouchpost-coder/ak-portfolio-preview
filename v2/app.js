@@ -1004,10 +1004,9 @@ function renderInstagramFeed() {
     return;
   }
   grid.innerHTML = list.map((item) => `
-    <a href="${item.url || 'https://www.instagram.com/finaltouchpost/'}" target="_blank" rel="noopener noreferrer" class="ig-tile" title="${item.title || 'Watch on Instagram'}">
-      <img src="${item.thumb}" alt="${item.title || 'Instagram Reel'}" loading="lazy" />
-      <span class="ig-tile-badge">${item.is_reel !== false ? '▶ Reel' : '⊞ Post'}</span>
-      ${item.title ? `<div class="ig-tile-overlay">${item.title}</div>` : ''}
+    <a href="${item.url || 'https://www.instagram.com/finaltouchpost/'}" target="_blank" rel="noopener noreferrer" class="ig-tile">
+      <img src="${item.thumb}" alt="Instagram Post" loading="lazy" />
+      <span class="ig-tile-badge">${item.is_reel !== false ? '▶' : '⊞'}</span>
     </a>
   `).join('');
 }
