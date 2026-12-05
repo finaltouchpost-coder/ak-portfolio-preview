@@ -899,7 +899,7 @@ function applyBaDisplaySettings(el) {
 }
 
 function renderMultiBeforeAfter() {
-  const multiGrid = document.getElementById('multiBaGrid');
+  const multiGrid = document.getElementById('fullMultiBaGrid') || document.getElementById('multiBaGrid');
   if (multiGrid) {
     applyBaDisplaySettings(multiGrid);
     const list = activeFilter === 'all'
