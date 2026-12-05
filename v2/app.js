@@ -770,7 +770,12 @@ function _renderMultiGridInto(containerEl, list, prefix) {
         </div>
         ${p.videoUrl ? `
           <div class="ba-paired-video-box">
-            <div class="ba-paired-video-head">GRADED VIDEO PREVIEW</div>
+            <div class="ba-paired-video-head">
+              <span>GRADED VIDEO PREVIEW</span>
+              <span class="ba-head-logo-wrap">
+                <img src="${p.logoUrl || 'assets/finaltouchpost_logo_cropped.png'}" alt="Studio / Project Logo" class="ba-head-logo" />
+              </span>
+            </div>
             ${(p.videoUrl.endsWith('.mp4') || p.videoUrl.endsWith('.mov') || p.videoUrl.startsWith('assets/') || p.videoUrl.startsWith('demo_assets/'))
               ? `<video src="${p.videoUrl}" controls playsinline controlsList="nodownload" preload="metadata" class="ba-paired-video-el"></video>`
               : `<iframe src="${p.videoUrl}" allowfullscreen class="ba-paired-video-el"></iframe>`}
@@ -788,6 +793,7 @@ function _renderMultiGridInto(containerEl, list, prefix) {
 
       <div class="active-project-bar">
         <div class="proj-info">
+          ${!p.videoUrl && p.logoUrl ? `<img src="${p.logoUrl}" alt="${p.title} Logo" class="ba-proj-logo-badge" />` : ''}
           <span class="proj-cat-pill">${p.categoryLabel || 'FEATURED DI'}</span>
           <h3>${p.title}</h3>
           <p>${p.desc || ''}</p>
@@ -873,9 +879,29 @@ function setNamedStage(prefix, idx, projId, stage, btnEl) {
   }
 }
 
+function applyBaDisplaySettings(el) {
+  if (!el) return;
+  const s = (APP_DATA && APP_DATA.ba_settings) || {};
+  const h = Number(s.media_height || 0);
+  if (h >= 200 && h <= 800) {
+    el.classList.add('has-custom-height');
+    el.style.setProperty('--ba-media-height', `${h}px`);
+  } else {
+    el.classList.remove('has-custom-height');
+    el.style.removeProperty('--ba-media-height');
+  }
+  const w = Number(s.card_width_pct || 100);
+  if (w >= 50 && w <= 100) {
+    el.style.setProperty('--ba-card-max-width', `${w}%`);
+  } else {
+    el.style.removeProperty('--ba-card-max-width');
+  }
+}
+
 function renderMultiBeforeAfter() {
   const multiGrid = document.getElementById('multiBaGrid');
   if (multiGrid) {
+    applyBaDisplaySettings(multiGrid);
     const list = activeFilter === 'all'
       ? APP_DATA.before_after
       : APP_DATA.before_after.filter((p) => p.category === activeFilter);
@@ -883,10 +909,12 @@ function renderMultiBeforeAfter() {
   }
   const mainGrid = document.getElementById('mainMultiBaGrid');
   if (mainGrid) {
+    applyBaDisplaySettings(mainGrid);
+    const mainLimit = (APP_DATA.ba_settings && Number(APP_DATA.ba_settings.main_limit) === 8) ? 8 : 4;
     const featured = APP_DATA.before_after.filter((p) => p.mainPage !== false);
     const list = (activeFilter === 'all'
       ? featured
-      : featured.filter((p) => p.category === activeFilter)).slice(0, 4);
+      : featured.filter((p) => p.category === activeFilter)).slice(0, mainLimit);
     _renderMultiGridInto(mainGrid, list, 'main');
   }
 }

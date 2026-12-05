@@ -525,5 +525,10 @@
     "ai_vfx": true,
     "cv": true,
     "contact": true
+  },
+  "ba_settings": {
+    "main_limit": 4,
+    "media_height": 0,
+    "card_width_pct": 100
   }
 }
