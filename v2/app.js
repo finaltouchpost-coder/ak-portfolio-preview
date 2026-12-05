@@ -567,9 +567,9 @@ function renderImdbCredits() {
   const monthNames = ['', 'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   grid.innerHTML = activeImdbFilter === 'upcoming' ? '' : list.map((c) => {
     const mStr = c.month && monthNames[c.month] ? `${monthNames[c.month]} ` : '';
-    const href = getProjectDetailUrl(c.id || c.title, 'imdb');
+    const href = c.imdb_url || 'https://www.imdb.com/name/nm14584826/';
     return `
-      <a href="${href}" class="imdb-card ${c.knownFor ? 'known-for' : ''}" title="View ${c.title} details">
+      <a href="${href}" target="_blank" rel="noopener noreferrer" class="imdb-card ${c.knownFor ? 'known-for' : ''}" title="Open ${c.title} on IMDb">
         ${c.poster ? `
           <div class="imdb-poster">
             <img src="${c.poster}" alt="${c.title}" draggable="false" />
@@ -750,22 +750,31 @@ function showDemoToast(msg) {
 function _renderMultiGridInto(containerEl, list, prefix) {
   if (!containerEl) return;
   containerEl.innerHTML = list.map((p, idx) => `
-    <div class="slider-stage-card" data-card-id="${p.id}">
-      <div class="ba-slider multi-slider" id="${prefix}Slider_${idx}" oncontextmenu="return false;">
-        <img id="${prefix}After_${idx}" src="${p.afterImg}" alt="After" class="ba-img" draggable="false" />
-        <div class="ba-before-wrap" id="${prefix}Wrap_${idx}">
-          <img src="${p.beforeImg}" alt="Before" class="ba-img" draggable="false" />
-        </div>
-        <button type="button" class="ba-badge ba-badge-left" onclick="snapNamedSlider('${prefix}', ${idx}, 100)">RAW</button>
-        <button type="button" class="ba-badge ba-badge-right" id="${prefix}Badge_${idx}" onclick="snapNamedSlider('${prefix}', ${idx}, 0)">GRADED</button>
-        <div class="ba-divider" id="${prefix}Div_${idx}">
-          <div class="ba-handle">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-              <path d="M15 18l-6-6 6-6" transform="translate(-4, 0)" />
-              <path d="M9 18l6-6-6-6" transform="translate(4, 0)" />
-            </svg>
+    <div class="slider-stage-card ${p.videoUrl ? 'has-paired-video' : ''}" data-card-id="${p.id}">
+      <div class="${p.videoUrl ? 'ba-media-pair' : ''}">
+        <div class="ba-slider multi-slider" id="${prefix}Slider_${idx}" oncontextmenu="return false;">
+          <img id="${prefix}After_${idx}" src="${p.afterImg}" alt="After" class="ba-img" draggable="false" />
+          <div class="ba-before-wrap" id="${prefix}Wrap_${idx}">
+            <img src="${p.beforeImg}" alt="Before" class="ba-img" draggable="false" />
+          </div>
+          <button type="button" class="ba-badge ba-badge-left" id="${prefix}RawBadge_${idx}" onclick="snapNamedSlider('${prefix}', ${idx}, 100)">RAW</button>
+          <button type="button" class="ba-badge ba-badge-right" id="${prefix}Badge_${idx}" onclick="snapNamedSlider('${prefix}', ${idx}, 0)">GRADED</button>
+          <div class="ba-divider" id="${prefix}Div_${idx}">
+            <div class="ba-handle">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M15 18l-6-6 6-6" transform="translate(-4, 0)" />
+                <path d="M9 18l6-6-6-6" transform="translate(4, 0)" />
+              </svg>
+            </div>
           </div>
         </div>
+        ${p.videoUrl ? `
+          <div class="ba-paired-video-box">
+            <div class="ba-paired-video-head">GRADED VIDEO PREVIEW</div>
+            ${(p.videoUrl.endsWith('.mp4') || p.videoUrl.endsWith('.mov') || p.videoUrl.startsWith('assets/') || p.videoUrl.startsWith('demo_assets/'))
+              ? `<video src="${p.videoUrl}" controls playsinline controlsList="nodownload" preload="metadata" class="ba-paired-video-el"></video>`
+              : `<iframe src="${p.videoUrl}" allowfullscreen class="ba-paired-video-el"></iframe>`}
+          </div>` : ''}
       </div>
 
       <div class="stage-selector-bar">
@@ -775,7 +784,6 @@ function _renderMultiGridInto(containerEl, list, prefix) {
           <button class="stage-btn" onclick="setNamedStage('${prefix}', ${idx}, '${p.id}', 'base', this)">3. Base</button>
           <button class="stage-btn active" onclick="setNamedStage('${prefix}', ${idx}, '${p.id}', 'advanced', this)">4. Advanced</button>
         </div>
-        ${p.videoUrl ? `<a href="${p.videoUrl}" target="_blank" class="btn btn-secondary btn-sm">Video ↗</a>` : ''}
       </div>
 
       <div class="active-project-bar">
@@ -790,15 +798,15 @@ function _renderMultiGridInto(containerEl, list, prefix) {
           <div class="spec-box"><span class="spec-k">Color Space</span><span class="spec-v">${p.pipeline || 'DaVinci Wide Gamut'}</span></div>
         </div>
       </div>
-      ${p.videoUrl ? `
-        <div style="margin-top:10px; padding-top:10px; border-top:1px solid var(--border);">
-          <div style="font-size:0.72rem; letter-spacing:0.12em; color:var(--amber); font-weight:700; margin-bottom:6px; text-transform:uppercase;">Paired Graded Video</div>
-          ${(p.videoUrl.endsWith('.mp4') || p.videoUrl.endsWith('.mov') || p.videoUrl.startsWith('assets/') || p.videoUrl.startsWith('demo_assets/'))
-            ? `<video src="${p.videoUrl}" controls playsinline controlsList="nodownload" preload="metadata" style="width:100%; aspect-ratio:16/9; border-radius:8px; background:#000; display:block;"></video>`
-            : `<iframe src="${p.videoUrl}" allowfullscreen style="width:100%; aspect-ratio:16/9; border:0; border-radius:8px; background:#000; display:block;"></iframe>`}
-        </div>` : ''}
     </div>
   `).join('');
+
+  const updateBadges = (prefix, idx, pct) => {
+    const rawB = document.getElementById(`${prefix}RawBadge_${idx}`);
+    const grdB = document.getElementById(`${prefix}Badge_${idx}`);
+    if (rawB) rawB.style.opacity = pct < 12 ? '0.28' : '1';
+    if (grdB) grdB.style.opacity = pct > 88 ? '0.28' : '1';
+  };
 
   list.forEach((_, idx) => {
     const sl = document.getElementById(`${prefix}Slider_${idx}`);
@@ -811,6 +819,7 @@ function _renderMultiGridInto(containerEl, list, prefix) {
       const pct = Math.max(0, Math.min(100, ((cx - r.left) / r.width) * 100));
       wr.style.clipPath = `inset(0 ${100 - pct}% 0 0)`;
       dv.style.left = `${pct}%`;
+      updateBadges(prefix, idx, pct);
     };
     sl.addEventListener('mousedown', (e) => {
       if (e.target.tagName === 'BUTTON') return;
@@ -833,9 +842,13 @@ function _renderMultiGridInto(containerEl, list, prefix) {
 function snapNamedSlider(prefix, idx, pct) {
   const wr = document.getElementById(`${prefix}Wrap_${idx}`);
   const dv = document.getElementById(`${prefix}Div_${idx}`);
+  const rawB = document.getElementById(`${prefix}RawBadge_${idx}`);
+  const grdB = document.getElementById(`${prefix}Badge_${idx}`);
   if (!wr || !dv) return;
   wr.style.clipPath = `inset(0 ${100 - pct}% 0 0)`;
   dv.style.left = `${pct}%`;
+  if (rawB) rawB.style.opacity = pct < 12 ? '0.28' : '1';
+  if (grdB) grdB.style.opacity = pct > 88 ? '0.28' : '1';
 }
 
 function setNamedStage(prefix, idx, projId, stage, btnEl) {
