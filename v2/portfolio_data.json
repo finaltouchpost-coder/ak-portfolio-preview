@@ -615,56 +615,28 @@
   },
   "brand_partners": [
     {
-      "name": "LIC Housing Finance",
-      "logo": "assets/brands/lic_housing.svg"
+      "name": "Maybelline New York",
+      "logo": "assets/brands/maybelline.svg"
     },
     {
       "name": "Bajaj",
       "logo": "assets/brands/bajaj.png"
     },
     {
-      "name": "Balaji Wafers",
-      "logo": "assets/brands/balaji_wafers.svg"
+      "name": "LIC Housing Finance",
+      "logo": "assets/brands/lic_housing.svg"
     },
     {
-      "name": "Aqualens",
-      "logo": "assets/brands/aqualens.png"
-    },
-    {
-      "name": "DreamStreet",
-      "logo": "assets/brands/dreamstreet.svg"
-    },
-    {
-      "name": "Lavex",
-      "logo": "assets/brands/lavex.png"
-    },
-    {
-      "name": "Chogan",
-      "logo": "assets/brands/chogan.png"
-    },
-    {
-      "name": "Hexa Trendz",
-      "logo": "assets/brands/hexa_trendz.png"
-    },
-    {
-      "name": "Dear Lottery",
-      "logo": "assets/brands/dear_lottery.svg"
-    },
-    {
-      "name": "Maybelline New York",
-      "logo": "assets/brands/maybelline.svg"
-    },
-    {
-      "name": "Masumi Mewawalla",
-      "logo": "assets/brands/masumi_mewawalla.png"
+      "name": "PVR INOX",
+      "logo": "assets/brands/pvr_inox.png"
     },
     {
       "name": "Motilal Oswal Mutual Fund",
       "logo": "assets/brands/motilal_oswal.png"
     },
     {
-      "name": "Kraus Jeans",
-      "logo": "assets/brands/kraus_jeans.webp"
+      "name": "Balaji Wafers",
+      "logo": "assets/brands/balaji_wafers.svg"
     },
     {
       "name": "99acres",
@@ -675,28 +647,52 @@
       "logo": "assets/brands/cashfree.svg"
     },
     {
-      "name": "PVR INOX",
-      "logo": "assets/brands/pvr_inox.png"
+      "name": "Aqualens",
+      "logo": "assets/brands/aqualens.png"
     },
     {
       "name": "Signature Global",
       "logo": "assets/brands/signature_global.svg"
     },
     {
-      "name": "Summercool",
-      "logo": "assets/brands/summercool.svg"
+      "name": "Kraus Jeans",
+      "logo": "assets/brands/kraus_jeans.webp"
+    },
+    {
+      "name": "Masumi Mewawalla",
+      "logo": "assets/brands/masumi_mewawalla.png"
+    },
+    {
+      "name": "DreamStreet",
+      "logo": "assets/brands/dreamstreet.svg"
     },
     {
       "name": "Springfit Mattress",
       "logo": "assets/brands/springfit.png"
     },
     {
-      "name": "Esdee Paints",
-      "logo": "assets/brands/esdee_paints.svg"
+      "name": "Summercool",
+      "logo": "assets/brands/summercool.svg"
+    },
+    {
+      "name": "Lavex",
+      "logo": "assets/brands/lavex.png"
     },
     {
       "name": "GKB",
       "logo": "assets/brands/gkb.png"
+    },
+    {
+      "name": "Chogan",
+      "logo": "assets/brands/chogan.png"
+    },
+    {
+      "name": "Hexa Trendz",
+      "logo": "assets/brands/hexa_trendz.png"
+    },
+    {
+      "name": "Esdee Paints",
+      "logo": "assets/brands/esdee_paints.svg"
     },
     {
       "name": "Champs Shoes",
@@ -733,6 +729,10 @@
     {
       "name": "Vinayak Ply",
       "logo": "assets/brands/vinayak_ply.svg"
+    },
+    {
+      "name": "Dear Lottery",
+      "logo": "assets/brands/dear_lottery.svg"
     }
   ],
   "instagram_posts": [
