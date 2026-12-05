@@ -155,6 +155,24 @@
   "ai_shots": [],
   "upcoming": [
     {
+      "id": "mystique-room-407",
+      "title": "Mystique — Room 407",
+      "project_type": "Feature Film",
+      "format": "Feature Film • Upcoming",
+      "status": "In Post-Production",
+      "imdb_status": "Independent Project",
+      "genre": "Psychological Suspense Thriller",
+      "cast": "Namashi Chakraborty",
+      "director": "Aryan Khan",
+      "production_house": "FinalTouchPost",
+      "role": "Senior DI Colorist",
+      "poster": "assets/upcoming_mystique_room_407.webp",
+      "description": "A Psychological Suspense Thriller — FinalTouchPost Presents (Starring Namashi Chakraborty).",
+      "approved": true,
+      "hidden": false,
+      "visibility": "PUBLISHED"
+    },
+    {
       "title": "Kevin Knife - A Killer Mystery",
       "format": "Feature Film • 2026",
       "status": "Post-production",
