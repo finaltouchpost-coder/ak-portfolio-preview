@@ -771,7 +771,7 @@ function _renderMultiGridInto(containerEl, list, prefix) {
         ${p.videoUrl ? `
           <div class="ba-paired-video-box">
             <div class="ba-paired-video-head">
-              <span>GRADED VIDEO PREVIEW</span>
+              <span class="ba-paired-video-pill">GRADED VIDEO PREVIEW</span>
               <span class="ba-head-logo-wrap">
                 <img src="${p.logoUrl || 'assets/finaltouchpost_logo_cropped.png'}" alt="Studio / Project Logo" class="ba-head-logo" />
               </span>
