@@ -373,7 +373,6 @@ img { -webkit-user-drag: none; user-select: none; }
 
 /* Multi-Slider Dedicated Before/After Grid */
 .multi-ba-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
-.multi-ba-grid .ba-slider { max-height: 360px; }
 .multi-ba-grid .active-project-bar { padding: 14px 18px; }
 .multi-ba-grid .proj-info h3 { font-size: 1.04rem; }
 .multi-ba-grid .stage-selector-bar { padding: 10px 16px; }
