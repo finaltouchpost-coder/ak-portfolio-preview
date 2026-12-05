@@ -31,6 +31,22 @@
   },
   "before_after": [
     {
+      "id": "3-cheers",
+      "category": "films",
+      "categoryLabel": "FEATURE FILM",
+      "title": "3 Cheers — Feature Film DI",
+      "desc": "Theatrical DI colour grade balancing skin tones, practical lighting, and dramatic contrast.",
+      "testimonial": "",
+      "camera": "Digital Cinema",
+      "pipeline": "ACEScct • DaVinci Resolve Studio",
+      "deliverable": "Theatrical / OTT Master",
+      "beforeImg": "assets/split-project_before.png",
+      "afterImg": "assets/split-project_after.png",
+      "videoUrl": "",
+      "mainPage": true,
+      "visibility": "PREVIEW"
+    },
+    {
       "id": "demo-3-full-4-stage",
       "category": "films",
       "categoryLabel": "WEB SERIES & FILMS",

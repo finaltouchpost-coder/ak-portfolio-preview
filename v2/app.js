@@ -780,15 +780,23 @@ function _renderMultiGridInto(containerEl, list, prefix) {
 
       <div class="active-project-bar">
         <div class="proj-info">
-          <span class="proj-cat-pill">${p.categoryLabel}</span>
+          <span class="proj-cat-pill">${p.categoryLabel || 'FEATURED DI'}</span>
           <h3>${p.title}</h3>
-          <p>${p.desc}</p>
+          <p>${p.desc || ''}</p>
+          ${p.testimonial ? `<blockquote style="margin:8px 0 0; padding:8px 12px; border-left:2px solid var(--amber); background:rgba(212,163,89,0.06); border-radius:0 6px 6px 0; font-size:0.82rem; font-style:italic; color:var(--text-primary);">"${p.testimonial}"</blockquote>` : ''}
         </div>
         <div class="proj-specs">
-          <div class="spec-box"><span class="spec-k">Camera</span><span class="spec-v">${p.camera}</span></div>
-          <div class="spec-box"><span class="spec-k">Color Space</span><span class="spec-v">${p.pipeline}</span></div>
+          <div class="spec-box"><span class="spec-k">Camera</span><span class="spec-v">${p.camera || 'Digital Cinema'}</span></div>
+          <div class="spec-box"><span class="spec-k">Color Space</span><span class="spec-v">${p.pipeline || 'DaVinci Wide Gamut'}</span></div>
         </div>
       </div>
+      ${p.videoUrl ? `
+        <div style="margin-top:10px; padding-top:10px; border-top:1px solid var(--border);">
+          <div style="font-size:0.72rem; letter-spacing:0.12em; color:var(--amber); font-weight:700; margin-bottom:6px; text-transform:uppercase;">Paired Graded Video</div>
+          ${(p.videoUrl.endsWith('.mp4') || p.videoUrl.endsWith('.mov') || p.videoUrl.startsWith('assets/') || p.videoUrl.startsWith('demo_assets/'))
+            ? `<video src="${p.videoUrl}" controls playsinline controlsList="nodownload" preload="metadata" style="width:100%; aspect-ratio:16/9; border-radius:8px; background:#000; display:block;"></video>`
+            : `<iframe src="${p.videoUrl}" allowfullscreen style="width:100%; aspect-ratio:16/9; border:0; border-radius:8px; background:#000; display:block;"></iframe>`}
+        </div>` : ''}
     </div>
   `).join('');
 
@@ -841,11 +849,11 @@ function setNamedStage(prefix, idx, projId, stage, btnEl) {
     img.src = proj.beforeImg; img.style.filter = 'none'; badge.textContent = 'LOG';
   } else if (stage === 'rec709') {
     img.src = proj.rec709Img || proj.afterImg;
-    img.style.filter = proj.rec709Img ? 'none' : 'saturate(0.65) contrast(0.88) brightness(1.04)';
+    img.style.filter = 'none';
     badge.textContent = 'REC.709';
   } else if (stage === 'base') {
     img.src = proj.baseImg || proj.afterImg;
-    img.style.filter = proj.baseImg ? 'none' : 'saturate(0.84) contrast(0.95) brightness(1.01)';
+    img.style.filter = 'none';
     badge.textContent = 'BASE GRADE';
   } else {
     img.src = proj.afterImg; img.style.filter = 'none'; badge.textContent = 'GRADED';
