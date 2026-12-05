@@ -30,7 +30,7 @@ body {
 
 img { -webkit-user-drag: none; user-select: none; }
 
-.container { max-width: none; width: min(94vw, 1680px); margin: 0 auto; padding: 0 28px; }
+.container { max-width: none; width: 100%; margin: 0 auto; padding: 0 clamp(16px, 2vw, 36px); }
 
 /* Header */
 .site-header {
@@ -135,7 +135,7 @@ img { -webkit-user-drag: none; user-select: none; }
 .slider-stage-card, .node-stage-card {
   background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
 }
-.ba-slider { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; cursor: ew-resize; background: #000; user-select: none; -webkit-user-select: none; touch-action: none; }
+.ba-slider { position: relative; width: 100%; aspect-ratio: 2.35 / 1; overflow: hidden; cursor: ew-resize; background: #000; user-select: none; -webkit-user-select: none; touch-action: none; }
 .ba-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center center; pointer-events: none; user-select: none; }
 .ba-before-wrap { position: absolute; inset: 0; width: 100%; height: 100%; clip-path: inset(0 50% 0 0); pointer-events: none; will-change: clip-path; }
 .ba-badge {
@@ -372,11 +372,17 @@ img { -webkit-user-drag: none; user-select: none; }
 .imdb-cast { font-size: 0.69rem; color: #cbd5e1; margin-top: auto; padding-top: 4px; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 
 /* Multi-Slider Dedicated Before/After Grid */
-.multi-ba-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
-.multi-ba-grid .active-project-bar { padding: 14px 18px; }
-.multi-ba-grid .proj-info h3 { font-size: 1.04rem; }
-.multi-ba-grid .stage-selector-bar { padding: 10px 16px; }
-.multi-ba-grid .stage-btn { padding: 5px 10px; font-size: 0.74rem; }
+.multi-ba-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.multi-ba-grid .active-project-bar { padding: 10px 14px; gap: 10px; }
+.multi-ba-grid .proj-cat-pill { display: none; }
+.multi-ba-grid .proj-info h3 { font-size: 0.92rem; margin: 0 0 2px; }
+.multi-ba-grid .proj-info p { font-size: 0.74rem; color: rgba(156, 163, 175, 0.72); margin: 0; }
+.multi-ba-grid .proj-specs { gap: 10px; opacity: 0.52; }
+.multi-ba-grid .spec-box { background: transparent; border: none; padding: 0; border-radius: 0; }
+.multi-ba-grid .spec-k { display: none; }
+.multi-ba-grid .spec-v { font-size: 0.66rem; font-weight: 400; color: #9ca3af; }
+.multi-ba-grid .stage-selector-bar { padding: 8px 14px; }
+.multi-ba-grid .stage-btn { padding: 4px 9px; font-size: 0.7rem; }
 .imdb-card {
   background: linear-gradient(165deg, #13161f, #0b0d12);
   border: 1px solid var(--border); border-radius: var(--radius);
@@ -499,7 +505,7 @@ body { background: #07080a !important; min-height: 100vh; }
 .multi-ba-grid.has-custom-height .ba-paired-video-box { height: var(--ba-media-height); min-height: var(--ba-media-height); aspect-ratio: auto; }
 .ba-media-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: stretch; }
 .ba-media-pair .ba-slider,
-.ba-media-pair .ba-paired-video-box { position: relative; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 1px solid #232732; border-radius: 8px; overflow: hidden; box-sizing: border-box; background: #000; }
+.ba-media-pair .ba-paired-video-box { position: relative; width: 100%; height: auto; aspect-ratio: 2.35 / 1; border: 1px solid #232732; border-radius: 8px; overflow: hidden; box-sizing: border-box; background: #000; }
 .ba-paired-video-head { position: absolute; top: 12px; left: 12px; right: 12px; z-index: 8; display: flex; align-items: center; justify-content: space-between; gap: 10px; pointer-events: none; }
 .ba-paired-video-pill { padding: 5px 11px; border-radius: 6px; background: rgba(8, 9, 12, 0.78); backdrop-filter: blur(8px); border: 1px solid rgba(212, 163, 89, 0.35); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.1em; color: #d4a359; }
 .ba-head-logo-wrap { display: inline-flex; align-items: center; gap: 7px; }
