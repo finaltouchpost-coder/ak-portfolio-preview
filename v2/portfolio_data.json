@@ -156,7 +156,7 @@
   "upcoming": [
     {
       "id": "mystique-room-407",
-      "title": "Mystique — Room 407",
+      "title": "Mystique",
       "project_type": "Feature Film",
       "format": "Feature Film • Upcoming",
       "status": "In Post-Production",
@@ -232,7 +232,8 @@
       "role": "DI Colorist",
       "visible": true,
       "imdb_url": "https://www.imdb.com/title/tt43623242/",
-      "cast": "Namashi Chakraborthy, Adam Chamish, Alejandra Giraldo"
+      "cast": "Namashi Chakraborthy, Adam Chamish, Alejandra Giraldo",
+      "poster": "assets/upcoming_mystique_room_407.webp"
     },
     {
       "id": "the-night-bus",
