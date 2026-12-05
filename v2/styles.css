@@ -519,11 +519,11 @@ body { background: #07080a !important; min-height: 100vh; }
 .ba-corner-watermark-logo { position: absolute; bottom: 10px; right: 12px; z-index: 7; height: 22px; width: auto; max-width: 92px; object-fit: contain; opacity: 0.86; pointer-events: none; filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.85)); }
 .brand-partners-strip { margin-top: 16px; padding: 16px 20px; background: linear-gradient(180deg, rgba(20, 23, 30, 0.78), rgba(10, 12, 16, 0.92)); border: 1px solid #232732; border-radius: 14px; }
 .brand-partners-label { font-size: 0.64rem; font-weight: 700; letter-spacing: 0.16em; color: #d4a359; margin-bottom: 14px; text-transform: uppercase; text-align: center; }
-.brand-partners-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(108px, 1fr)); gap: 12px; align-items: stretch; }
-.brand-partner-pill { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 12px 8px; border-radius: 12px; background: rgba(14, 16, 22, 0.85); border: 1px solid rgba(255, 255, 255, 0.06); transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.22s ease, box-shadow 0.22s ease; }
-.brand-partner-pill:hover { transform: scale(1.04); border-color: rgba(212, 163, 89, 0.6); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(212, 163, 89, 0.25); }
-.brand-partner-logo { height: 50px; width: 50px; object-fit: contain; border-radius: 50%; background: #ffffff; padding: 7px; border: 1.5px solid rgba(212, 163, 89, 0.45); box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45); display: block; }
-.brand-partner-name { font-size: 0.69rem; font-weight: 500; color: #cbd5e1; text-align: center; line-height: 1.25; }
+.brand-partners-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(124px, 1fr)); gap: 12px; align-items: stretch; }
+.brand-partner-pill { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 14px 10px; border-radius: 12px; background: rgba(16, 18, 25, 0.9); border: 1px solid rgba(255, 255, 255, 0.08); transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.22s ease, box-shadow 0.22s ease; }
+.brand-partner-pill:hover { transform: scale(1.03); border-color: rgba(212, 163, 89, 0.6); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(212, 163, 89, 0.25); }
+.brand-partner-logo { height: 42px; width: auto; max-width: 132px; object-fit: contain; background: transparent; border: none; border-radius: 0; padding: 0; display: block; }
+.brand-partner-name { font-size: 0.68rem; font-weight: 500; color: #cbd5e1; text-align: center; line-height: 1.25; }
 .mobile-menu-btn {
   display: none;
   background: #161920;
@@ -557,11 +557,11 @@ body { background: #07080a !important; min-height: 100vh; }
 .ba-corner-watermark-logo { position: absolute; bottom: 10px; right: 12px; z-index: 7; height: 22px; width: auto; max-width: 92px; object-fit: contain; opacity: 0.86; pointer-events: none; filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.85)); }
 .brand-partners-strip { margin-top: 16px; padding: 16px 20px; background: linear-gradient(180deg, rgba(20, 23, 30, 0.78), rgba(10, 12, 16, 0.92)); border: 1px solid #232732; border-radius: 14px; }
 .brand-partners-label { font-size: 0.64rem; font-weight: 700; letter-spacing: 0.16em; color: #d4a359; margin-bottom: 14px; text-transform: uppercase; text-align: center; }
-.brand-partners-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(108px, 1fr)); gap: 12px; align-items: stretch; }
-.brand-partner-pill { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 12px 8px; border-radius: 12px; background: rgba(14, 16, 22, 0.85); border: 1px solid rgba(255, 255, 255, 0.06); transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.22s ease, box-shadow 0.22s ease; }
-.brand-partner-pill:hover { transform: scale(1.04); border-color: rgba(212, 163, 89, 0.6); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(212, 163, 89, 0.25); }
-.brand-partner-logo { height: 50px; width: 50px; object-fit: contain; border-radius: 50%; background: #ffffff; padding: 7px; border: 1.5px solid rgba(212, 163, 89, 0.45); box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45); display: block; }
-.brand-partner-name { font-size: 0.69rem; font-weight: 500; color: #cbd5e1; text-align: center; line-height: 1.25; }
+.brand-partners-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(124px, 1fr)); gap: 12px; align-items: stretch; }
+.brand-partner-pill { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 14px 10px; border-radius: 12px; background: rgba(16, 18, 25, 0.9); border: 1px solid rgba(255, 255, 255, 0.08); transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.22s ease, box-shadow 0.22s ease; }
+.brand-partner-pill:hover { transform: scale(1.03); border-color: rgba(212, 163, 89, 0.6); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(212, 163, 89, 0.25); }
+.brand-partner-logo { height: 42px; width: auto; max-width: 132px; object-fit: contain; background: transparent; border: none; border-radius: 0; padding: 0; display: block; }
+.brand-partner-name { font-size: 0.68rem; font-weight: 500; color: #cbd5e1; text-align: center; line-height: 1.25; }
 .mobile-menu-btn { display: inline-flex; align-items: center; justify-content: center; }
   .nav-links {
     display: none !important;

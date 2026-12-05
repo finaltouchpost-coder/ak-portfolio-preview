@@ -618,11 +618,7 @@
   "brand_partners": [
     {
       "name": "LIC Housing Finance",
-      "logo": "assets/brands/lic_housing.png"
-    },
-    {
-      "name": "LIC",
-      "logo": "assets/brands/lic.png"
+      "logo": "assets/brands/lic_housing.svg"
     },
     {
       "name": "Bajaj",
@@ -638,7 +634,7 @@
     },
     {
       "name": "DreamStreet",
-      "logo": "assets/brands/dreamstreet.png"
+      "logo": "assets/brands/dreamstreet.svg"
     },
     {
       "name": "Lavex",
