@@ -1004,7 +1004,7 @@ function renderInstagramFeed() {
     return;
   }
   grid.innerHTML = list.map((item) => `
-    <a href="${item.url || 'https://www.instagram.com/finaltouchpost/'}" target="_blank" rel="noopener noreferrer" class="ig-tile">
+    <a href="${item.url || 'https://www.instagram.com/finaltouchpost/'}" target="_blank" rel="noopener noreferrer" class="ig-tile" style="aspect-ratio: ${item.aspect || '1 / 1'};">
       <img src="${item.thumb}" alt="Instagram Post" loading="lazy" />
       <span class="ig-tile-badge">${item.is_reel !== false ? '▶' : '⊞'}</span>
     </a>
