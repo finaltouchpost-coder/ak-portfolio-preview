@@ -1264,9 +1264,13 @@ body { background: #07080a !important; min-height: 100vh; }
 
 .ak-stack-chips {
   display: flex; align-items: center; gap: 8px; overflow-x: auto;
-  padding: 8px 14px; background: #0c0e14;
+  padding: 7px 14px; background: #0c0e14;
   border-top: 1px solid rgba(255,255,255,0.06);
+  scrollbar-width: thin; scrollbar-color: rgba(212,163,89,0.4) #0c0e14;
 }
+.ak-stack-chips::-webkit-scrollbar { height: 5px; }
+.ak-stack-chips::-webkit-scrollbar-track { background: #0c0e14; }
+.ak-stack-chips::-webkit-scrollbar-thumb { background: rgba(212,163,89,0.38); border-radius: 99px; }
 .ak-stack-chip {
   display: inline-flex; align-items: center; gap: 7px; flex-shrink: 0;
   padding: 4px 9px 4px 4px; border-radius: 7px; cursor: pointer; font-family: inherit;
@@ -1281,6 +1285,13 @@ body { background: #07080a !important; min-height: 100vh; }
 /* Dedicated Lookbooks Section & Option 2 Collage Shelf Card */
 .lookbook-section { padding: 40px 0; border-top: 1px solid var(--border); }
 .lookbook-grid, .lookbook-full-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; align-items: start; }
+.lookbook-grid .active-project-bar, .lookbook-full-grid .active-project-bar { padding: 12px 14px; gap: 10px; }
+.lookbook-grid .proj-cat-pill, .lookbook-full-grid .proj-cat-pill { display: inline-block; margin-bottom: 4px; }
+.lookbook-grid .proj-info h3, .lookbook-full-grid .proj-info h3 { font-size: 0.96rem; margin: 0 0 3px; }
+.lookbook-grid .proj-info p, .lookbook-full-grid .proj-info p { font-size: 0.76rem; color: rgba(156, 163, 175, 0.78); margin: 0; }
+.lookbook-grid .proj-specs, .lookbook-full-grid .proj-specs { display: none; }
+.lookbook-grid .stage-selector-bar, .lookbook-full-grid .stage-selector-bar { padding: 8px 14px; }
+.lookbook-grid .stage-btn, .lookbook-full-grid .stage-btn { padding: 4px 9px; font-size: 0.7rem; }
 @media (max-width: 900px) { .lookbook-grid, .lookbook-full-grid { grid-template-columns: 1fr; } }
 
 .ak-lb-collage-card {
