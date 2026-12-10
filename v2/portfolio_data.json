@@ -945,7 +945,7 @@
       "stage_bucket": "completed_imdb"
     }
   ],
-  "updated_at": "2026-12-10T13:15:29Z",
+  "updated_at": "2026-12-10T13:39:25.451316+00:00",
   "reels": {},
   "contact": {
     "email": "Aryankhan1989@gmail.com, finaltouchpost@gmail.com",
@@ -2105,7 +2105,7 @@
       "visibility": "PUBLIC"
     }
   ],
-  "revision": 39,
+  "revision": 38,
   "display_limits": {
     "ba_home_limit": 6,
     "ai_home_limit": 6
