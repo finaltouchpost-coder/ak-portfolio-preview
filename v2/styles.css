@@ -992,6 +992,7 @@ body { background: #07080a !important; min-height: 100vh; }
 }
 .ak-pipe-pill:hover { border-color: #d4a359; color: #fde68a; }
 .ak-pipe-pill.is-running { background: rgba(245,158,11,0.18); border-color: rgba(245,158,11,0.75); color: #fde68a; }
+.ak-pipe-pill.is-local { background: rgba(245,158,11,0.16); border-color: rgba(245,158,11,0.55); color: #fde68a; }
 .ak-pipe-pill.is-ok { background: rgba(16,185,129,0.16); border-color: rgba(16,185,129,0.55); color: #6ee7b7; }
 .ak-pipe-pill.is-fail { background: rgba(239,68,68,0.18); border-color: rgba(239,68,68,0.75); color: #fca5a5; }
 .ak-edit-status.is-fail { color: #fca5a5; font-weight: 700; }
@@ -1008,10 +1009,12 @@ body { background: #07080a !important; min-height: 100vh; }
 .ak-pipe-title-wrap { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .ak-pipe-pct { font-size: 0.86rem; font-weight: 800; color: #d4a359; min-width: 44px; }
 .ak-pipe-pct.is-ok { color: #34d399; }
+.ak-pipe-pct.is-local { color: #fbbf24; }
 .ak-pipe-pct.is-fail { color: #f87171; }
 .ak-pipe-track { width: 100%; height: 6px; border-radius: 99px; background: #1e2330; overflow: hidden; margin-bottom: 9px; }
 .ak-pipe-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #d4a359, #fbbf24); transition: width 0.25s ease; border-radius: 99px; }
 .ak-pipe-fill.is-ok { background: linear-gradient(90deg, #10b981, #34d399); }
+.ak-pipe-fill.is-local { background: linear-gradient(90deg, #d4a359, #fbbf24); }
 .ak-pipe-fill.is-fail { background: linear-gradient(90deg, #ef4444, #f87171); }
 .ak-pipe-steps { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 7px; }
 .ak-pipe-step {
@@ -1028,6 +1031,7 @@ body { background: #07080a !important; min-height: 100vh; }
 .ak-pipe-history { margin-top: 6px; padding-top: 6px; border-top: 1px solid rgba(255,255,255,0.07); display: flex; gap: 6px; flex-wrap: wrap; }
 .ak-pipe-hist-item { font-size: 0.66rem; padding: 2px 7px; border-radius: 5px; background: #141821; border: 1px solid rgba(255,255,255,0.08); color: #9ca3af; }
 .ak-pipe-hist-item.ok { border-color: rgba(16,185,129,0.35); color: #6ee7b7; }
+.ak-pipe-hist-item.local { border-color: rgba(245,158,11,0.4); color: #fde68a; }
 .ak-pipe-hist-item.fail { border-color: rgba(239,68,68,0.45); color: #fca5a5; }
 .ak-modal-upload-bar {
   display: none; margin: 8px 0 0; padding: 8px 10px; border-radius: 7px;

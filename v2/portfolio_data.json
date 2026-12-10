@@ -129,6 +129,70 @@
   },
   "before_after": [
     {
+      "id": "ba-1796890915770",
+      "title": "DEAR LOTTERY",
+      "category": "tvc",
+      "categoryLabel": "TVC / ADS",
+      "desc": "Commercial DI colour grade balancing rich skin tones, product highlights, and clean contrast.",
+      "beforeImg": "assets/ak_agg6j_RAW.jpg",
+      "rec709Img": "",
+      "baseImg": "",
+      "afterImg": "assets/ak_aggds_1_1_1_1_1_1.jpg",
+      "videoUrl": "",
+      "mediaMode": "image",
+      "beforeLabel": "RAW",
+      "afterLabel": "GRADED",
+      "aspect": "2.35 / 1",
+      "beforeAlign": {
+        "fit": "cover",
+        "zoom": 100,
+        "posX": 50,
+        "posY": 50
+      },
+      "afterAlign": {
+        "fit": "cover",
+        "zoom": 100,
+        "posX": 50,
+        "posY": 50
+      },
+      "visibility": "PUBLISHED",
+      "mainPage": true,
+      "collectionFolderId": "",
+      "hidden": false,
+      "archivePage": true
+    },
+    {
+      "afterLabel": "GRADED",
+      "beforeAlign": {
+        "fit": "cover",
+        "posY": 50,
+        "posX": 50,
+        "zoom": 100
+      },
+      "beforeImg": "assets/ak_gippi_raw.jpg",
+      "mainPage": true,
+      "videoUrl": "",
+      "afterImg": "assets/ak_gippi_graded.jpg",
+      "visibility": "PUBLISHED",
+      "rec709Img": "",
+      "aspect": "2.35 / 1",
+      "collectionFolderId": "",
+      "desc": "Commercial DI colour grade balancing rich skin tones, product highlights, and clean contrast.",
+      "title": "GIPPI",
+      "baseImg": "",
+      "category": "tvc",
+      "categoryLabel": "TVC / ADS",
+      "afterAlign": {
+        "fit": "cover",
+        "posY": 50,
+        "zoom": 100,
+        "posX": 50
+      },
+      "id": "ba-1796897035896",
+      "mediaMode": "both",
+      "beforeLabel": "RAW"
+    },
+    {
       "id": "mv-sunset-horizon",
       "category": "songs",
       "categoryLabel": "MUSIC VIDEO",
@@ -261,43 +325,6 @@
       "baseImg": "assets/levex-tissue-wide_base.webp",
       "afterImg": "assets/levex-tissue-wide_after.webp",
       "videoUrl": ""
-    }
-  ],
-  "advanced_nodes": [
-    {
-      "id": "node-1",
-      "title": "CST / ACEScct Input",
-      "technique": "DI PIPELINE",
-      "desc": "Transforms camera LogC4 / S-Gamut3.Cine into DaVinci Wide Gamut / ACEScct working space.",
-      "visibility": "PUBLIC"
-    },
-    {
-      "id": "node-2",
-      "title": "Primary Exposure & Contrast",
-      "technique": "DI PIPELINE",
-      "desc": "Sets theatrical toe/shoulder roll-off, neutralizes black levels, and balances highlight headroom.",
-      "visibility": "PUBLIC"
-    },
-    {
-      "id": "node-3",
-      "title": "Skin Qualifier + Mask",
-      "technique": "DI PIPELINE",
-      "desc": "3D Keyer + soft tracked Power Window isolating Indian skin tones for natural warmth.",
-      "visibility": "PUBLIC"
-    },
-    {
-      "id": "node-4",
-      "title": "Power Window Relight",
-      "technique": "DI PIPELINE",
-      "desc": "Directional gradient vignette & teal-cyan shadow separation to guide viewer attention.",
-      "visibility": "PUBLIC"
-    },
-    {
-      "id": "node-5",
-      "title": "Halation & 35mm Grain",
-      "technique": "DI PIPELINE",
-      "desc": "Subtle filmic halation on practical highlights + 2383 print curve & fine 35mm grain.",
-      "visibility": "PUBLIC"
     }
   ],
   "ai_work": [
@@ -918,7 +945,7 @@
       "stage_bucket": "completed_imdb"
     }
   ],
-  "updated_at": "2026-12-10T05:47:26Z",
+  "updated_at": "2026-12-10T13:15:29Z",
   "reels": {},
   "contact": {
     "email": "Aryankhan1989@gmail.com, finaltouchpost@gmail.com",
@@ -2041,7 +2068,44 @@
       "aspect": "1 / 1"
     }
   ],
-  "revision": 34,
+  "advanced_nodes": [
+    {
+      "id": "node-1",
+      "title": "CST / ACEScct Input",
+      "technique": "DI PIPELINE",
+      "desc": "Transforms camera LogC4 / S-Gamut3.Cine into DaVinci Wide Gamut / ACEScct working space.",
+      "visibility": "PUBLIC"
+    },
+    {
+      "id": "node-2",
+      "title": "Primary Exposure & Contrast",
+      "technique": "DI PIPELINE",
+      "desc": "Sets theatrical toe/shoulder roll-off, neutralizes black levels, and balances highlight headroom.",
+      "visibility": "PUBLIC"
+    },
+    {
+      "id": "node-3",
+      "title": "Skin Qualifier + Mask",
+      "technique": "DI PIPELINE",
+      "desc": "3D Keyer + soft tracked Power Window isolating Indian skin tones for natural warmth.",
+      "visibility": "PUBLIC"
+    },
+    {
+      "id": "node-4",
+      "title": "Power Window Relight",
+      "technique": "DI PIPELINE",
+      "desc": "Directional gradient vignette & teal-cyan shadow separation to guide viewer attention.",
+      "visibility": "PUBLIC"
+    },
+    {
+      "id": "node-5",
+      "title": "Halation & 35mm Grain",
+      "technique": "DI PIPELINE",
+      "desc": "Subtle filmic halation on practical highlights + 2383 print curve & fine 35mm grain.",
+      "visibility": "PUBLIC"
+    }
+  ],
+  "revision": 39,
   "display_limits": {
     "ba_home_limit": 6,
     "ai_home_limit": 6
