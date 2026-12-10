@@ -1,0 +1,2049 @@
+{
+  "profile": {
+    "name": "Aryan Khan",
+    "role": "Senior DI Colorist",
+    "eyebrow": "ARYAN KHAN • SENIOR DI COLORIST",
+    "studio": "Ultra Media & Entertainment",
+    "current_company": "Ultra Media & Entertainment",
+    "company_url": "https://www.ultraindia.com/",
+    "current_tenure": "2024 – Present • 2+ Years",
+    "total_experience": "DI Colourist Since 2020",
+    "imdb_url": "https://www.imdb.com/name/nm14584826/",
+    "instagram_url": "https://www.instagram.com/finaltouchpost/",
+    "known_for": [
+      "Good Morning Sunshine (2023)",
+      "Better Half Chi Love Story (2025)",
+      "Bhagubai (2026)"
+    ],
+    "core_expertise": [
+      "Digital Intermediate (DI)",
+      "Creative Colour Grading",
+      "Cinematic Look Development",
+      "Colour Science & Finishing"
+    ],
+    "ai_post_capabilities": [
+      "AI-Generated Cinematic Visuals",
+      "AI & Live-Action Integration",
+      "VFX & Compositing Integration",
+      "End-to-End Post-Production",
+      "Editorial to Final Delivery"
+    ],
+    "color_grading_heading": "COLOR GRADING SOFTWARE",
+    "color_grading_software": {
+      "name": "Mastering in DaVinci Resolve Studio",
+      "tag": "Primary",
+      "icon": "assets/icons/davinci_resolve.png"
+    },
+    "familiar_heading": "FAMILIAR SOFTWARE",
+    "software_tools": [
+      {
+        "name": "Final Cut Pro",
+        "tag": "",
+        "icon": "assets/icons/final_cut_pro.png"
+      },
+      {
+        "name": "Final Cut Pro 7 (FCP 7)",
+        "tag": "",
+        "icon": "assets/icons/fcp7.png"
+      },
+      {
+        "name": "Adobe Premiere Pro",
+        "tag": "",
+        "icon": "assets/icons/premiere_pro.png"
+      },
+      {
+        "name": "Adobe After Effects",
+        "tag": "",
+        "icon": "assets/icons/after_effects.svg"
+      },
+      {
+        "name": "Apple Motion",
+        "tag": "",
+        "icon": "assets/icons/apple_motion.png"
+      }
+    ],
+    "multilingual_heading": "MULTILINGUAL CINEMA EXPERIENCE",
+    "cinema_languages": [
+      {
+        "language": "Hindi",
+        "status": ""
+      },
+      {
+        "language": "Marathi",
+        "status": ""
+      },
+      {
+        "language": "Gujarati",
+        "status": ""
+      },
+      {
+        "language": "English",
+        "status": ""
+      },
+      {
+        "language": "Assamese",
+        "status": ""
+      }
+    ],
+    "pipeline_steps": [
+      {
+        "label": "Editorial & Conform",
+        "highlight": false
+      },
+      {
+        "label": "VFX & AI Integration",
+        "highlight": false
+      },
+      {
+        "label": "DI & Colour Grading",
+        "highlight": true
+      },
+      {
+        "label": "Mastering & QC",
+        "highlight": false
+      },
+      {
+        "label": "Final Delivery",
+        "highlight": false
+      }
+    ],
+    "secondary_tech_skills": [
+      "ACES / ACEScct Pipeline",
+      "DaVinci Wide Gamut (DWG)",
+      "Print Film Emulation"
+    ],
+    "skills": [
+      "DaVinci Resolve Studio",
+      "ACES / ACEScct Pipeline",
+      "DaVinci Wide Gamut (DWG)",
+      "Print Film Emulation"
+    ],
+    "other_skills": [
+      "AI Visuals & Neural DI",
+      "Final Cut Pro",
+      "Adobe Premiere Pro"
+    ],
+    "hero_title": "Shaping Stories Through Colour.",
+    "tagline": "Shaping Stories Through Colour.",
+    "bio": "I specialize in cinematic colour grading, creative look development and visual finishing across multilingual cinema, OTT, commercials and music videos. Experienced in end-to-end post-production workflows, from editorial and conforming to VFX, AI-driven visual integration, DI, mastering and final delivery."
+  },
+  "before_after": [
+    {
+      "id": "mv-sunset-horizon",
+      "category": "songs",
+      "categoryLabel": "MUSIC VIDEO",
+      "title": "Sunset Horizon — Music Video",
+      "desc": "Golden-hour sky & deep teal horizon grade.",
+      "camera": "Digital Cinema",
+      "pipeline": "DaVinci Resolve Studio",
+      "visibility": "PUBLISHED",
+      "featured": true,
+      "mainPage": true,
+      "beforeImg": "assets/mv-sunset-horizon_before.webp",
+      "rec709Img": "",
+      "baseImg": "",
+      "afterImg": "assets/mv-sunset-horizon_after.webp",
+      "videoUrl": ""
+    },
+    {
+      "id": "mv-night-street",
+      "category": "songs",
+      "categoryLabel": "MUSIC VIDEO",
+      "title": "Night Street Walk — Music Video",
+      "desc": "Warm skin separation against cool cyan night bokeh.",
+      "camera": "Digital Cinema",
+      "pipeline": "DaVinci Resolve Studio",
+      "visibility": "PUBLISHED",
+      "featured": true,
+      "mainPage": true,
+      "beforeImg": "assets/mv-night-street_before.webp",
+      "rec709Img": "",
+      "baseImg": "",
+      "afterImg": "assets/mv-night-street_after.webp",
+      "videoUrl": ""
+    },
+    {
+      "id": "mv-midnight-stall",
+      "category": "songs",
+      "categoryLabel": "MUSIC VIDEO",
+      "title": "Midnight Stall — Music Video",
+      "desc": "Practical amber key light & cool street reflections.",
+      "camera": "Digital Cinema",
+      "pipeline": "DaVinci Resolve Studio",
+      "visibility": "PUBLISHED",
+      "featured": true,
+      "mainPage": true,
+      "beforeImg": "assets/mv-midnight-stall_before.webp",
+      "rec709Img": "",
+      "baseImg": "",
+      "afterImg": "assets/mv-midnight-stall_after.webp",
+      "videoUrl": ""
+    },
+    {
+      "id": "mv-moonlight-balcony",
+      "category": "songs",
+      "categoryLabel": "MUSIC VIDEO",
+      "title": "Moonlight Balcony — Music Video",
+      "desc": "Blue colour cast correction, skin tone restoration and natural colour balance while preserving the original night-time atmosphere.",
+      "camera": "Digital Cinema",
+      "pipeline": "DaVinci Resolve Studio",
+      "visibility": "PUBLISHED",
+      "featured": false,
+      "mainPage": false,
+      "beforeImg": "assets/mv-moonlight-balcony_after.webp",
+      "rec709Img": "",
+      "baseImg": "",
+      "afterImg": "assets/mv-moonlight-balcony_before.webp",
+      "videoUrl": "",
+      "beforeLabel": "RAW",
+      "afterLabel": "GRADED",
+      "aspect": "2.61 / 1",
+      "beforeAlign": {
+        "fit": "cover",
+        "zoom": 100,
+        "posX": 50,
+        "posY": 50
+      },
+      "afterAlign": {
+        "fit": "cover",
+        "zoom": 100,
+        "posX": 50,
+        "posY": 50
+      }
+    },
+    {
+      "id": "levex-tissue-closeup",
+      "category": "tvc",
+      "categoryLabel": "TVC / ADS",
+      "title": "Lavex Tissue — Ad (Close-Up)",
+      "desc": "Log → Base Grade → Final skin-tone & practical warmth.",
+      "camera": "Digital Cinema",
+      "pipeline": "DaVinci Resolve Studio",
+      "visibility": "PUBLISHED",
+      "featured": false,
+      "mainPage": false,
+      "beforeImg": "assets/levex-tissue-closeup_before.webp",
+      "rec709Img": "",
+      "baseImg": "assets/levex-tissue-closeup_base.webp",
+      "afterImg": "assets/levex-tissue-closeup_after.webp",
+      "videoUrl": ""
+    },
+    {
+      "id": "levex-tissue-twoshot",
+      "category": "tvc",
+      "categoryLabel": "TVC / ADS",
+      "title": "Lavex Tissue — Ad (Two-Shot)",
+      "desc": "Log → Base Grade → Final dual skin-tone & teal depth.",
+      "camera": "Digital Cinema",
+      "pipeline": "DaVinci Resolve Studio",
+      "visibility": "PUBLISHED",
+      "featured": false,
+      "mainPage": false,
+      "beforeImg": "assets/levex-tissue-twoshot_before.webp",
+      "rec709Img": "",
+      "baseImg": "assets/levex-tissue-twoshot_base.webp",
+      "afterImg": "assets/levex-tissue-twoshot_after.webp",
+      "videoUrl": ""
+    },
+    {
+      "id": "levex-tissue-wide",
+      "category": "tvc",
+      "categoryLabel": "TVC / ADS",
+      "title": "Lavex Tissue — Ad (Wide)",
+      "desc": "Log → Base Grade → Final room contrast & practical glow.",
+      "camera": "Digital Cinema",
+      "pipeline": "DaVinci Resolve Studio",
+      "visibility": "PUBLISHED",
+      "featured": false,
+      "mainPage": false,
+      "beforeImg": "assets/levex-tissue-wide_before.webp",
+      "rec709Img": "",
+      "baseImg": "assets/levex-tissue-wide_base.webp",
+      "afterImg": "assets/levex-tissue-wide_after.webp",
+      "videoUrl": ""
+    }
+  ],
+  "advanced_nodes": [
+    {
+      "id": "node-1",
+      "title": "CST / ACEScct Input",
+      "technique": "DI PIPELINE",
+      "desc": "Transforms camera LogC4 / S-Gamut3.Cine into DaVinci Wide Gamut / ACEScct working space.",
+      "visibility": "PUBLIC"
+    },
+    {
+      "id": "node-2",
+      "title": "Primary Exposure & Contrast",
+      "technique": "DI PIPELINE",
+      "desc": "Sets theatrical toe/shoulder roll-off, neutralizes black levels, and balances highlight headroom.",
+      "visibility": "PUBLIC"
+    },
+    {
+      "id": "node-3",
+      "title": "Skin Qualifier + Mask",
+      "technique": "DI PIPELINE",
+      "desc": "3D Keyer + soft tracked Power Window isolating Indian skin tones for natural warmth.",
+      "visibility": "PUBLIC"
+    },
+    {
+      "id": "node-4",
+      "title": "Power Window Relight",
+      "technique": "DI PIPELINE",
+      "desc": "Directional gradient vignette & teal-cyan shadow separation to guide viewer attention.",
+      "visibility": "PUBLIC"
+    },
+    {
+      "id": "node-5",
+      "title": "Halation & 35mm Grain",
+      "technique": "DI PIPELINE",
+      "desc": "Subtle filmic halation on practical highlights + 2383 print curve & fine 35mm grain.",
+      "visibility": "PUBLIC"
+    }
+  ],
+  "ai_work": [
+    {
+      "title": "AI Concept Art & Look-Dev",
+      "desc": "Pre-visualization moodboards and look references supporting DI grading."
+    },
+    {
+      "title": "Neural Masking & Cleanup",
+      "desc": "Secondary isolation, sky replacement, and beauty/cleanup finishing."
+    },
+    {
+      "title": "NLE Editorial Finishing",
+      "desc": "Online conform and finishing in Final Cut Pro and Adobe Premiere Pro."
+    }
+  ],
+  "ai_shots": [],
+  "upcoming": [
+    {
+      "title": "Kevin Knife - A Killer Mystery",
+      "format": "Feature Film • 2026",
+      "status": "Post-production",
+      "note": "IMDb Color Department • Colorist",
+      "visibility": "PUBLISHED",
+      "approved": true,
+      "id": "kevin-knife",
+      "imdb_status": "IMDb Listed",
+      "imdb_url": "https://www.imdb.com/title/tt40924930/",
+      "poster": "assets/imdb_posters/kevin-knife.jpg",
+      "cast": "Rajesh Sharma, Neha Mahajan, Ankit Mohan, Sushant Shelar",
+      "description": "Cast: Rajesh Sharma, Neha Mahajan, Ankit Mohan — DI Color Grading.",
+      "stage_bucket": "completed_imdb"
+    },
+    {
+      "title": "A Haunting Love Story",
+      "format": "Feature Film • Upcoming",
+      "status": "Post-production",
+      "note": "IMDb Color Department • Colorist",
+      "id": "haunting-love-story-upcoming",
+      "poster": "assets/imdb_posters/haunting-love-story-full.jpg",
+      "language": "Hindi",
+      "imdb_status": "IMDb Listed",
+      "imdb_url": "https://www.imdb.com/title/tt36415133/",
+      "director": "Namashi Chakraborty",
+      "cast": "Mithun Chakraborty, Johny Lever, Tigmanshu Dhulia, Namashi Chakraborty, Dipika Singh",
+      "description": "A Namashi Chakraborty Film presented by MYRND Movies — DI Colour Grading.",
+      "visibility": "PUBLISHED",
+      "approved": true,
+      "stage_bucket": "completed_imdb"
+    },
+    {
+      "title": "Rahguzar",
+      "format": "Feature Film • Upcoming",
+      "status": "Completed",
+      "note": "IMDb Color Department • Colorist",
+      "visibility": "PUBLISHED",
+      "approved": true,
+      "id": "rahguzar",
+      "imdb_status": "IMDb Listed",
+      "imdb_url": "https://www.imdb.com/title/tt36601744/",
+      "poster": "assets/imdb_posters/rahguzar.jpg",
+      "cast": "Gouri Honavar, Radhika Mhatre, Shiraz Penangwala",
+      "description": "Cast: Gouri Honavar, Radhika Mhatre, Shiraz Penangwala",
+      "stage_bucket": "completed_imdb"
+    },
+    {
+      "title": "Devil's List",
+      "format": "Short Film • 2025",
+      "status": "Completed",
+      "note": "IMDb Color Department • Colorist",
+      "visibility": "PUBLISHED",
+      "approved": true,
+      "id": "devils-list",
+      "imdb_status": "IMDb Listed",
+      "imdb_url": "https://www.imdb.com/title/tt35929605/",
+      "poster": "assets/imdb_posters/devils-list.jpg",
+      "cast": "Abhishek Kumar, Shivali Choudhary",
+      "description": "Cast: Abhishek Kumar, Shivali Choudhary",
+      "stage_bucket": "completed_imdb"
+    },
+    {
+      "id": "thank-you-papa",
+      "title": "Thank You Papa",
+      "project_type": "Feature Film",
+      "format": "Feature Film • Upcoming",
+      "language": "Gujarati",
+      "status": "In DI / Post-Production",
+      "imdb_status": "Independent Project",
+      "cast": "Hiten Kumar",
+      "role": "DI Colorist",
+      "poster": "",
+      "description": "Gujarati Feature Film starring Hiten Kumar — DI Colour Grading.",
+      "approved": true,
+      "hidden": false,
+      "visibility": "PUBLISHED",
+      "stage_bucket": "in_post"
+    },
+    {
+      "id": "rahasyam-marathi",
+      "title": "Rahasyam",
+      "project_type": "Feature Film",
+      "format": "Feature Film • Upcoming",
+      "language": "Marathi",
+      "status": "In DI / Post-Production",
+      "imdb_status": "Independent Project",
+      "role": "DI Colorist",
+      "poster": "",
+      "description": "Upcoming Marathi Feature Film — DI Colour Grading & AI Visuals.",
+      "approved": true,
+      "hidden": false,
+      "visibility": "PUBLISHED",
+      "stage_bucket": "in_post"
+    },
+    {
+      "id": "trap-hindi",
+      "title": "Trap",
+      "project_type": "Feature Film",
+      "format": "Feature Film • Upcoming",
+      "language": "Hindi",
+      "status": "In DI / Post-Production",
+      "imdb_status": "Independent Project",
+      "role": "DI Colorist",
+      "poster": "",
+      "description": "Upcoming Hindi Feature Film — DI Colour Grading.",
+      "approved": true,
+      "hidden": false,
+      "visibility": "PUBLISHED",
+      "stage_bucket": "in_post"
+    },
+    {
+      "id": "saare-bolo-3-cheers",
+      "title": "Saare Bolo 3 Cheers... Zor Se Bolo 3 Cheers",
+      "project_type": "Feature Film",
+      "format": "Feature Film • Upcoming",
+      "language": "Hindi",
+      "genre": "Comedy / Mystery",
+      "director": "Paritosh Painter",
+      "dop": "Suresh Deshmane",
+      "producer": "Rajeev Kumar Saha",
+      "cast": "Johnny Lever, Siddharth Jadhav, Shweta Gulati, Tejaswini Lonari, Paritosh Painter",
+      "status": "In DI / Post-Production",
+      "imdb_status": "Independent Project",
+      "role": "DI Colorist",
+      "poster": "",
+      "description": "Hindi Feature Film (Aflatoon Hindi adaptation) directed by Paritosh Painter — Theatrical DI Colour Grading.",
+      "approved": true,
+      "hidden": false,
+      "visibility": "PUBLISHED",
+      "stage_bucket": "in_post"
+    },
+    {
+      "id": "birangana-xaadhani",
+      "title": "Birangana Xaadhani",
+      "project_type": "Feature Film",
+      "format": "Feature Film • Upcoming",
+      "language": "Assamese",
+      "genre": "Historical Epic Drama",
+      "director": "Biswajeet Bora",
+      "cast": "Malaya Goswami, Pranjal Saikia, Tapan Das, Lukanand Kshetrimayum",
+      "status": "In DI / Post-Production",
+      "imdb_status": "Independent Project",
+      "role": "DI Colorist",
+      "poster": "",
+      "description": "Assamese Historical Epic Drama — DI Colour Grading.",
+      "approved": true,
+      "hidden": false,
+      "visibility": "PUBLISHED",
+      "stage_bucket": "in_post"
+    },
+    {
+      "id": "case-no-302",
+      "title": "Case No. 302",
+      "project_type": "Feature Film",
+      "format": "Feature Film • Upcoming",
+      "status": "In DI / Post-Production",
+      "imdb_status": "Independent Project",
+      "role": "DI Colorist",
+      "poster": "",
+      "description": "Upcoming Feature Film — DI Colour Grading.",
+      "approved": true,
+      "hidden": false,
+      "visibility": "PUBLISHED",
+      "stage_bucket": "in_post"
+    }
+  ],
+  "imdb_credits": [
+    {
+      "id": "kabhi-kabhi-urvashi",
+      "tt_id": "tt43377690",
+      "title": "Kabhi Kabhi Urvashi",
+      "year": "2026",
+      "type": "TV Mini Series",
+      "category": "series",
+      "dept": "Color",
+      "role": "DI Colorist",
+      "visible": true,
+      "visibility": "PUBLISHED",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZDU2MzdmYTQtZjI1OS00YzU3LWI5ODEtNTZjYWJhZjBhYzljXkEyXkFqcGc@._V1_QL75_UX500_.jpg",
+      "imdb_url": "https://www.imdb.com/title/tt43377690/",
+      "cast": "Bhagyashree Limaye, Gaurav Alugh, Jeet Singh Panwar",
+      "synced_from_imdb": true,
+      "stage_bucket": "released"
+    },
+    {
+      "id": "tu-majha-sangati",
+      "title": "Tu Majha Sangati",
+      "year": "2025",
+      "type": "Feature Film",
+      "category": "feature",
+      "language": "Marathi",
+      "dept": "Color",
+      "role": "DI Colorist • Released on YouTube",
+      "visible": true,
+      "visibility": "PUBLISHED",
+      "poster": "assets/imdb_posters/tu-majha-sangati.jpg",
+      "imdb_url": "https://www.imdb.com/name/nm14584826/",
+      "stage_bucket": "released",
+      "cast": "Bhau Kadam, Shashank Shende, Anshuman Vichare, Tanaji Galgunde"
+    },
+    {
+      "id": "bhagubai",
+      "title": "Bhagubai",
+      "year": "2026",
+      "type": "Feature Film",
+      "dept": "Color",
+      "role": "DI Colorist",
+      "knownFor": true,
+      "visible": true,
+      "poster": "assets/imdb_posters/bhagubai.jpg",
+      "imdb_url": "https://www.imdb.com/title/tt40618573/",
+      "cast": "Nirmiti Sawant, Shashank Shende, Mangesh Desai, Bhargavi Chirmuley, Vijay Patkar",
+      "visibility": "PUBLISHED",
+      "stage_bucket": "released"
+    },
+    {
+      "id": "khotachiwadi",
+      "title": "Khotachi Wadi: Ek Shapit Vaastu",
+      "year": "2026",
+      "type": "TV / Web Series",
+      "dept": "Color",
+      "role": "DI Colourist",
+      "visible": true,
+      "poster": "assets/imdb_posters/khotachiwadi.jpg",
+      "imdb_url": "https://www.imdb.com/title/tt42191760/",
+      "cast": "Suhas Joshi, Saaniya Chaudhari, Kashyap Parulekar, Nayan Jadhav",
+      "visibility": "PUBLISHED",
+      "stage_bucket": "released"
+    },
+    {
+      "id": "mystique",
+      "title": "Mystique",
+      "year": "2026",
+      "type": "Suspense Thriller",
+      "dept": "Color",
+      "role": "DI Colorist",
+      "visible": true,
+      "imdb_url": "https://www.imdb.com/title/tt43623242/",
+      "cast": "Namashi Chakraborty, Adam Chamish, Alejandra Giraldo",
+      "poster": "assets/upcoming_mystique_room_407.webp",
+      "visibility": "PUBLISHED",
+      "category": "feature",
+      "stage_bucket": "released"
+    },
+    {
+      "id": "the-night-bus",
+      "title": "The Night Bus",
+      "year": "2026",
+      "type": "Short Film",
+      "dept": "Color",
+      "role": "DI Colorist",
+      "visible": true,
+      "poster": "assets/imdb_posters/the-night-bus.jpg",
+      "imdb_url": "https://www.imdb.com/title/tt39840728/",
+      "cast": "Varun Arora, Mayuresh Rajvaidya, Radhika Mhatre",
+      "visibility": "PUBLISHED",
+      "stage_bucket": "released"
+    },
+    {
+      "id": "kevin-knife",
+      "title": "Kevin Knife - A Killer Mystery",
+      "year": "2026",
+      "month": 12,
+      "type": "Feature Film (Upcoming)",
+      "dept": "Color",
+      "role": "DI Colorist • Post-production",
+      "visible": true,
+      "imdb_url": "https://www.imdb.com/title/tt40924930/",
+      "cast": "Rajesh Sharma, Neha Mahajan, Ankit Mohan, Sushant Shelar",
+      "poster": "assets/imdb_posters/kevin-knife.jpg",
+      "visibility": "PUBLISHED",
+      "stage_bucket": "completed_imdb"
+    },
+    {
+      "id": "pookie",
+      "tt_id": "tt38855506",
+      "title": "Pookie",
+      "year": "2025",
+      "type": "TV Mini Series",
+      "category": "series",
+      "dept": "Color",
+      "role": "DI Colorist",
+      "visible": true,
+      "visibility": "PUBLISHED",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTFiZmE0M2UtZWVhYy00NzBkLWI5NDItZGE2NDQwZDkwMjJlXkEyXkFqcGc@._V1_QL75_UX500_.jpg",
+      "imdb_url": "https://www.imdb.com/title/tt38855506/",
+      "cast": "Tarini Shah, Chirag Katrecha",
+      "synced_from_imdb": true,
+      "stage_bucket": "released"
+    },
+    {
+      "id": "better-half",
+      "title": "Better Half Chi Love Story",
+      "year": "2025",
+      "type": "Feature Film",
+      "dept": "Color",
+      "role": "DI Colorist",
+      "knownFor": true,
+      "visible": true,
+      "poster": "assets/imdb_posters/better-half.jpg",
+      "imdb_url": "https://www.imdb.com/title/tt35165039/",
+      "cast": "Subodh Bhave, Rinku Rajguru, Prarthana Behere, Aniket Vishwasrao",
+      "visibility": "PUBLISHED",
+      "stage_bucket": "released"
+    },
+    {
+      "id": "montage",
+      "title": "Montage",
+      "year": "2025",
+      "type": "Feature Film",
+      "dept": "Color",
+      "role": "DI Colorist",
+      "visible": true,
+      "poster": "assets/imdb_posters/montage.jpg",
+      "imdb_url": "https://www.imdb.com/title/tt36601213/",
+      "cast": "Radhika Mhatre, Mayuresh Rajvaidya, Shakuntala Rajvaidya",
+      "visibility": "PUBLISHED",
+      "stage_bucket": "released"
+    },
+    {
+      "id": "kairee",
+      "title": "Kairee",
+      "year": "2025",
+      "type": "Feature Film",
+      "dept": "Color",
+      "role": "Final Colorist",
+      "visible": true,
+      "poster": "assets/imdb_posters/kairee.jpg",
+      "imdb_url": "https://www.imdb.com/title/tt30225593/",
+      "cast": "Sayali Sanjeev, Subodh Bhave, Shashank Ketkar, Siddharth Jadhav, Sulabha Arya",
+      "visibility": "PUBLISHED",
+      "stage_bucket": "released"
+    },
+    {
+      "id": "saubhagyawati-sarpanch",
+      "title": "Saubhagyawati Sarpanch",
+      "year": "2025",
+      "type": "TV / Web Series (8 Episodes)",
+      "dept": "Color",
+      "role": "DI Colorist",
+      "visible": true,
+      "poster": "assets/imdb_posters/saubhagyawati-sarpanch.jpg",
+      "imdb_url": "https://www.imdb.com/title/tt35380771/",
+      "cast": "Devika Daftardar, Kishore Kadam, Ashwini Kulkarni, Milind Shinde",
+      "visibility": "PUBLISHED",
+      "stage_bucket": "released"
+    },
+    {
+      "id": "love-hua-color",
+      "title": "Love Hua",
+      "year": "2025",
+      "type": "Music Video",
+      "dept": "Color",
+      "role": "DI Colorist & Animatic Editor",
+      "visible": true,
+      "poster": "assets/imdb_posters/love-hua-color.jpg",
+      "imdb_url": "https://www.imdb.com/title/tt38780354/",
+      "cast": "Shweta Singh, Prashik Akhade, Darshan Borse",
+      "visibility": "PUBLISHED",
+      "stage_bucket": "released"
+    },
+    {
+      "id": "devils-list",
+      "title": "Devil's List",
+      "year": "2025",
+      "type": "Short Film (Upcoming)",
+      "dept": "Color",
+      "role": "DI Colorist • Completed",
+      "visible": true,
+      "imdb_url": "https://www.imdb.com/title/tt35929605/",
+      "cast": "Abhishek Kumar, Shivali Choudhary",
+      "poster": "assets/imdb_posters/devils-list.jpg",
+      "visibility": "PUBLISHED",
+      "stage_bucket": "completed_imdb"
+    },
+    {
+      "id": "lokshahi",
+      "title": "Lokshahi",
+      "year": "2024",
+      "type": "Feature Film",
+      "dept": "Color",
+      "role": "DI Colorist",
+      "visible": true,
+      "poster": "assets/imdb_posters/lokshahi.jpg",
+      "imdb_url": "https://www.imdb.com/title/tt30889134/",
+      "cast": "Mohan Agashe, Tejashree Pradhan, Sameer Dharmadhikari, Girish Oak, Bhargavi Chirmuley",
+      "visibility": "PUBLISHED",
+      "stage_bucket": "released"
+    },
+    {
+      "id": "rukhwat",
+      "title": "Rukhwat",
+      "year": "2024",
+      "type": "Feature Film",
+      "dept": "Color",
+      "role": "DI Colorist",
+      "visible": true,
+      "poster": "assets/imdb_posters/rukhwat.jpg",
+      "imdb_url": "https://www.imdb.com/title/tt34714052/",
+      "cast": "Santosh Juvekar, Priyadarshini Indalkar, Ashok Samarth, Abhijeet Chavan",
+      "visibility": "PUBLISHED",
+      "stage_bucket": "released"
+    },
+    {
+      "id": "ipc",
+      "title": "IPC",
+      "year": "2024",
+      "type": "TV / Web Series (8 Episodes)",
+      "dept": "Color",
+      "role": "DI Colorist",
+      "visible": true,
+      "poster": "assets/imdb_posters/ipc.jpg",
+      "imdb_url": "https://www.imdb.com/title/tt34218696/",
+      "cast": "Kishore Kadam, Devika Daftardar, Abheney Saawant, Rajendra Shisatkar",
+      "visibility": "PUBLISHED",
+      "stage_bucket": "released"
+    },
+    {
+      "id": "rosy-maam",
+      "title": "Rosy Ma'am: I Love You",
+      "year": "2024",
+      "type": "TV / Web Series (11 Episodes)",
+      "dept": "Color",
+      "role": "DI Colorist",
+      "visible": true,
+      "poster": "assets/imdb_posters/rosy-maam.jpg",
+      "imdb_url": "https://www.imdb.com/title/tt33504264/",
+      "cast": "Priya Mishra, Siddhesh Rawle, Nehal Shaikh",
+      "visibility": "PUBLISHED",
+      "stage_bucket": "released"
+    },
+    {
+      "id": "sardar-game-changer",
+      "title": "Sardar the Game Changer",
+      "year": "2024",
+      "type": "TV / Web Series (6 Episodes)",
+      "dept": "Color",
+      "role": "DI Colorist",
+      "visible": true,
+      "poster": "assets/imdb_posters/sardar-game-changer.jpg",
+      "imdb_url": "https://www.imdb.com/title/tt31616135/",
+      "cast": "Rajit Kapur, Rajeshwari Sachdev, Rajesh Khera, Deepak Antani",
+      "visibility": "PUBLISHED",
+      "stage_bucket": "released"
+    },
+    {
+      "id": "har-ghar-jal",
+      "title": "Har Ghar Jal Har Gaanv Swacchta",
+      "year": "2024",
+      "type": "TV / Web Series",
+      "dept": "Color",
+      "role": "DI Colorist",
+      "visible": true,
+      "poster": "assets/imdb_posters/har-ghar-jal.jpg",
+      "imdb_url": "https://www.imdb.com/title/tt31541850/",
+      "cast": "Hrishitaa Bhatt",
+      "visibility": "PUBLISHED",
+      "stage_bucket": "released"
+    },
+    {
+      "id": "rangeen-kahaniyan",
+      "title": "Rangeen Kahaniyan",
+      "year": "2024",
+      "type": "TV / Web Series (1 Episode)",
+      "dept": "Color",
+      "role": "DI Colorist",
+      "visible": true,
+      "poster": "assets/imdb_posters/rangeen-kahaniyan.jpg",
+      "imdb_url": "https://www.imdb.com/title/tt30926850/",
+      "cast": "Manisha Jain, Hiral Radadiya, Sofiya Shaikh",
+      "visibility": "PUBLISHED",
+      "stage_bucket": "released"
+    },
+    {
+      "id": "kaala-jamun",
+      "title": "Kaala Jamun",
+      "year": "2024",
+      "type": "Short Film",
+      "dept": "Color",
+      "role": "DI Colorist",
+      "visible": true,
+      "poster": "assets/imdb_posters/kaala-jamun.jpg",
+      "imdb_url": "https://www.imdb.com/title/tt31323193/",
+      "cast": "Atul Srivastava, Sapna Sand, Arush Paterya",
+      "visibility": "PUBLISHED",
+      "stage_bucket": "released"
+    },
+    {
+      "id": "good-morning-sunshine",
+      "title": "Good Morning Sunshine",
+      "year": "2023",
+      "type": "Feature Film",
+      "dept": "Color",
+      "role": "DI Colorist",
+      "knownFor": true,
+      "visible": true,
+      "poster": "assets/imdb_posters/good-morning-sunshine.jpg",
+      "imdb_url": "https://www.imdb.com/title/tt5351378/",
+      "cast": "Shabana Azmi, Revathi, Rituparna Sengupta, Shweta Tripathi, Harsh Chhaya",
+      "visibility": "PUBLISHED",
+      "stage_bucket": "released"
+    },
+    {
+      "id": "the-dark",
+      "title": "The Dark",
+      "year": "2023",
+      "type": "Feature Film",
+      "dept": "Color",
+      "role": "DI Colorist",
+      "visible": true,
+      "poster": "assets/imdb_posters/the-dark.jpg",
+      "imdb_url": "https://www.imdb.com/title/tt29340832/",
+      "cast": "Asif Khan, Mushtaq Khan, Aabhishek Katyal",
+      "visibility": "PUBLISHED",
+      "stage_bucket": "released"
+    },
+    {
+      "id": "aashiqana",
+      "title": "Aashiqana",
+      "year": "2022",
+      "type": "TV / Web Series (4 Episodes)",
+      "dept": "Color",
+      "role": "DI Colorist",
+      "visible": true,
+      "poster": "assets/imdb_posters/aashiqana.jpg",
+      "imdb_url": "https://www.imdb.com/title/tt20673854/",
+      "cast": "Zayn Ibad Khan, Khushi Dubey, Kaveri Ghosh",
+      "visibility": "PUBLISHED",
+      "stage_bucket": "released"
+    },
+    {
+      "id": "bhoot-uncle",
+      "title": "Bhoot Uncle Tusi Great Ho",
+      "year": "2022",
+      "type": "Feature Film",
+      "dept": "Editorial",
+      "role": "Assistant Editor",
+      "visible": true,
+      "poster": "assets/imdb_posters/bhoot-uncle.jpg",
+      "imdb_url": "https://www.imdb.com/title/tt13847328/",
+      "cast": "Raj Babbar, Jaya Prada, Gurpreet Ghuggi, Karamjit Anmol, Asrani",
+      "visibility": "PUBLISHED",
+      "stage_bucket": "released"
+    },
+    {
+      "id": "the-lost-attempt",
+      "title": "The Lost Attempt",
+      "year": "2021",
+      "type": "Short Film",
+      "dept": "Color",
+      "role": "DI Colorist",
+      "visible": true,
+      "poster": "assets/imdb_posters/the-lost-attempt.jpg",
+      "imdb_url": "https://www.imdb.com/title/tt14789158/",
+      "cast": "Mohammed Kasim Parvez, Raam",
+      "visibility": "PUBLISHED",
+      "stage_bucket": "released"
+    },
+    {
+      "id": "the-last-sketch",
+      "title": "The Last Sketch",
+      "year": "2020",
+      "type": "Feature Film",
+      "dept": "Color",
+      "role": "DI Colorist",
+      "visible": true,
+      "poster": "assets/imdb_posters/the-last-sketch.jpg",
+      "imdb_url": "https://www.imdb.com/title/tt11613282/",
+      "visibility": "PUBLISHED",
+      "stage_bucket": "released",
+      "cast": "Sudipa Dutta, Ushashi Ghosh, Satwaki Chakraborti"
+    },
+    {
+      "id": "rahguzar",
+      "title": "Rahguzar",
+      "year": "Upcoming",
+      "type": "Feature Film (Upcoming)",
+      "dept": "Color",
+      "role": "DI Colorist • Completed",
+      "visible": true,
+      "imdb_url": "https://www.imdb.com/title/tt36601744/",
+      "cast": "Gouri Honavar, Radhika Mhatre, Shiraz Penangwala",
+      "poster": "assets/imdb_posters/rahguzar.jpg",
+      "visibility": "PUBLISHED",
+      "stage_bucket": "completed_imdb"
+    },
+    {
+      "id": "haunting-love-story",
+      "title": "A Haunting Love Story",
+      "year": "Upcoming",
+      "type": "Feature Film (Upcoming)",
+      "dept": "Color",
+      "role": "DI Colorist • Post-production",
+      "visible": true,
+      "imdb_url": "https://www.imdb.com/title/tt36415133/",
+      "cast": "Mithun Chakraborty, Johny Lever, Tigmanshu Dhulia, Namashi Chakraborty, Dipika Singh",
+      "poster": "assets/imdb_posters/haunting-love-story-full.jpg",
+      "visibility": "PUBLISHED",
+      "stage_bucket": "completed_imdb"
+    }
+  ],
+  "updated_at": "2026-12-10T05:47:26Z",
+  "reels": {},
+  "contact": {
+    "email": "Aryankhan1989@gmail.com, finaltouchpost@gmail.com",
+    "phone": "9324193440",
+    "location": "Mumbai, India",
+    "visibility": "PUBLISHED"
+  },
+  "section_visibility": {
+    "showreel": true,
+    "selected_work": true,
+    "before_after": true,
+    "imdb": true,
+    "case_studies": true,
+    "upcoming": true,
+    "bio": true,
+    "ai_vfx": true,
+    "cv": true,
+    "contact": true
+  },
+  "ba_settings": {
+    "main_limit": 4,
+    "media_height": 0,
+    "card_width_pct": 100
+  },
+  "brand_partners": [
+    {
+      "name": "Maybelline New York",
+      "logo": "assets/brands/maybelline.svg",
+      "id": "br-0-maybellinene"
+    },
+    {
+      "name": "Bajaj",
+      "logo": "assets/brands/bajaj.svg",
+      "id": "br-1-bajaj"
+    },
+    {
+      "name": "LIC Housing Finance",
+      "logo": "assets/brands/lic_housing.svg",
+      "id": "br-2-lichousingfi"
+    },
+    {
+      "name": "PVR INOX",
+      "logo": "assets/brands/pvr_inox.svg",
+      "id": "br-3-pvrinox"
+    },
+    {
+      "name": "Motilal Oswal Mutual Fund",
+      "logo": "assets/brands/motilal_oswal.png",
+      "id": "br-4-motilaloswal"
+    },
+    {
+      "name": "Balaji Wafers",
+      "logo": "assets/brands/balaji_wafers.svg",
+      "id": "br-5-balajiwafers"
+    },
+    {
+      "name": "99acres",
+      "logo": "assets/brands/99acres.png",
+      "id": "br-6-99acres"
+    },
+    {
+      "name": "Cashfree Payments",
+      "logo": "assets/brands/cashfree.svg",
+      "id": "br-7-cashfreepaym"
+    },
+    {
+      "name": "Lenskart",
+      "logo": "assets/brands/lenskart.svg",
+      "id": "br-8-lenskart"
+    },
+    {
+      "name": "Signature Global",
+      "logo": "assets/brands/signature_global.svg",
+      "id": "br-9-signatureglo"
+    },
+    {
+      "name": "Kraus Jeans",
+      "logo": "assets/brands/kraus_jeans.png",
+      "id": "br-10-krausjeans"
+    },
+    {
+      "name": "Masumi Mewawalla",
+      "logo": "assets/brands/masumi_mewawalla.png",
+      "id": "br-11-masumimewawa"
+    },
+    {
+      "name": "DreamStreet",
+      "logo": "assets/brands/dreamstreet.svg",
+      "id": "br-12-dreamstreet"
+    },
+    {
+      "name": "Springfit Mattress",
+      "logo": "assets/brands/springfit.png",
+      "id": "br-13-springfitmat"
+    },
+    {
+      "name": "Summercool",
+      "logo": "assets/brands/summercool.png",
+      "id": "br-14-summercool"
+    },
+    {
+      "name": "Lavex",
+      "logo": "assets/brands/lavex.png",
+      "id": "br-15-lavex"
+    },
+    {
+      "name": "GKB",
+      "logo": "assets/brands/gkb.png",
+      "id": "br-16-gkb"
+    },
+    {
+      "name": "Chogan",
+      "logo": "assets/brands/chogan.png",
+      "id": "br-17-chogan"
+    },
+    {
+      "name": "Hexa Trendz",
+      "logo": "assets/brands/hexa_trendz.png",
+      "id": "br-18-hexatrendz"
+    },
+    {
+      "name": "Esdee Paints",
+      "logo": "assets/brands/esdee_paints.png",
+      "id": "br-19-esdeepaints"
+    },
+    {
+      "name": "Champs Shoes",
+      "logo": "assets/brands/champs.png",
+      "id": "br-20-champsshoes"
+    },
+    {
+      "name": "Pringle Appliances",
+      "logo": "assets/brands/pringle.svg",
+      "id": "br-21-pringleappli"
+    },
+    {
+      "name": "Agrawal's 420 Papad",
+      "logo": "assets/brands/agrawal_420.png",
+      "id": "br-22-agrawals420p"
+    },
+    {
+      "name": "Black Diamond",
+      "logo": "assets/brands/black_diamond.png",
+      "id": "br-23-blackdiamond"
+    },
+    {
+      "name": "Gippi Noodles",
+      "logo": "assets/brands/gippi.png",
+      "id": "br-24-gippinoodles"
+    },
+    {
+      "name": "Multani Ayurveda",
+      "logo": "assets/brands/multani.png",
+      "id": "br-25-multaniayurv"
+    },
+    {
+      "name": "Sunder Biscuit",
+      "logo": "assets/brands/sunder_biscuit.png",
+      "id": "br-26-sunderbiscui"
+    },
+    {
+      "name": "Trend Laminates",
+      "logo": "assets/brands/trend_laminates.png",
+      "id": "br-27-trendlaminat"
+    },
+    {
+      "name": "Vinayak Ply",
+      "logo": "assets/brands/vinayak_ply.png",
+      "id": "br-28-vinayakply"
+    },
+    {
+      "name": "Dear Lottery",
+      "logo": "assets/brands/dear_lottery.png",
+      "id": "br-29-dearlottery"
+    }
+  ],
+  "instagram_posts": [
+    {
+      "id": "ig-001",
+      "url": "https://www.instagram.com/finaltouchpost/p/DKe1g14NNF1/",
+      "thumb": "assets/instagram/ig_001.jpg",
+      "title": "Photo by ARYAN KHAN on June 04, 2025.",
+      "is_reel": false,
+      "aspect": "4 / 5"
+    },
+    {
+      "id": "ig-002",
+      "url": "https://www.instagram.com/finaltouchpost/reel/DKe1AQ2T5f8/",
+      "thumb": "assets/instagram/ig_002.jpg",
+      "title": "Video by ARYAN KHAN on June 04, 2025.",
+      "is_reel": true,
+      "aspect": "4 / 5"
+    },
+    {
+      "id": "ig-003",
+      "url": "https://www.instagram.com/finaltouchpost/p/DKe0zyXttu_/",
+      "thumb": "assets/instagram/ig_003.jpg",
+      "title": "Photo by ARYAN KHAN on June 04, 2025.",
+      "is_reel": false,
+      "aspect": "4 / 5"
+    },
+    {
+      "id": "ig-004",
+      "url": "https://www.instagram.com/finaltouchpost/p/DKemf1dxKDR/",
+      "thumb": "assets/instagram/ig_004.jpg",
+      "title": "Photo by ARYAN KHAN on June 04, 2025.",
+      "is_reel": false,
+      "aspect": "4 / 5"
+    },
+    {
+      "id": "ig-005",
+      "url": "https://www.instagram.com/finaltouchpost/p/DKeYYsSMu90/",
+      "thumb": "assets/instagram/ig_005.jpg",
+      "title": "Photo by ARYAN KHAN on June 04, 2025.",
+      "is_reel": false,
+      "aspect": "4 / 5"
+    },
+    {
+      "id": "ig-006",
+      "url": "https://www.instagram.com/finaltouchpost/p/DKeX0p_sTBu/",
+      "thumb": "assets/instagram/ig_006.jpg",
+      "title": "Photo by ARYAN KHAN on June 04, 2025.",
+      "is_reel": false,
+      "aspect": "4 / 5"
+    },
+    {
+      "id": "ig-007",
+      "url": "https://www.instagram.com/finaltouchpost/p/DJjRKoIppKx/",
+      "thumb": "assets/instagram/ig_007.jpg",
+      "title": "Photo by ARYAN KHAN on May 12, 2025.",
+      "is_reel": false,
+      "aspect": "4 / 5"
+    },
+    {
+      "id": "ig-008",
+      "url": "https://www.instagram.com/finaltouchpost/reel/DJjQl_ETtop/",
+      "thumb": "assets/instagram/ig_008.jpg",
+      "title": "Video by ARYAN KHAN on May 12, 2025.",
+      "is_reel": true,
+      "aspect": "4 / 5"
+    },
+    {
+      "id": "ig-009",
+      "url": "https://www.instagram.com/finaltouchpost/p/DJjQETsJ2i1/",
+      "thumb": "assets/instagram/ig_009.jpg",
+      "title": "Photo by ARYAN KHAN on May 12, 2025.",
+      "is_reel": false,
+      "aspect": "4 / 5"
+    },
+    {
+      "id": "ig-010",
+      "url": "https://www.instagram.com/finaltouchpost/p/DA2tztSAxTE/",
+      "thumb": "assets/instagram/ig_010.jpg",
+      "title": "Photo by ARYAN KHAN on October 08, 2024.",
+      "is_reel": false,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-011",
+      "url": "https://www.instagram.com/finaltouchpost/reel/DA2tq7chK-N/",
+      "thumb": "assets/instagram/ig_011.jpg",
+      "title": "Video by ARYAN KHAN on October 08, 2024.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-012",
+      "url": "https://www.instagram.com/finaltouchpost/p/DA2tYV4g8Tx/",
+      "thumb": "assets/instagram/ig_012.jpg",
+      "title": "Photo by ARYAN KHAN on October 08, 2024.",
+      "is_reel": false,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-013",
+      "url": "https://www.instagram.com/finaltouchpost/p/DA2s1e8puTR/",
+      "thumb": "assets/instagram/ig_013.jpg",
+      "title": "Photo by ARYAN KHAN on October 08, 2024.",
+      "is_reel": false,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-014",
+      "url": "https://www.instagram.com/finaltouchpost/reel/DA2sqBkh0MV/",
+      "thumb": "assets/instagram/ig_014.jpg",
+      "title": "Video by ARYAN KHAN on October 08, 2024.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-015",
+      "url": "https://www.instagram.com/finaltouchpost/p/DA2sh46AI6-/",
+      "thumb": "assets/instagram/ig_015.jpg",
+      "title": "Photo by ARYAN KHAN on October 08, 2024.",
+      "is_reel": false,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-016",
+      "url": "https://www.instagram.com/finaltouchpost/p/DAoHj82ARnG/",
+      "thumb": "assets/instagram/ig_016.jpg",
+      "title": "Photo by ARYAN KHAN on October 02, 2024.",
+      "is_reel": false,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-017",
+      "url": "https://www.instagram.com/finaltouchpost/reel/DAoHVGGBsmo/",
+      "thumb": "assets/instagram/ig_017.jpg",
+      "title": "Video by ARYAN KHAN on October 02, 2024.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-018",
+      "url": "https://www.instagram.com/finaltouchpost/p/DAoHLcZAcUX/",
+      "thumb": "assets/instagram/ig_018.jpg",
+      "title": "Photo by ARYAN KHAN on October 02, 2024.",
+      "is_reel": false,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-019",
+      "url": "https://www.instagram.com/finaltouchpost/p/DAn-h6QAf11/",
+      "thumb": "assets/instagram/ig_019.jpg",
+      "title": "Photo by ARYAN KHAN on October 02, 2024.",
+      "is_reel": false,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-020",
+      "url": "https://www.instagram.com/finaltouchpost/reel/DAn-bEthXCm/",
+      "thumb": "assets/instagram/ig_020.jpg",
+      "title": "Video by ARYAN KHAN on October 02, 2024.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-021",
+      "url": "https://www.instagram.com/finaltouchpost/p/DAn-QeSgcc8/",
+      "thumb": "assets/instagram/ig_021.jpg",
+      "title": "Photo by ARYAN KHAN on October 02, 2024.",
+      "is_reel": false,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-022",
+      "url": "https://www.instagram.com/finaltouchpost/p/DAn8KiwgUlV/",
+      "thumb": "assets/instagram/ig_022.jpg",
+      "title": "Photo by ARYAN KHAN on October 02, 2024.",
+      "is_reel": false,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-023",
+      "url": "https://www.instagram.com/finaltouchpost/reel/DAn6QZwBMo9/",
+      "thumb": "assets/instagram/ig_023.jpg",
+      "title": "Video by ARYAN KHAN on October 02, 2024.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-024",
+      "url": "https://www.instagram.com/finaltouchpost/p/DAn6BRNB-7S/",
+      "thumb": "assets/instagram/ig_024.jpg",
+      "title": "Photo by ARYAN KHAN on October 02, 2024.",
+      "is_reel": false,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-025",
+      "url": "https://www.instagram.com/finaltouchpost/p/DAnwoGIgd2U/",
+      "thumb": "assets/instagram/ig_025.jpg",
+      "title": "Photo by ARYAN KHAN on October 02, 2024.",
+      "is_reel": false,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-026",
+      "url": "https://www.instagram.com/finaltouchpost/reel/DAnwc78BxRG/",
+      "thumb": "assets/instagram/ig_026.jpg",
+      "title": "Video by ARYAN KHAN on October 02, 2024.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-027",
+      "url": "https://www.instagram.com/finaltouchpost/p/DAnvO0lgaXq/",
+      "thumb": "assets/instagram/ig_027.jpg",
+      "title": "Photo by ARYAN KHAN on October 02, 2024.",
+      "is_reel": false,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-028",
+      "url": "https://www.instagram.com/finaltouchpost/p/C-F4AtXhml-/",
+      "thumb": "assets/instagram/ig_028.jpg",
+      "title": "Photo by ARYAN KHAN on July 31, 2024.",
+      "is_reel": false,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-029",
+      "url": "https://www.instagram.com/finaltouchpost/reel/C-F30LmB8ZE/",
+      "thumb": "assets/instagram/ig_029.jpg",
+      "title": "Video by ARYAN KHAN on July 31, 2024.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-030",
+      "url": "https://www.instagram.com/finaltouchpost/p/C-F3PB6NmXV/",
+      "thumb": "assets/instagram/ig_030.jpg",
+      "title": "Photo by ARYAN KHAN on July 31, 2024.",
+      "is_reel": false,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-031",
+      "url": "https://www.instagram.com/finaltouchpost/p/C-FtVyAJFOA/",
+      "thumb": "assets/instagram/ig_031.jpg",
+      "title": "Photo by ARYAN KHAN on July 31, 2024.",
+      "is_reel": false,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-032",
+      "url": "https://www.instagram.com/finaltouchpost/reel/C-FtNIVBq4m/",
+      "thumb": "assets/instagram/ig_032.jpg",
+      "title": "Video by ARYAN KHAN on July 31, 2024.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-033",
+      "url": "https://www.instagram.com/finaltouchpost/p/C-FtE88p37-/",
+      "thumb": "assets/instagram/ig_033.jpg",
+      "title": "Photo by ARYAN KHAN on July 31, 2024.",
+      "is_reel": false,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-034",
+      "url": "https://www.instagram.com/finaltouchpost/p/C-FPZA7A88N/",
+      "thumb": "assets/instagram/ig_034.jpg",
+      "title": "Photo by ARYAN KHAN on July 31, 2024.",
+      "is_reel": false,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-035",
+      "url": "https://www.instagram.com/finaltouchpost/reel/C-FPMvuhHjV/",
+      "thumb": "assets/instagram/ig_035.jpg",
+      "title": "Video by ARYAN KHAN on July 31, 2024.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-036",
+      "url": "https://www.instagram.com/finaltouchpost/p/C-FO2yppfZN/",
+      "thumb": "assets/instagram/ig_036.jpg",
+      "title": "Photo by ARYAN KHAN on July 31, 2024.",
+      "is_reel": false,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-037",
+      "url": "https://www.instagram.com/finaltouchpost/p/C8ZfucRpvsJ/",
+      "thumb": "assets/instagram/ig_037.jpg",
+      "title": "Photo by ARYAN KHAN on June 19, 2024.",
+      "is_reel": false,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-038",
+      "url": "https://www.instagram.com/finaltouchpost/reel/C8ZfeCpBNvX/",
+      "thumb": "assets/instagram/ig_038.jpg",
+      "title": "Video by ARYAN KHAN on June 19, 2024.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-039",
+      "url": "https://www.instagram.com/finaltouchpost/p/C8ZWlKbpM_d/",
+      "thumb": "assets/instagram/ig_039.jpg",
+      "title": "Photo by ARYAN KHAN on June 19, 2024.",
+      "is_reel": false,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-040",
+      "url": "https://www.instagram.com/finaltouchpost/p/C8Y15-vN0Lj/",
+      "thumb": "assets/instagram/ig_040.jpg",
+      "title": "Photo by ARYAN KHAN on June 19, 2024.",
+      "is_reel": false,
+      "aspect": "4 / 5"
+    },
+    {
+      "id": "ig-041",
+      "url": "https://www.instagram.com/finaltouchpost/reel/C8Y1wCyBx8j/",
+      "thumb": "assets/instagram/ig_041.jpg",
+      "title": "Video by ARYAN KHAN on June 19, 2024.",
+      "is_reel": true,
+      "aspect": "4 / 5"
+    },
+    {
+      "id": "ig-042",
+      "url": "https://www.instagram.com/finaltouchpost/p/C8Y1dbkNm8P/",
+      "thumb": "assets/instagram/ig_042.jpg",
+      "title": "Photo by ARYAN KHAN on June 18, 2024.",
+      "is_reel": false,
+      "aspect": "4 / 5"
+    },
+    {
+      "id": "ig-043",
+      "url": "https://www.instagram.com/finaltouchpost/p/C61OriZJb1V/",
+      "thumb": "assets/instagram/ig_043.jpg",
+      "title": "Photo by ARYAN KHAN on May 11, 2024.",
+      "is_reel": false,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-044",
+      "url": "https://www.instagram.com/finaltouchpost/reel/C61OfbLB_Ad/",
+      "thumb": "assets/instagram/ig_044.jpg",
+      "title": "Video by ARYAN KHAN on May 11, 2024.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-045",
+      "url": "https://www.instagram.com/finaltouchpost/p/C61OUlZJHgD/",
+      "thumb": "assets/instagram/ig_045.jpg",
+      "title": "Photo by ARYAN KHAN on May 11, 2024.",
+      "is_reel": false,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-046",
+      "url": "https://www.instagram.com/finaltouchpost/p/C61G-8jJZmJ/",
+      "thumb": "assets/instagram/ig_046.jpg",
+      "title": "Photo by ARYAN KHAN on May 11, 2024.",
+      "is_reel": false,
+      "aspect": "4 / 5"
+    },
+    {
+      "id": "ig-047",
+      "url": "https://www.instagram.com/finaltouchpost/reel/C61GTaxhc6m/",
+      "thumb": "assets/instagram/ig_047.jpg",
+      "title": "Video by ARYAN KHAN on May 11, 2024.",
+      "is_reel": true,
+      "aspect": "4 / 5"
+    },
+    {
+      "id": "ig-048",
+      "url": "https://www.instagram.com/finaltouchpost/p/C61GL4sJ0il/",
+      "thumb": "assets/instagram/ig_048.jpg",
+      "title": "Photo by ARYAN KHAN on May 11, 2024.",
+      "is_reel": false,
+      "aspect": "4 / 5"
+    },
+    {
+      "id": "ig-049",
+      "url": "https://www.instagram.com/finaltouchpost/p/C61E_g3JI5p/",
+      "thumb": "assets/instagram/ig_049.jpg",
+      "title": "Photo by ARYAN KHAN on May 11, 2024.",
+      "is_reel": false,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-050",
+      "url": "https://www.instagram.com/finaltouchpost/reel/C61EsO2h311/",
+      "thumb": "assets/instagram/ig_050.jpg",
+      "title": "Video by ARYAN KHAN on May 11, 2024.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-051",
+      "url": "https://www.instagram.com/finaltouchpost/p/C61DtrPJKYw/",
+      "thumb": "assets/instagram/ig_051.jpg",
+      "title": "Photo by ARYAN KHAN on May 11, 2024.",
+      "is_reel": false,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-052",
+      "url": "https://www.instagram.com/finaltouchpost/reel/C6RMC2ChdEe/",
+      "thumb": "assets/instagram/ig_052.jpg",
+      "title": "Video by ARYAN KHAN on April 27, 2024.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-053",
+      "url": "https://www.instagram.com/finaltouchpost/reel/C6MS4szBB1a/",
+      "thumb": "assets/instagram/ig_053.jpg",
+      "title": "Video by ARYAN KHAN on April 25, 2024.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-054",
+      "url": "https://www.instagram.com/finaltouchpost/reel/C58jXc3hU5m/",
+      "thumb": "assets/instagram/ig_054.jpg",
+      "title": "Video by ARYAN KHAN on April 19, 2024.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-055",
+      "url": "https://www.instagram.com/finaltouchpost/reel/C4LImnPhETd/",
+      "thumb": "assets/instagram/ig_055.jpg",
+      "title": "Video by ARYAN KHAN on March 06, 2024.",
+      "is_reel": true,
+      "aspect": "4 / 5"
+    },
+    {
+      "id": "ig-056",
+      "url": "https://www.instagram.com/finaltouchpost/reel/C4LH28vhkfB/",
+      "thumb": "assets/instagram/ig_056.jpg",
+      "title": "Video by ARYAN KHAN on March 06, 2024.",
+      "is_reel": true,
+      "aspect": "4 / 5"
+    },
+    {
+      "id": "ig-057",
+      "url": "https://www.instagram.com/finaltouchpost/reel/C4LHYFUBIW0/",
+      "thumb": "assets/instagram/ig_057.jpg",
+      "title": "Video by ARYAN KHAN on March 06, 2024.",
+      "is_reel": true,
+      "aspect": "4 / 5"
+    },
+    {
+      "id": "ig-058",
+      "url": "https://www.instagram.com/finaltouchpost/reel/C3-LhjAh-FB/",
+      "thumb": "assets/instagram/ig_058.jpg",
+      "title": "Video by ARYAN KHAN on March 01, 2024.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-059",
+      "url": "https://www.instagram.com/finaltouchpost/reel/C3-LQwZh26K/",
+      "thumb": "assets/instagram/ig_059.jpg",
+      "title": "Video by ARYAN KHAN on March 01, 2024.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-060",
+      "url": "https://www.instagram.com/finaltouchpost/reel/C2ZVCp3hWaK/",
+      "thumb": "assets/instagram/ig_060.jpg",
+      "title": "Video by ARYAN KHAN on January 22, 2024.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-061",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CxzefXkhwHo/",
+      "thumb": "assets/instagram/ig_061.jpg",
+      "title": "Video by ARYAN KHAN on September 29, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-062",
+      "url": "https://www.instagram.com/finaltouchpost/reel/Cxa0eM8hkFV/",
+      "thumb": "assets/instagram/ig_062.jpg",
+      "title": "Video by ARYAN KHAN on September 20, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-063",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CxUybilBKwJ/",
+      "thumb": "assets/instagram/ig_063.jpg",
+      "title": "Video by ARYAN KHAN on September 18, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-064",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CxUyONkBhPB/",
+      "thumb": "assets/instagram/ig_064.jpg",
+      "title": "Video by ARYAN KHAN on September 18, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-065",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CxUx_7aBtD4/",
+      "thumb": "assets/instagram/ig_065.jpg",
+      "title": "Video by ARYAN KHAN on September 18, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-066",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CwSiJnbhXoU/",
+      "thumb": "assets/instagram/ig_066.jpg",
+      "title": "Video by ARYAN KHAN on August 23, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-067",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CwShYcqhkgm/",
+      "thumb": "assets/instagram/ig_067.jpg",
+      "title": "Video by ARYAN KHAN on August 23, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-068",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CwSgl2uhFf7/",
+      "thumb": "assets/instagram/ig_068.jpg",
+      "title": "Video by ARYAN KHAN on August 23, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-069",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CwSfOUIh0Ul/",
+      "thumb": "assets/instagram/ig_069.jpg",
+      "title": "Video by ARYAN KHAN on August 23, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-070",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CwSe7X8h0QW/",
+      "thumb": "assets/instagram/ig_070.jpg",
+      "title": "Video by ARYAN KHAN on August 23, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-071",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CwSbvwThpBr/",
+      "thumb": "assets/instagram/ig_071.jpg",
+      "title": "Video by ARYAN KHAN on August 23, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-072",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CwSbgTTBOSk/",
+      "thumb": "assets/instagram/ig_072.jpg",
+      "title": "Video by ARYAN KHAN on August 23, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-073",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CwSatgyBU4s/",
+      "thumb": "assets/instagram/ig_073.jpg",
+      "title": "Video by ARYAN KHAN on August 23, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-074",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CwSYpjIBtps/",
+      "thumb": "assets/instagram/ig_074.jpg",
+      "title": "Video by ARYAN KHAN on August 23, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-075",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CwSYBGWhsQp/",
+      "thumb": "assets/instagram/ig_075.jpg",
+      "title": "Video by ARYAN KHAN on August 23, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-076",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CwSXwPxh0-Y/",
+      "thumb": "assets/instagram/ig_076.jpg",
+      "title": "Video by ARYAN KHAN on August 23, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-077",
+      "url": "https://www.instagram.com/finaltouchpost/reel/Cs_aEM7AP6Q/",
+      "thumb": "assets/instagram/ig_077.jpg",
+      "title": "Video by ARYAN KHAN on June 02, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-078",
+      "url": "https://www.instagram.com/finaltouchpost/reel/Cs_Z863ATQA/",
+      "thumb": "assets/instagram/ig_078.jpg",
+      "title": "Video by ARYAN KHAN on June 02, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-079",
+      "url": "https://www.instagram.com/finaltouchpost/reel/Cs_Z5sUgYA7/",
+      "thumb": "assets/instagram/ig_079.jpg",
+      "title": "Video by ARYAN KHAN on June 02, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-080",
+      "url": "https://www.instagram.com/finaltouchpost/reel/Cs_ZzmUgWtv/",
+      "thumb": "assets/instagram/ig_080.jpg",
+      "title": "Video by ARYAN KHAN on June 02, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-081",
+      "url": "https://www.instagram.com/finaltouchpost/reel/Cs_ZqRTAUN4/",
+      "thumb": "assets/instagram/ig_081.jpg",
+      "title": "Video by ARYAN KHAN on June 02, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-082",
+      "url": "https://www.instagram.com/finaltouchpost/reel/Cs_ZXQQgtt_/",
+      "thumb": "assets/instagram/ig_082.jpg",
+      "title": "Video by ARYAN KHAN on June 02, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-083",
+      "url": "https://www.instagram.com/finaltouchpost/reel/Cs_WJluAa2Z/",
+      "thumb": "assets/instagram/ig_083.jpg",
+      "title": "Video by ARYAN KHAN on June 02, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-084",
+      "url": "https://www.instagram.com/finaltouchpost/reel/Cs_SVK1AFSz/",
+      "thumb": "assets/instagram/ig_084.jpg",
+      "title": "Video by ARYAN KHAN on June 02, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-085",
+      "url": "https://www.instagram.com/finaltouchpost/reel/Cs_NEs3AAWc/",
+      "thumb": "assets/instagram/ig_085.jpg",
+      "title": "Video by ARYAN KHAN on June 02, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-086",
+      "url": "https://www.instagram.com/finaltouchpost/reel/Cs_LsGmAnZI/",
+      "thumb": "assets/instagram/ig_086.jpg",
+      "title": "Video by ARYAN KHAN on June 02, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-087",
+      "url": "https://www.instagram.com/finaltouchpost/reel/Cs_KM_rgLv4/",
+      "thumb": "assets/instagram/ig_087.jpg",
+      "title": "Video by ARYAN KHAN on June 02, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-088",
+      "url": "https://www.instagram.com/finaltouchpost/reel/Cs_JDO_gYnJ/",
+      "thumb": "assets/instagram/ig_088.jpg",
+      "title": "Video by ARYAN KHAN on June 02, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-089",
+      "url": "https://www.instagram.com/finaltouchpost/reel/Cs_IhVvgPMh/",
+      "thumb": "assets/instagram/ig_089.jpg",
+      "title": "Video by ARYAN KHAN on June 02, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-090",
+      "url": "https://www.instagram.com/finaltouchpost/reel/Cs_HzvdAr8w/",
+      "thumb": "assets/instagram/ig_090.jpg",
+      "title": "Video by ARYAN KHAN on June 02, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-091",
+      "url": "https://www.instagram.com/finaltouchpost/reel/Cs_FOnyA0hw/",
+      "thumb": "assets/instagram/ig_091.jpg",
+      "title": "Video by ARYAN KHAN on June 02, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-092",
+      "url": "https://www.instagram.com/finaltouchpost/reel/Crdo9wMAMJ8/",
+      "thumb": "assets/instagram/ig_092.jpg",
+      "title": "Video by ARYAN KHAN on April 25, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-093",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CpR2kaiAk0Y/",
+      "thumb": "assets/instagram/ig_093.jpg",
+      "title": "Video by ARYAN KHAN on March 02, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-094",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CoSUeyGg7CG/",
+      "thumb": "assets/instagram/ig_094.jpg",
+      "title": "Video by ARYAN KHAN on February 05, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-095",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CoNnWxjD6ye/",
+      "thumb": "assets/instagram/ig_095.jpg",
+      "title": "Video by ARYAN KHAN on February 03, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-096",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CoKtZXpDkQh/",
+      "thumb": "assets/instagram/ig_096.jpg",
+      "title": "Video by ARYAN KHAN on February 02, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-097",
+      "url": "https://www.instagram.com/finaltouchpost/reel/Cn6-jSAAYwU/",
+      "thumb": "assets/instagram/ig_097.jpg",
+      "title": "Video by ARYAN KHAN on January 27, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-098",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CnkE8BYoZOg/",
+      "thumb": "assets/instagram/ig_098.jpg",
+      "title": "Video by ARYAN KHAN on January 18, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-099",
+      "url": "https://www.instagram.com/finaltouchpost/reel/Cnd-0OJBuur/",
+      "thumb": "assets/instagram/ig_099.jpg",
+      "title": "Video by ARYAN KHAN on January 16, 2023.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-100",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CmRBffAAv4m/",
+      "thumb": "assets/instagram/ig_100.jpg",
+      "title": "Video by ARYAN KHAN on December 17, 2022.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-101",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CmRBDQ9ANuR/",
+      "thumb": "assets/instagram/ig_101.jpg",
+      "title": "Video by ARYAN KHAN on December 17, 2022.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-102",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CmRAl1xjiGu/",
+      "thumb": "assets/instagram/ig_102.jpg",
+      "title": "Video by ARYAN KHAN on December 17, 2022.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-103",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CmQvD_jj637/",
+      "thumb": "assets/instagram/ig_103.jpg",
+      "title": "Video by ARYAN KHAN on December 17, 2022.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-104",
+      "url": "https://www.instagram.com/finaltouchpost/reel/Cl72YN3DgK0/",
+      "thumb": "assets/instagram/ig_104.jpg",
+      "title": "Video by ARYAN KHAN on December 08, 2022.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-105",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CltRBv9jvxV/",
+      "thumb": "assets/instagram/ig_105.jpg",
+      "title": "Video by ARYAN KHAN on December 03, 2022.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-106",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CkxMCukj2qe/",
+      "thumb": "assets/instagram/ig_106.jpg",
+      "title": "Video by ARYAN KHAN on November 09, 2022.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-107",
+      "url": "https://www.instagram.com/finaltouchpost/p/Ckqhqx5yHdl/",
+      "thumb": "assets/instagram/ig_107.jpg",
+      "title": "Photo by ARYAN KHAN on November 07, 2022.",
+      "is_reel": false,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-108",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CkojvRrjwEc/",
+      "thumb": "assets/instagram/ig_108.jpg",
+      "title": "Video by ARYAN KHAN on November 06, 2022.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-109",
+      "url": "https://www.instagram.com/finaltouchpost/reel/Ckk9veBAQ2R/",
+      "thumb": "assets/instagram/ig_109.jpg",
+      "title": "Video by ARYAN KHAN on November 05, 2022.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-110",
+      "url": "https://www.instagram.com/finaltouchpost/reel/Ckd1dsLgWy7/",
+      "thumb": "assets/instagram/ig_110.jpg",
+      "title": "Video by ARYAN KHAN on November 02, 2022.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-111",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CkdzyCJA6kF/",
+      "thumb": "assets/instagram/ig_111.jpg",
+      "title": "Video by ARYAN KHAN on November 02, 2022.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-112",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CkBF9A8ADax/",
+      "thumb": "assets/instagram/ig_112.jpg",
+      "title": "Video by ARYAN KHAN on October 22, 2022.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-113",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CkA8Xx6AC_k/",
+      "thumb": "assets/instagram/ig_113.jpg",
+      "title": "Video by ARYAN KHAN on October 22, 2022.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-114",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CkA76WfAfx8/",
+      "thumb": "assets/instagram/ig_114.jpg",
+      "title": "Video by ARYAN KHAN on October 22, 2022.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-115",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CkA5wg8gk3A/",
+      "thumb": "assets/instagram/ig_115.jpg",
+      "title": "Video by ARYAN KHAN on October 22, 2022.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-116",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CkA0xjuAYfN/",
+      "thumb": "assets/instagram/ig_116.jpg",
+      "title": "Video by ARYAN KHAN on October 22, 2022.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-117",
+      "url": "https://www.instagram.com/finaltouchpost/reel/CkAO0pZJa0U/",
+      "thumb": "assets/instagram/ig_117.jpg",
+      "title": "Video by ARYAN KHAN on October 21, 2022.",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    },
+    {
+      "id": "ig-118",
+      "url": "https://www.instagram.com/finaltouchpost/reel/C09cVDAxv-0/",
+      "thumb": "assets/instagram/ig_118.jpg",
+      "title": "Video by SGP | ADVERTISING FILMS and ARYAN KHAN on December 17, 2023 (#behindthescenes | Springfit |SGP| #SleepLuxuriously by @kareenakapoorkhan)",
+      "is_reel": true,
+      "aspect": "1 / 1"
+    }
+  ],
+  "revision": 34,
+  "display_limits": {
+    "ba_home_limit": 6,
+    "ai_home_limit": 6
+  }
+}

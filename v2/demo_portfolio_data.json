@@ -1,0 +1,121 @@
+{
+  "profile": {
+    "name": "Aryan Khan",
+    "role": "Senior DI Colorist",
+    "tagline": "Shaping Stories Through Colour. [DEMO / SAMPLE PREVIEW]",
+    "current_company": "Ultra Media & Entertainment",
+    "company_url": "https://www.ultraindia.com/",
+    "current_tenure": "2024 \u2013 Present",
+    "total_experience": "6+ Years in DI & Post-Production",
+    "imdb_url": "https://www.imdb.com/name/nm14584826/",
+    "instagram_url": "https://www.instagram.com/finaltouchpost/",
+    "linkedin_url": "",
+    "bio": "[DEMO / SAMPLE BIO] Senior DI Colorist specializing in theatrical feature films, OTT series, and commercials.",
+    "photo": "demo_assets/demo_portrait.png",
+    "resume_pdf": "demo_assets/DEMO_Sample_CV.pdf",
+    "skills": [
+      "DaVinci Resolve Studio",
+      "ACEScct Pipeline",
+      "DaVinci Wide Gamut",
+      "Print Film Emulation"
+    ]
+  },
+  "contact": {
+    "email": "demo-placeholder@example.com",
+    "phone": "+91 00000 00000 (DEMO)",
+    "location": "Mumbai, India",
+    "visibility": "PUBLISHED"
+  },
+  "reels": {
+    "main_showreel": {
+      "title": "DEMO / SAMPLE Master Showreel",
+      "url": "demo_assets/demo_sample_reel.mp4",
+      "visibility": "PUBLISHED"
+    },
+    "feature_reel": {
+      "title": "DEMO / SAMPLE Feature Reel",
+      "url": "demo_assets/demo_wipe.mp4",
+      "visibility": "PUBLISHED"
+    },
+    "ott_reel": {
+      "title": "DEMO / SAMPLE OTT Reel",
+      "url": "demo_assets/demo_sample_reel.mp4",
+      "visibility": "PUBLISHED"
+    },
+    "commercial_reel": {
+      "title": "DEMO / SAMPLE Commercial Reel",
+      "url": "demo_assets/demo_wipe.mp4",
+      "visibility": "PUBLISHED"
+    }
+  },
+  "before_after": [
+    {
+      "id": "demo-film-sample",
+      "category": "films",
+      "categoryLabel": "DEMO / SAMPLE \u2022 FEATURE",
+      "title": "[DEMO / SAMPLE] Noir Exterior Grade",
+      "desc": "Replaceable sample Log-to-Final comparison.",
+      "camera": "DEMO Camera \u2022 Log",
+      "pipeline": "DEMO ACEScct",
+      "featured": true,
+      "visibility": "PUBLISHED",
+      "beforeImg": "demo_assets/film_before.png",
+      "afterImg": "demo_assets/film_after.png",
+      "videoUrl": "demo_assets/demo_wipe.mp4"
+    },
+    {
+      "id": "demo-tvc-sample",
+      "category": "tvc",
+      "categoryLabel": "DEMO / SAMPLE \u2022 TVC",
+      "title": "[DEMO / SAMPLE] Automotive Dusk Commercial",
+      "desc": "Replaceable sample commercial grade.",
+      "camera": "DEMO Camera \u2022 Log",
+      "pipeline": "DEMO DWG",
+      "featured": true,
+      "visibility": "PUBLISHED",
+      "beforeImg": "demo_assets/tvc_before.png",
+      "afterImg": "demo_assets/tvc_after.png"
+    }
+  ],
+  "advanced_nodes": [
+    {
+      "id": "demo-node-1",
+      "title": "[DEMO / SAMPLE] Skin Tone Qualifier & Power Window",
+      "technique": "DEMO \u2022 Power Window & 3D Qualifier",
+      "desc": "Replaceable sample node tree case study.",
+      "visibility": "PUBLISHED"
+    }
+  ],
+  "imdb_credits": [
+    {
+      "id": "demo-credit-1",
+      "title": "[DEMO / SAMPLE] Feature Project",
+      "year": "2026",
+      "type": "Feature Film (DEMO)",
+      "role": "Senior DI Colorist (Sample)",
+      "visible": true,
+      "visibility": "PUBLISHED"
+    }
+  ],
+  "ai_shots": [
+    {
+      "id": "demo-ai-1",
+      "film": "[DEMO / SAMPLE] AI Sky & Neural Cleanup",
+      "shots": "Secondary AI / VFX Sample",
+      "youtube_url": "https://www.youtube.com/",
+      "visibility": "PUBLISHED"
+    }
+  ],
+  "section_visibility": {
+    "showreel": true,
+    "selected_work": true,
+    "before_after": true,
+    "filmography": true,
+    "case_studies": true,
+    "bio": true,
+    "ai_vfx": true,
+    "cv": true,
+    "contact": true,
+    "upcoming": true
+  }
+}
