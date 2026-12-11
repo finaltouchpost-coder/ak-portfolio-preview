@@ -144,9 +144,9 @@ function prewarmDriveImages() {
     need.push(fid);
   };
   document.querySelectorAll('img[data-ak-drive-fid]').forEach((img) => addFid(img.dataset.akDriveFid));
-  document.querySelectorAll('.slider-stage-card[data-card-id], .ak-lb-collage-card[data-item-id]').forEach((card) => {
-    const cid = card.getAttribute('data-card-id') || card.getAttribute('data-item-id');
-    const p = (APP_DATA.before_after || []).find((x) => x && x.id === cid) || (APP_DATA.project_lookbooks || []).find((x) => x && x.id === cid);
+  document.querySelectorAll('.slider-stage-card[data-card-id]').forEach((card) => {
+    const cid = card.getAttribute('data-card-id');
+    const p = (APP_DATA.before_after || []).find((x) => x && x.id === cid);
     if (p) {
       addFid(p.beforeImg);
       addFid(p.afterImg);
@@ -259,7 +259,6 @@ const FALLBACK_DATA = {
     ]
   },
   before_after: [],
-  project_lookbooks: [],
   reels: {},
   advanced_nodes: [],
   ai_work: [],
@@ -271,7 +270,6 @@ const FALLBACK_DATA = {
 let APP_DATA = FALLBACK_DATA;
 let activeProjectId = '';
 let activeFilter = 'all';
-let activeLookbookFilter = 'all';
 window.__AK_ACTIVE_STACK_SHOT = window.__AK_ACTIVE_STACK_SHOT || {};
 let nodeStates = { 'node-1': true, 'node-2': true, 'node-3': true, 'node-4': true, 'node-5': true };
 let maskVisible = false;
@@ -1364,12 +1362,8 @@ function getItemShots(p) {
 }
 
 function findLookbookOrBaItem(projId, sourceKey) {
-  const keys = sourceKey ? [sourceKey, sourceKey === 'project_lookbooks' ? 'before_after' : 'project_lookbooks'] : ['before_after', 'project_lookbooks'];
-  for (const k of keys) {
-    const found = (APP_DATA[k] || []).find((x) => x && String(x.id) === String(projId));
-    if (found) return { item: found, sourceKey: k };
-  }
-  return { item: null, sourceKey: sourceKey || 'before_after' };
+  const found = (APP_DATA.before_after || []).find((x) => x && String(x.id) === String(projId));
+  return { item: found || null, sourceKey: sourceKey || 'before_after' };
 }
 
 function bindSliderElement(sl, wr, dv, rawB, grdB) {
@@ -1416,7 +1410,7 @@ function buildSliderCardHtml(p, idx, prefix, sourceKey = 'before_after') {
   const sIdx = ((rawStored % shots.length) + shots.length) % shots.length;
   window.__AK_ACTIVE_STACK_SHOT[cardStateKey] = sIdx;
   const sh = shots[sIdx];
-  const isStacked = shots.length > 1 || (sourceKey === 'project_lookbooks' && p.layoutStyle !== 'option2_collage');
+  const isStacked = shots.length > 1;
 
   const hasImgs = Boolean(sh.beforeImg || sh.afterImg || sh.rec709Img || sh.baseImg);
   const hasVid = Boolean(sh.videoUrl);
@@ -1809,91 +1803,6 @@ function renderMultiBeforeAfter() {
   }
 }
 
-function buildLookbookCollageCardHtml(lb) {
-  const shots = getItemShots(lb);
-  const s0 = shots[0] || {};
-  const s1 = shots[1] || s0;
-  const s2 = shots[2] || s1;
-  const p0 = resolveMediaUrl(s0.afterImg || s0.beforeImg);
-  const p1 = resolveMediaUrl(s1.afterImg || s1.beforeImg);
-  const p2 = resolveMediaUrl(s2.afterImg || s2.beforeImg);
-  const extraCount = Math.max(0, shots.length - 3);
-  const dots = shots.map((_, i) => `<span class="ak-stack-top-dot ${i === 0 ? 'active' : ''}"></span>`).join('');
-  return `
-    <div class="ak-lb-collage-card" data-item-id="${escapeHtml(lb.id)}" data-item-src="project_lookbooks">
-      <div class="ak-lb-collage-media" data-open-lookbook="${escapeHtml(lb.id)}" data-open-src="project_lookbooks" title="Click to open all ${shots.length} stills with interactive RAW ↔ Graded sliders">
-        <span class="ak-lb-collage-pill">OPTION 2 • ${shots.length} STILLS</span>
-        <div class="ak-lb-collage-main">
-          ${p0 ? `<img src="${escapeHtml(p0)}" data-ak-drive-fid="${escapeHtml(extractDriveFileId(s0.afterImg || s0.beforeImg))}" alt="${escapeHtml(lb.title)}" loading="lazy" />` : ''}
-        </div>
-        <div class="ak-lb-collage-side">
-          <div class="ak-lb-collage-sub">
-            ${p1 ? `<img src="${escapeHtml(p1)}" data-ak-drive-fid="${escapeHtml(extractDriveFileId(s1.afterImg || s1.beforeImg))}" alt="Shot 2" loading="lazy" />` : ''}
-          </div>
-          <div class="ak-lb-collage-sub">
-            ${p2 ? `<img src="${escapeHtml(p2)}" data-ak-drive-fid="${escapeHtml(extractDriveFileId(s2.afterImg || s2.beforeImg))}" alt="Shot 3" loading="lazy" />` : ''}
-            ${extraCount > 0 ? `<div class="ak-lb-more-tile">+${extraCount} more</div>` : ''}
-          </div>
-        </div>
-      </div>
-      <div class="ak-lb-collage-body">
-        <div class="ak-lb-collage-meta">
-          <span class="proj-cat-pill" style="display:inline-block;margin:0;">${escapeHtml(lb.categoryLabel || 'PROJECT LOOKBOOK')}</span>
-          <span style="display:inline-flex;align-items:center;gap:5px;font-size:0.7rem;color:#fde68a;font-weight:700;">
-            <span class="ak-stack-top-dots">${dots}</span> ${shots.length} Stills
-          </span>
-        </div>
-        <h3>${escapeHtml(lb.title)}</h3>
-        <p>${escapeHtml(lb.desc || '')}</p>
-        <div style="margin-top:4px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
-          <button type="button" class="ak-open-lookbook-btn" data-open-lookbook="${escapeHtml(lb.id)}" data-open-src="project_lookbooks">⤢ Open All ${shots.length} Stills ↗</button>
-          <span style="font-size:0.68rem;color:#9ca3af;">Click to launch full RAW ↔ Graded sliders</span>
-        </div>
-      </div>
-    </div>`;
-}
-
-function renderProjectLookbooksInto(containerEl, list, prefix) {
-  if (!containerEl) return;
-  if (!list.length) {
-    containerEl.innerHTML = IS_EDIT_MODE
-      ? '<div style="grid-column:1/-1; text-align:center; padding:28px; border:1px dashed rgba(212,163,89,0.4); border-radius:12px; color:var(--text-secondary);">No Project Lookbooks yet. Click <strong>+ Add Option 3 Lookbook</strong> or <strong>+ Add Option 2 Collage</strong> above to create one.</div>'
-      : '';
-    return;
-  }
-  const sliderItems = [];
-  containerEl.innerHTML = list.map((lb) => {
-    if (lb.layoutStyle === 'option2_collage') {
-      return buildLookbookCollageCardHtml(lb);
-    }
-    const sIdx = sliderItems.length;
-    sliderItems.push(lb);
-    return buildSliderCardHtml(lb, sIdx, prefix, 'project_lookbooks');
-  }).join('');
-  bindMultiSliders(sliderItems, prefix);
-}
-
-function renderProjectLookbooks() {
-  const allLb = (APP_DATA.project_lookbooks || []).filter(isPublicItem);
-  const homeGrid = document.getElementById('lookbookGrid');
-  const fullGrid = document.getElementById('fullLookbookGrid');
-  if (homeGrid) {
-    const dl = APP_DATA.display_limits || {};
-    const lim = dl.lookbooks_home_limit !== undefined ? Number(dl.lookbooks_home_limit) : 4;
-    const adminShowAll = IS_EDIT_MODE && !window.__AK_PREVIEW_MAIN_ONLY__;
-    const pool = adminShowAll ? allLb : allLb.filter((x) => x.mainPage !== false);
-    const list = (!adminShowAll && lim > 0) ? pool.slice(0, lim) : pool;
-    renderProjectLookbooksInto(homeGrid, list, 'lbHome');
-  }
-  if (fullGrid) {
-    const arc = allLb.filter((x) => x.archivePage !== false);
-    const filtered = activeLookbookFilter === 'all'
-      ? arc
-      : arc.filter((x) => (x.layoutStyle || 'option3_stack') === activeLookbookFilter);
-    renderProjectLookbooksInto(fullGrid, filtered, 'lbFull');
-  }
-}
-
 function renderShowreelSection() {
   const wrap = document.getElementById('showreelPlayerWrap');
   const box = document.getElementById('showreelPlayer');
@@ -1975,7 +1884,6 @@ function renderContactAndCv() {
 function applyPublicSectionVisibility() {
   const sv = APP_DATA.section_visibility || {};
   const hasBa = (APP_DATA.before_after || []).length > 0;
-  const hasLb = (APP_DATA.project_lookbooks || []).filter(isPublicItem).length > 0;
   const hasAi = (APP_DATA.ai_shots || []).length > 0;
   const baSec = document.getElementById('before-after');
   if (baSec) {
@@ -1983,14 +1891,6 @@ function applyPublicSectionVisibility() {
       baSec.style.display = 'none';
     }
   }
-  const lbSec = document.getElementById('project-lookbooks');
-  const showLbPublic = sv.project_lookbooks !== false && (hasLb || IS_EDIT_MODE || IS_DEMO_MODE);
-  if (lbSec) {
-    lbSec.style.display = showLbPublic ? '' : 'none';
-  }
-  document.querySelectorAll('.nav-links a[href="lookbooks.html"], .nav-links a[href="#project-lookbooks"]').forEach((a) => {
-    a.style.display = showLbPublic ? '' : 'none';
-  });
   const aiSec = document.getElementById('ai-work');
   if (aiSec) {
     if (sv.ai_vfx === false || (!hasAi && !IS_EDIT_MODE && !IS_DEMO_MODE)) {
@@ -2092,7 +1992,7 @@ async function initApp() {
   } catch (_) {}
 
   function ensureStableIds() {
-    [['before_after','ba'],['project_lookbooks','lb'],['imdb_credits','imdb'],['upcoming','up'],['ai_shots','ai'],['brand_partners','br'],['instagram_posts','ig']].forEach(([k, pfx]) => {
+    [['before_after','ba'],['imdb_credits','imdb'],['upcoming','up'],['ai_shots','ai'],['brand_partners','br'],['instagram_posts','ig']].forEach(([k, pfx]) => {
       (APP_DATA[k] || []).forEach((item, idx) => {
         if (item && !item.id) item.id = `${pfx}-${idx}-${(item.title || item.name || item.film || '').toLowerCase().replace(/[^a-z0-9]+/g,'').slice(0,12) || 'item'}`;
       });
@@ -2107,7 +2007,6 @@ async function initApp() {
     renderInstagramFeed();
     renderProjects();
     renderMultiBeforeAfter();
-    renderProjectLookbooks();
     renderNodes();
     updateNodeVisual();
     renderAiWork();
@@ -2245,16 +2144,8 @@ document.addEventListener('click', (e) => {
   }
   const openLbBtn = e.target.closest && e.target.closest('[data-open-lookbook]');
   if (openLbBtn && !e.target.closest('.ak-card-ctrls')) {
-    openLookbookCinemaModal(openLbBtn.dataset.openLookbook, openLbBtn.dataset.openSrc || 'project_lookbooks');
+    openLookbookCinemaModal(openLbBtn.dataset.openLookbook, openLbBtn.dataset.openSrc || 'before_after');
     return;
-  }
-  const lbFilterBtn = e.target.closest && e.target.closest('[data-lb-filter]');
-  if (lbFilterBtn) {
-    activeLookbookFilter = lbFilterBtn.dataset.lbFilter || 'all';
-    document.querySelectorAll('#lookbookFilterTabs .tab-btn').forEach((b) => b.classList.remove('active'));
-    lbFilterBtn.classList.add('active');
-    renderProjectLookbooks();
-    if (typeof window.__akDecoratePage === 'function') window.__akDecoratePage();
   }
 });
 

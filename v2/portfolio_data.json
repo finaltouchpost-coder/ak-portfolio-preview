@@ -327,7 +327,6 @@
       "videoUrl": ""
     }
   ],
-  "project_lookbooks": [],
   "ai_work": [
     {
       "title": "AI Concept Art & Look-Dev",
@@ -946,7 +945,7 @@
       "stage_bucket": "completed_imdb"
     }
   ],
-  "updated_at": "2026-12-11T02:05:54.284935+00:00",
+  "updated_at": "2026-12-11T05:52:45.727992+00:00",
   "reels": {},
   "contact": {
     "email": "Aryankhan1989@gmail.com",
@@ -964,8 +963,7 @@
     "bio": true,
     "ai_vfx": true,
     "cv": true,
-    "contact": true,
-    "project_lookbooks": true
+    "contact": true
   },
   "ba_settings": {
     "main_limit": 4,
@@ -2107,10 +2105,9 @@
       "visibility": "PUBLIC"
     }
   ],
-  "revision": 40,
+  "revision": 41,
   "display_limits": {
     "ba_home_limit": 6,
-    "ai_home_limit": 6,
-    "lookbooks_home_limit": 4
+    "ai_home_limit": 6
   }
 }
