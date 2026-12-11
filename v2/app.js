@@ -620,7 +620,8 @@ function getProjectDetailUrl(id, src) {
 }
 
 function renderUpcomingCardHtml(u, isImdb) {
-  const badgeTxt = isImdb ? 'IMDb Listed' : (u.imdb_status || 'Independent Project');
+  const customStatus = u.imdb_status && u.imdb_status !== 'Independent Project' ? u.imdb_status : 'Pre-IMDb / In DI';
+  const badgeTxt = isImdb ? 'IMDb Listed' : customStatus;
   const detailUrl = safeUrl(getProjectDetailUrl(u.id || u.title, u.__fromImdbCredits ? 'imdb' : 'upcoming'), true);
   const release = u.expected_release || u.year || '';
   const typeTxt = [u.project_type || u.format, u.language, release].filter(Boolean).join(' • ');
@@ -730,7 +731,8 @@ function renderProjectDetailPage() {
 
   document.title = `${proj.title} — Aryan Khan | Senior DI Colorist`;
   const isImdbListed = Boolean(proj.imdb_url) && (proj.imdb_status === 'IMDb Listed' || src === 'imdb');
-  const listingBadge = isImdbListed ? 'IMDb Listed Project' : (proj.imdb_status || 'Independently Added Project');
+  const rawListing = (proj.imdb_status && proj.imdb_status !== 'Independent Project') ? proj.imdb_status : 'Pre-IMDb Project';
+  const listingBadge = isImdbListed ? 'IMDb Listed Project' : rawListing;
   const metaFields = [
     ['My Professional Role', proj.role || 'Senior DI Colorist'],
     ['Project Status', proj.status],
@@ -951,7 +953,7 @@ function renderImdbCredits() {
     `;
   };
 
-  // Partition 1: Under Post-Production / In DI (Pre-IMDb / Independent, -10% compact horizontal cards)
+  // Partition 1: Under Post-Production / In DI (Pre-IMDb, -10% compact horizontal cards)
   const showInPost = showUpcomingSection && inPostCards.length > 0;
   if (inPostGrid) {
     if (inPostWrap) inPostWrap.style.display = showInPost ? 'block' : 'none';
@@ -2057,6 +2059,12 @@ async function initApp() {
     menuBtn.addEventListener('click', () => {
       const open = nav.classList.toggle('open');
       menuBtn.setAttribute('aria-expanded', String(open));
+    });
+    nav.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      });
     });
   }
 
