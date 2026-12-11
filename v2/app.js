@@ -1445,9 +1445,9 @@ function buildSliderCardHtml(p, idx, prefix, sourceKey = 'before_after') {
     <div class="${showVid && showImgs ? 'ba-media-pair' : ''}">
       ${showImgs ? `
       <div class="ba-slider multi-slider" id="${escapeHtml(prefix)}Slider_${idx}" ${aspectStyle ? `style="${escapeHtml(aspectStyle)}"` : ''}>
-        <img id="${escapeHtml(prefix)}After_${idx}" src="${escapeHtml(afterSrc)}" data-ak-drive-fid="${escapeHtml(extractDriveFileId(sh.afterImg))}" alt="After" class="ba-img" draggable="false" style="${escapeHtml(buildAlignStyle(sh.afterAlign))}" />
+        <img id="${escapeHtml(prefix)}After_${idx}" src="${escapeHtml(afterSrc || beforeSrc || 'assets/ultra_logo.png')}" data-ak-drive-fid="${escapeHtml(extractDriveFileId(sh.afterImg || sh.beforeImg))}" alt="After" class="ba-img" draggable="false" style="${(!afterSrc && !beforeSrc) ? 'opacity:0.06;' : ''}${escapeHtml(buildAlignStyle(sh.afterAlign))}" />
         <div class="ba-before-wrap" id="${escapeHtml(prefix)}Wrap_${idx}">
-          <img id="${escapeHtml(prefix)}Before_${idx}" src="${escapeHtml(beforeSrc)}" data-ak-drive-fid="${escapeHtml(extractDriveFileId(sh.beforeImg))}" alt="Before" class="ba-img" draggable="false" style="${escapeHtml(buildAlignStyle(sh.beforeAlign))}" />
+          <img id="${escapeHtml(prefix)}Before_${idx}" src="${escapeHtml(beforeSrc || afterSrc || 'assets/ultra_logo.png')}" data-ak-drive-fid="${escapeHtml(extractDriveFileId(sh.beforeImg || sh.afterImg))}" alt="Before" class="ba-img" draggable="false" style="${(!beforeSrc && !afterSrc) ? 'opacity:0.06;' : ''}${escapeHtml(buildAlignStyle(sh.beforeAlign))}" />
         </div>
         <button type="button" class="ba-badge ba-badge-left" id="${escapeHtml(prefix)}RawBadge_${idx}" data-snap-prefix="${escapeHtml(prefix)}" data-snap-idx="${idx}" data-snap-pct="100">${escapeHtml(beforeLbl)}</button>
         <button type="button" class="ba-badge ba-badge-right" id="${escapeHtml(prefix)}Badge_${idx}" data-snap-prefix="${escapeHtml(prefix)}" data-snap-idx="${idx}" data-snap-pct="0">${escapeHtml(afterLbl)}</button>
