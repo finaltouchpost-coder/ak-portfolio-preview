@@ -32,6 +32,9 @@ function extractDriveFileId(src) {
   const s = String(src || '').trim();
   if (!s) return '';
   if (s.startsWith('drive://')) return s.slice(8).trim();
+  if (GAS_BRIDGE && (s.startsWith('assets/') || s.startsWith('demo_assets/')) && window.__AK_ASSET_TO_DRIVE__ && window.__AK_ASSET_TO_DRIVE__[s]) {
+    return String(window.__AK_ASSET_TO_DRIVE__[s]).trim();
+  }
   const m1 = s.match(/drive\.google\.com\/file\/d\/([a-zA-Z0-9_-]+)/i);
   if (m1) return m1[1];
   const m2 = s.match(/drive\.google\.com\/(?:open|uc|thumbnail)\?[^#]*\bid=([a-zA-Z0-9_-]+)/i);
@@ -41,6 +44,32 @@ function extractDriveFileId(src) {
 
 window.__AK_DRIVE_IMG_CACHE = window.__AK_DRIVE_IMG_CACHE || {};
 window.__AK_DRIVE_INFLIGHT = window.__AK_DRIVE_INFLIGHT || {};
+window.__AK_ASSET_TO_DRIVE__ = window.__AK_ASSET_TO_DRIVE__ || {};
+
+function registerDriveAssetMap(data) {
+  if (!data || typeof data !== 'object') return;
+  const mapObj = (o) => {
+    if (!o || typeof o !== 'object' || !o.drive_ids || typeof o.drive_ids !== 'object') return;
+    Object.keys(o.drive_ids).forEach((fld) => {
+      const k = o[fld] ? String(o[fld]).trim() : '';
+      const v = o.drive_ids[fld] ? String(o.drive_ids[fld]).trim() : '';
+      if (k && v) window.__AK_ASSET_TO_DRIVE__[k] = v;
+    });
+  };
+  ['before_after', 'ai_shots', 'upcoming', 'imdb_credits', 'brand_partners', 'instagram_posts', 'advanced_nodes'].forEach((arrKey) => {
+    (data[arrKey] || []).forEach((item) => {
+      mapObj(item);
+      if (item && Array.isArray(item.shots)) item.shots.forEach(mapObj);
+    });
+  });
+  if (data.reels && typeof data.reels === 'object') {
+    Object.keys(data.reels).forEach((k) => {
+      if (k === 'items' && Array.isArray(data.reels.items)) data.reels.items.forEach(mapObj);
+      else mapObj(data.reels[k]);
+    });
+  }
+  if (data.profile) mapObj(data.profile);
+}
 
 function resolveMediaUrl(src, isVideo = false) {
   const s = String(src || '').trim();
@@ -1426,8 +1455,9 @@ function buildSliderCardHtml(p, idx, prefix, sourceKey = 'before_after') {
   const beforeLbl = (!rawBefore || /^(original|edited)$/i.test(rawBefore)) ? 'RAW' : rawBefore;
   const rawAfter = String(sh.afterLabel || '').trim();
   const afterLbl = (!rawAfter || /^(original|edited)$/i.test(rawAfter)) ? 'GRADED' : rawAfter;
-  const isDirectVideo = sh.videoUrl && (sh.videoUrl.endsWith('.mp4') || sh.videoUrl.endsWith('.mov') || sh.videoUrl.startsWith('assets/') || sh.videoUrl.startsWith('demo_assets/'));
+  const isDirectVideo = vidSrc && !vidSrc.includes('drive.google.com/') && (vidSrc.endsWith('.mp4') || vidSrc.endsWith('.mov') || vidSrc.startsWith('assets/') || vidSrc.startsWith('demo_assets/') || vidSrc.startsWith('/drafts/'));
   const hasAnyMultiStage = shots.some((s) => s.rec709Img || s.baseImg);
+  const isFinalStageMode = afterLbl.toUpperCase() === 'FINAL';
 
   const stackTopDotsHtml = shots.map((_, i) => `<span class="ak-stack-top-dot ${i === sIdx ? 'active' : ''}"></span>`).join('');
   const stackDotsHtml = shots.map((st, i) => `<button type="button" class="ak-stack-dot ${i === sIdx ? 'active' : ''}" data-stack-go="${i}" data-stack-prefix="${escapeHtml(prefix)}" data-stack-card-idx="${idx}" data-stack-id="${escapeHtml(p.id)}" data-stack-src="${escapeHtml(sourceKey)}" aria-label="${escapeHtml(st.shotTitle)}" title="${escapeHtml(st.shotTitle)}"></button>`).join('');
@@ -1488,10 +1518,10 @@ function buildSliderCardHtml(p, idx, prefix, sourceKey = 'before_after') {
     ${showImgs ? `
     <div class="stage-selector-bar">
       <div class="stage-btns" id="${escapeHtml(prefix)}StageBtns_${idx}">
-        <button class="stage-btn" data-stage-prefix="${escapeHtml(prefix)}" data-stage-idx="${idx}" data-stage-id="${escapeHtml(p.id)}" data-stage-src="${escapeHtml(sourceKey)}" data-stage-shot="${sIdx}" data-stage-name="log">1. Log</button>
+        <button class="stage-btn" data-stage-prefix="${escapeHtml(prefix)}" data-stage-idx="${idx}" data-stage-id="${escapeHtml(p.id)}" data-stage-src="${escapeHtml(sourceKey)}" data-stage-shot="${sIdx}" data-stage-name="log">${isFinalStageMode ? '1. RAW' : '1. Log'}</button>
         <button class="stage-btn" data-stage-prefix="${escapeHtml(prefix)}" data-stage-idx="${idx}" data-stage-id="${escapeHtml(p.id)}" data-stage-src="${escapeHtml(sourceKey)}" data-stage-shot="${sIdx}" data-stage-name="rec709" style="${sh.rec709Img ? '' : 'display:none;'}">Rec.709</button>
         <button class="stage-btn" data-stage-prefix="${escapeHtml(prefix)}" data-stage-idx="${idx}" data-stage-id="${escapeHtml(p.id)}" data-stage-src="${escapeHtml(sourceKey)}" data-stage-shot="${sIdx}" data-stage-name="base" style="${sh.baseImg ? '' : 'display:none;'}">Base Grade</button>
-        <button class="stage-btn active" data-stage-prefix="${escapeHtml(prefix)}" data-stage-idx="${idx}" data-stage-id="${escapeHtml(p.id)}" data-stage-src="${escapeHtml(sourceKey)}" data-stage-shot="${sIdx}" data-stage-name="advanced">${(sh.rec709Img || sh.baseImg || hasAnyMultiStage) ? 'Advanced' : 'Graded'}</button>
+        <button class="stage-btn active" data-stage-prefix="${escapeHtml(prefix)}" data-stage-idx="${idx}" data-stage-id="${escapeHtml(p.id)}" data-stage-src="${escapeHtml(sourceKey)}" data-stage-shot="${sIdx}" data-stage-name="advanced">${isFinalStageMode ? 'Final' : ((sh.rec709Img || sh.baseImg || hasAnyMultiStage) ? 'Advanced' : 'Graded')}</button>
       </div>
     </div>` : ''}
 
@@ -1565,8 +1595,11 @@ function switchStackCardShot(prefix, cardIdx, projId, sourceKey, targetShotIdx, 
     stageBtnsWrap.querySelectorAll('.stage-btn').forEach((b) => {
       b.dataset.stageShot = String(nextIdx);
       b.classList.toggle('active', b.dataset.stageName === 'advanced');
+      if (b.dataset.stageName === 'log') {
+        b.textContent = afterLbl.toUpperCase() === 'FINAL' ? '1. RAW' : '1. Log';
+      }
       if (b.dataset.stageName === 'advanced') {
-        b.textContent = (sh.rec709Img || sh.baseImg) ? 'Advanced' : 'Graded';
+        b.textContent = afterLbl.toUpperCase() === 'FINAL' ? 'Final' : ((sh.rec709Img || sh.baseImg) ? 'Advanced' : 'Graded');
       }
     });
   }
@@ -1635,10 +1668,10 @@ function openLookbookCinemaModal(projId, sourceKey) {
         </div>
         <div class="stage-selector-bar" style="padding:8px 12px;">
           <div class="stage-btns">
-            <button class="stage-btn" data-stage-prefix="lbPop" data-stage-idx="${sIdx}" data-stage-id="${escapeHtml(item.id)}" data-stage-src="${escapeHtml(resolvedSrc)}" data-stage-shot="${sIdx}" data-stage-name="log">1. Log</button>
+            <button class="stage-btn" data-stage-prefix="lbPop" data-stage-idx="${sIdx}" data-stage-id="${escapeHtml(item.id)}" data-stage-src="${escapeHtml(resolvedSrc)}" data-stage-shot="${sIdx}" data-stage-name="log">${afterLbl.toUpperCase() === 'FINAL' ? '1. RAW' : '1. Log'}</button>
             ${sh.rec709Img ? `<button class="stage-btn" data-stage-prefix="lbPop" data-stage-idx="${sIdx}" data-stage-id="${escapeHtml(item.id)}" data-stage-src="${escapeHtml(resolvedSrc)}" data-stage-shot="${sIdx}" data-stage-name="rec709">Rec.709</button>` : ''}
             ${sh.baseImg ? `<button class="stage-btn" data-stage-prefix="lbPop" data-stage-idx="${sIdx}" data-stage-id="${escapeHtml(item.id)}" data-stage-src="${escapeHtml(resolvedSrc)}" data-stage-shot="${sIdx}" data-stage-name="base">Base Grade</button>` : ''}
-            <button class="stage-btn active" data-stage-prefix="lbPop" data-stage-idx="${sIdx}" data-stage-id="${escapeHtml(item.id)}" data-stage-src="${escapeHtml(resolvedSrc)}" data-stage-shot="${sIdx}" data-stage-name="advanced">${(sh.rec709Img || sh.baseImg) ? 'Advanced' : 'Graded'}</button>
+            <button class="stage-btn active" data-stage-prefix="lbPop" data-stage-idx="${sIdx}" data-stage-id="${escapeHtml(item.id)}" data-stage-src="${escapeHtml(resolvedSrc)}" data-stage-shot="${sIdx}" data-stage-name="advanced">${afterLbl.toUpperCase() === 'FINAL' ? 'Final' : ((sh.rec709Img || sh.baseImg) ? 'Advanced' : 'Graded')}</button>
           </div>
         </div>
         <div class="ak-lb-shot-caption">
@@ -1719,7 +1752,10 @@ function setNamedStage(prefix, idx, projId, stage, btnEl) {
     }
     applyStageImageSrc(img, rawBefore);
     img.style.filter = 'none';
-    badge.textContent = String(proj.beforeLabel || 'LOG').toUpperCase() === 'RAW' ? 'LOG' : (proj.beforeLabel || 'LOG');
+    const isFinalMode = String(proj.afterLabel || '').toUpperCase() === 'FINAL';
+    badge.textContent = (isFinalMode && String(proj.beforeLabel || '').toUpperCase() === 'RAW')
+      ? 'RAW'
+      : (String(proj.beforeLabel || 'LOG').toUpperCase() === 'RAW' ? 'LOG' : (proj.beforeLabel || 'LOG'));
   } else if (stage === 'rec709') {
     applyStageImageSrc(img, proj.rec709Img || proj.afterImg);
     img.style.filter = proj.rec709Img ? 'none' : 'saturate(0.65) contrast(0.88) brightness(1.04)';
@@ -2001,6 +2037,7 @@ async function initApp() {
 
   function renderAllSections() {
     ensureStableIds();
+    registerDriveAssetMap(APP_DATA);
     activeProjectId = (APP_DATA.before_after && APP_DATA.before_after[0]) ? APP_DATA.before_after[0].id : '';
     renderShowreelSection();
     renderBrandPartners();
