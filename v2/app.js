@@ -1475,10 +1475,11 @@ function buildSliderCardHtml(p, idx, prefix, sourceKey = 'before_after') {
     <div class="${showVid && showImgs ? 'ba-media-pair' : ''}">
       ${showImgs ? `
       <div class="ba-slider multi-slider" id="${escapeHtml(prefix)}Slider_${idx}" ${aspectStyle ? `style="${escapeHtml(aspectStyle)}"` : ''}>
-        <img id="${escapeHtml(prefix)}After_${idx}" src="${escapeHtml(afterSrc || beforeSrc || 'assets/ultra_logo.png')}" data-ak-drive-fid="${escapeHtml(extractDriveFileId(sh.afterImg || sh.beforeImg))}" alt="After" class="ba-img" draggable="false" style="${(!afterSrc && !beforeSrc) ? 'opacity:0.06;' : ''}${escapeHtml(buildAlignStyle(sh.afterAlign))}" />
+        <img id="${escapeHtml(prefix)}After_${idx}" src="${escapeHtml(afterSrc || beforeSrc || 'assets/ultra_logo.png')}" data-ak-drive-fid="${escapeHtml(extractDriveFileId(sh.afterImg || sh.beforeImg))}" alt="After" class="ba-img" draggable="false" style="${(!afterSrc && !beforeSrc) ? 'opacity:0;' : ''}${escapeHtml(buildAlignStyle(sh.afterAlign))}" />
         <div class="ba-before-wrap" id="${escapeHtml(prefix)}Wrap_${idx}">
-          <img id="${escapeHtml(prefix)}Before_${idx}" src="${escapeHtml(beforeSrc || afterSrc || 'assets/ultra_logo.png')}" data-ak-drive-fid="${escapeHtml(extractDriveFileId(sh.beforeImg || sh.afterImg))}" alt="Before" class="ba-img" draggable="false" style="${(!beforeSrc && !afterSrc) ? 'opacity:0.06;' : ''}${escapeHtml(buildAlignStyle(sh.beforeAlign))}" />
+          <img id="${escapeHtml(prefix)}Before_${idx}" src="${escapeHtml(beforeSrc || afterSrc || 'assets/ultra_logo.png')}" data-ak-drive-fid="${escapeHtml(extractDriveFileId(sh.beforeImg || sh.afterImg))}" alt="Before" class="ba-img" draggable="false" style="${(!beforeSrc && !afterSrc) ? 'opacity:0;' : ''}${escapeHtml(buildAlignStyle(sh.beforeAlign))}" />
         </div>
+        ${(!afterSrc && !beforeSrc) ? `<div style="position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:radial-gradient(circle at 50% 45%, rgba(212,163,89,0.08), rgba(9,11,16,0.96) 72%);color:#9ca3af;text-align:center;padding:16px;pointer-events:none;"><span style="font-size:0.74rem;font-weight:700;letter-spacing:0.12em;color:#d4a359;text-transform:uppercase;">${escapeHtml(p.categoryLabel || 'NEXT SCENE PLACEHOLDER')}</span><span style="font-size:0.76rem;color:#cbd5e1;">Click Edit / Replace Images to upload RAW / Rec.709 / Final stills</span></div>` : ''}
         <button type="button" class="ba-badge ba-badge-left" id="${escapeHtml(prefix)}RawBadge_${idx}" data-snap-prefix="${escapeHtml(prefix)}" data-snap-idx="${idx}" data-snap-pct="100">${escapeHtml(beforeLbl)}</button>
         <button type="button" class="ba-badge ba-badge-right" id="${escapeHtml(prefix)}Badge_${idx}" data-snap-prefix="${escapeHtml(prefix)}" data-snap-idx="${idx}" data-snap-pct="0">${escapeHtml(afterLbl)}</button>
         ${isStacked ? `<button type="button" class="ak-stack-top-badge" id="${escapeHtml(prefix)}StackBadge_${idx}" data-open-lookbook="${escapeHtml(p.id)}" data-open-src="${escapeHtml(sourceKey)}" title="Click to open all ${shots.length} stills side-by-side"><span>🗂 <span class="ak-stack-bnum">${sIdx + 1}</span> / ${shots.length} STILLS</span><span class="ak-stack-top-dots">${stackTopDotsHtml}</span></button>` : ''}
@@ -2070,7 +2071,7 @@ async function initApp() {
   if (IS_EDIT_MODE && IS_LOCAL_HOST && !window.__AK_EDITOR_LOADED__) {
     window.__AK_EDITOR_LOADED__ = true;
     const s = document.createElement('script');
-    s.src = 'editor.js?v=20261210k';
+    s.src = 'editor.js?v=20261211d';
     document.body.appendChild(s);
   }
 
